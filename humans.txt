@@ -6,6 +6,6 @@ Instagram: okiess
 Location: Cologne, Germany
 
 /* SITE */
-Last update: 2026/11/21
+Last update: 2026/11/29
 Standards: HTML5, CSS3
 Software: VS Code, Claude Code, OpenCode, Pi
