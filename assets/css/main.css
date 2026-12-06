@@ -3751,3 +3751,8 @@ body.is-menu-visible #wrapper { opacity: 0.4; }
 	#header nav { right: var(--space-3); top: var(--space-3); }
 	#header nav ul li a[href="#menu"]:before, #header nav ul li a[href="#menu"]:after { background-size: 20px 20px; }
 }
+
+/* Hero: balanced headline, link row as one-line items */
+h1 { max-width: 960px; text-wrap: balance; margin-bottom: var(--space-8); }
+p:has(> .homepage-link) { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-6); max-width: none; }
+p:has(> .homepage-link) > a { margin: 0 !important; white-space: nowrap; }
