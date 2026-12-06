@@ -96,24 +96,32 @@
 						<div class="inner">
               <style>
   .cta {
-    margin-top: 2rem;
-    background: #f6f6f6;
-    padding: 1.5rem;
-    text-align: center;
-    border-radius: 6px;
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+    gap: var(--space-4);
+    margin-top: var(--space-12);
+    padding: var(--space-8);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
   }
+  .cta h2, .cta p { grid-column: 1 / -1; margin: 0; }
+  @media (max-width: 736px) { .cta { grid-template-columns: 1fr; } .cta a { text-align: center; } }
+  .cta p { margin-bottom: var(--space-4); }
   .cta a {
     display: inline-block;
-    margin-top: 1rem;
-    padding: 0.8rem 1.2rem;
-    background-color: #000;
-    color: #fff;
+    padding: 12px 22px;
+    border-radius: var(--radius-md);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.4;
     text-decoration: none;
-    border-radius: 4px;
   }
-  .cta a:hover {
-    color: lightgray !important;
-  }
+  .cta a:first-of-type { background: var(--color-accent-strong); color: #fff; }
+  .cta a:first-of-type:hover { background: var(--color-ink); color: #fff !important; }
+  .cta a:last-of-type { box-shadow: inset 0 0 0 1px var(--color-ink); color: var(--color-ink); }
+  .cta a:last-of-type:hover { background: rgba(28, 26, 23, 0.05); }
 </style>
 
 <header>
