@@ -3691,7 +3691,7 @@ body.is-loading .tiles article { transform: none; }
 .tiles-footer a { font-family: var(--font-display); font-weight: 500; }
 
 /* Testimonials */
-.testimonials p { font-family: var(--font-mono); font-size: 0.9375rem; color: var(--color-muted); font-style: normal; }
+.testimonials p { max-width: none; font-family: var(--font-mono); font-size: 0.9375rem; color: var(--color-muted); font-style: normal; }
 .testimonials p a { color: var(--color-accent-strong); }
 
 /* Header */
