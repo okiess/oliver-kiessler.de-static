@@ -3769,3 +3769,11 @@ p:has(> .homepage-link) > a { margin: 0 !important; white-space: nowrap; }
 	#menu > .inner { padding: var(--space-4); }
 	#menu > .close { top: var(--space-4); left: auto; right: var(--space-4); width: 44px; text-indent: 44px; }
 }
+
+/* Hero rhythm: more air around the location line and the link row */
+#main > .inner > header { margin-bottom: var(--space-16); }
+#main > .inner > header > h1 { margin-bottom: var(--space-8); }
+#main > .inner > header > p { margin: 0 0 var(--space-6) 0; }
+#main > .inner > header > p[style*="font-size: 0.9em"] { margin: var(--space-8) 0 var(--space-4) 0; }
+#main > .inner > header > p:last-child { margin-bottom: 0; }
+p:has(> .homepage-link) { gap: var(--space-3) var(--space-8); }
