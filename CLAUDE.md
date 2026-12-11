@@ -4,6 +4,17 @@
 
 Dies ist die statische Website von Oliver Kießler (oliver-kiessler.de), einem Fullstack-Entwickler und AWS-zertifizierten Experten aus Köln. Die Website ist als mehrsprachige statische HTML-Site aufgebaut.
 
+oliver-kiessler.de ist meine Hauptwebseite.
+
+Ich habe weitere Landing Pages für verschiedene Unterthemen:
+
+- /Users/oliver/workspace/versioned/fullstack-entwickler-koeln.de
+- /Users/oliver/workspace/versioned/angular-entwickler-koeln.de
+- /Users/oliver/workspace/versioned/nodejs-entwickler-koeln.de
+- /Users/oliver/workspace/versioned/cloud-entwickler-koeln.de
+- /Users/oliver/workspace/versioned/ki-automatisierer-koeln.de
+- /Users/oliver/workspace/versioned/ki-automatisierer.com
+
 ## Technische Details
 
 ### Domain & Hosting
