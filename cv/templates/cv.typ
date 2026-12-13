@@ -8,8 +8,25 @@
 #let meta = data.at("meta")
 #let tr(d) = d.at(lang)
 
-// render a string, turning "\n" into line breaks
-#let ml(s) = s.split("\n").join(linebreak())
+// flowing text: collapse newlines to spaces (reflow full width), rejoin hyphenated words
+#let flow(s) = {
+  let parts = s.split("\n")
+  let out = ""
+  for p in parts {
+    let t = p.trim()
+    if out == "" {
+      out = t
+    } else if out.ends-with("-") {
+      out += t
+    } else {
+      out += " " + t
+    }
+  }
+  out
+}
+
+// preserve hard line breaks (for multi-line tech fields)
+#let lines(s) = s.split("\n").join(linebreak())
 
 // render project period from start/end as "(YYYY - YYYY)" / "(YYYY)"
 #let period(p) = if "start" in p {
@@ -43,13 +60,15 @@
 
 #let accent = rgb("#1a5fb4")
 #let gray = rgb("#555555")
+#let card-border = rgb("#e0e0e0")  // very light gray for card borders
 
 // --- helpers -----------------------------------------------------------------
 #let heading-block(title) = block(breakable: false)[
+  #v(12pt)
   #text(size: 12pt, weight: "bold", fill: accent)[#upper(title)]
   #v(2pt)
   #line(length: 100%, stroke: 1pt + accent)
-  #v(6pt)
+  #v(10pt)
 ]
 
 // --- header ------------------------------------------------------------------
@@ -80,11 +99,11 @@
 
 // --- profile ------------------------------------------------------------------
 #heading-block(L("profile"))
-#ml(tr(data.at("profile")))
+#flow(tr(data.at("profile")))
 
 // --- top skills --------------------------------------------------------------
 #heading-block(L("top-skills"))
-#ml(tr(data.at("top_skills")))
+#flow(tr(data.at("top_skills")))
 
 // --- projects ----------------------------------------------------------------
 #heading-block(L("projects"))
@@ -93,8 +112,9 @@
 
 #let project-block(p) = block(
   breakable: false,
+  width: 100%,
   inset: 6pt,
-  stroke: 0.5pt + gray,
+  stroke: 0.5pt + card-border,
   radius: 3pt,
 )[
   #text(size: 10.5pt, weight: "bold", fill: accent)[#tr(p.at("title"))#period(p)]
@@ -110,19 +130,19 @@
   ]
   #if "summary" in p and tr(p.at("summary")).trim() != "" [
     #v(4pt)
-    #ml(tr(p.at("summary")))
+    #flow(tr(p.at("summary")))
   ]
   #if "tasks" in p and tr(p.at("tasks")).trim() != "" [
     #v(4pt)
     #text(weight: "bold")[#L("tasks"):]
     #linebreak()
-    #ml(tr(p.at("tasks")))
+    #flow(tr(p.at("tasks")))
   ]
   #if "tech" in p and tr(p.at("tech")).trim() != "" [
     #v(4pt)
     #text(weight: "bold")[#L("tech"):]
     #linebreak()
-    #ml(tr(p.at("tech")))
+    #lines(tr(p.at("tech")))
   ]
 ]
 
@@ -134,7 +154,7 @@
 // --- career ------------------------------------------------------------------
 #heading-block(L("career"))
 #for c in data.at("career") [
-  #block(breakable: false, inset: 6pt, stroke: 0.5pt + gray, radius: 3pt)[
+  #block(breakable: false, width: 100%, inset: 6pt, stroke: 0.5pt + card-border, radius: 3pt)[
     #text(size: 9pt, weight: "bold", fill: accent)[#c.at("start")]
     #linebreak()
     #text(size: 10pt, weight: "bold")[#tr(c.at("title"))]
@@ -144,7 +164,7 @@
     #if "tasks" in c and tr(c.at("tasks")).trim() != "" [
       #text(weight: "bold")[#L("tasks"):]
       #linebreak()
-      #ml(tr(c.at("tasks")))
+      #flow(tr(c.at("tasks")))
       #v(3pt)
     ]
     #if "clients" in c [
@@ -158,7 +178,7 @@
     #if "tech" in c and tr(c.at("tech")).trim() != "" [
       #text(weight: "bold")[#L("tech"):]
       #linebreak()
-      #ml(tr(c.at("tech")))
+      #lines(tr(c.at("tech")))
     ]
   ]
   #v(6pt)
