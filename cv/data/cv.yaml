@@ -1,0 +1,984 @@
+# CV source of truth — single file, i18n embedded (de/en).
+# One project = one block with de + en fields together.
+# `last_updated` is injected by the build script at generation time.
+
+meta:
+  name: "Oliver Kießler"
+  document_title:
+    de: "CURRICULUM VITAE VON"
+    en: "CURRICULUM VITAE OF"
+  contact:
+    street: "Sterrenhofweg 31"
+    postal_code: "50858"
+    city: { de: "Köln", en: "Cologne" }
+    country: { de: "Deutschland", en: "Germany" }
+    website:
+      de: "https://oliver-kiessler.de"
+      en: "https://oliver-kiessler.de/en/index.html"
+    email: "mail@oliver-kiessler.de"
+    linkedin: "https://www.linkedin.com/in/okiess/"
+
+profile:
+  de: |
+    Mein Name ist Oliver Kießler, ich bin freiberuflicher Fullstack-
+    Softwareentwickler und AI Engineer aus Köln. Für Unternehmen entwickle
+    ich individuelle Webanwendungen und Cloud-Anwendungen, unter anderem
+    mit TypeScript, Node.js und Angular. Ich kann Sie von der ersten Idee bis zum
+    fertigen Produkt durchgehend begleiten. Dabei arbeite ich konsequent mit
+    Agentic Coding. KI-Agenten übernehmen die Detailplanung der Umsetzung,
+    die Implementierung und das Review, ich entwerfe und steuere das System, in
+    dem sie arbeiten. Architektur, Fachlogik und Qualitätsmaßstäbe gebe ich vor,
+    mit 30 Jahren Berufserfahrung.
+  en: |
+    My name is Oliver Kiessler. I'm a freelance full-stack software developer and
+    AI engineer based in Cologne, Germany. I build custom web applications and
+    cloud applications for businesses, using TypeScript, Node.js and Angular
+    among others. I can support you all the way from the first idea to the finished
+    product. My work is built on agentic coding: AI agents handle detailed
+    planning, implementation and review, while I design and run the system they
+    work in. I define the architecture, the business logic and the quality
+    standards, backed by 30 years of professional experience.
+
+top_skills:
+  de: "Agentic Coding, Javascript / Typescript, NodeJS, Angular, AWS-zertifiziert, Serverless / SAM / Microservices / AWS Lambda / API"
+  en: "Agentic Coding, Javascript / Typescript, NodeJS, Angular, AWS-certified, Serverless / SAM / Microservices / AWS Lambda / API"
+
+projects:
+  - id: scobees
+    start: 2025
+    end: 2026
+    title: { de: "SCOBEES - FULLSTACK ENTWICKLUNG", en: "SCOBEES - FULLSTACK DEVELOPMENT" }
+    company: { de: "Scobees GmbH, Köln", en: "Scobees GmbH, Cologne, Germany" }
+    urls: ["https://scobees.com"]
+    summary:
+      de: |
+        Mitwirkung an der Entwicklung des Scobees V3 Lernsystems: Das Lernsystem
+        für selbstgesteuertes, differenziertes Lernen – entwickelt mit Schulen, erprobt
+        mit der Schulpraxis.
+        Aufbau eines Agentic Coding Workflows für detaillierte Code-Planung,
+        Implementierung und Code-Review.
+      en: |
+        Participation in the development of the Scobees V3 learning system: The
+        learning system for self-directed, differentiated learning – developed with
+        schools, tested with school practice. Setup of an AI agentic coding workflow
+        covering detailed code planning, implementation and code review.
+    tasks:
+      de: "FullStack Software Entwicklung - Schwerpunkt Backend (NestJS)"
+      en: "FullStack software development - Focus on backend (NestJS)"
+    tech:
+      de: "NodeJS 24, Typescript, NestJS 11, TypeORM / Postgres, Angular 22, Git / Gitlab, Jira, Claude Code"
+      en: "NodeJS 24, Typescript, NestJS 11, TypeORM / Postgres, Angular 22, Git / Gitlab, Jira"
+
+  - id: samson-d41
+    start: 2024
+    end: 2025
+    title: { de: "SAMSON D41 - FULLSTACK ENTWICKLUNG", en: "SAMSON D41 - FULLSTACK DEVELOPMENT" }
+    company: { de: "Peak One GmbH, Hamburg\nSamson AG, Frankfurt", en: "Peak One GmbH, Hamburg, Germany\nSamson AG, Frankfurt, Germany" }
+    summary:
+      de: "Team Mitglied in der Webentwicklung und Verantwortlichkeit für eine der zentralen API's (Microservice)."
+      en: "Member of the webdevelopment team and responsible for one of the central API's (microservice)."
+    tasks:
+      de: "FullStack Software Entwicklung"
+      en: "FullStack software development"
+    tech:
+      de: "NodeJS 20, Typescript, Angular, AWS Cloud (ECS / Kubernetes), MongoDB / DocumentDB, Git, Jira"
+      en: "NodeJS 20, Typescript, Angular, AWS Cloud (ECS / Kubernetes), MongoDB / DocumentDB, Git, Jira, Unit testing, Integration testing"
+
+  - id: isure
+    start: 2019
+    end: 2024
+    title: { de: "ISURE - APP UND API BACKEND", en: "ISURE - APP UND API BACKEND" }
+    company: { de: "HB Solutions Enterprises AG, Ruggell, Liechtenstein\niSure AG, Schindellegi, Schweiz", en: "HB Solutions Enterprises AG, Ruggell, Liechtenstein\niSure AG, Schindellegi, Switzerland" }
+    summary:
+      de: "Mitwirkung an der internen Software Entwicklung von Webfrontend, iOS App und API Backend im Versicherungsumfeld."
+      en: "Participation in internal software development of webfrontend, iOS app and API backend in the insurance business."
+    tasks:
+      de: "FullStack Software Entwicklung, System Architektur"
+      en: "FullStack software development, System architecture"
+    tech:
+      de: "Angular 15, Typescript, NodeJS 18, NestJS, AWS Lambda, AWS Amplify, GraphQL, Serverless Framework, S3, DynamoDB, mySQL, MongoDB Atlas, iOS Swift 5, SwiftUI, FileMaker Plugin Entwicklung (C++), CodeCommit, Git, TDD, Unit testing, Integration testing"
+      en: "Angular 15, Typescript, NodeJS 18, NestJS, AWS Lambda, AWS Amplify, GraphQL, Serverless Framework, S3, DynamoDB, mySQL, MongoDB Atlas, iOS Swift 5, SwiftUI, FileMaker plugin development (C++), CodeCommit, Git, TDD, Unit testing, Integration testing"
+
+  - id: pares
+    start: 2018
+    end: 2024
+    title: { de: "PARES - INTEGRIERTE FINANZPLANUNG", en: "PARES - INTEGRATED FINANCE" }
+    company: { de: "PARES Strategiepartner GmbH, Köln", en: "PARES Strategiepartner GmbH, Cologne/Germany" }
+    summary:
+      de: "Beratung, Coaching und Mitwirkung in der Software Entwicklung und System Architektur der Backend und Frontend Anwendung"
+      en: "Consulting, coaching und participation in software development und system architecture of the backend and frontend application"
+    tasks:
+      de: "FullStack Software Entwicklung, System Architektur"
+      en: "Fullstack software development, system architecture"
+    tech:
+      de: "Java 19, Spark, Hibernate, Typescript, Angular 14, AWS Amplify, mySQL, Gitlab, Git"
+      en: "Java 19, Spark, Hibernate, Typescript, Angular 14, AWS Amplify & EC2, mySQL, Git"
+
+  - id: profi-mis
+    start: 2021
+    title: { de: "PROFI MIS IONIC APP MIGRATION/UPDATE", en: "PROFI MIS IONIC APP MIGRATION/UPDATE" }
+    company: { de: "Netempire Software GmbH, Rösrath / BBM Beratung Beteiligung Management GmbH, Bonn", en: "Netempire Software GmbH, Rösrath/Germany\nBBM Beratung Beteiligung Management GmbH, Bonn/Germany" }
+    summary:
+      de: "Update auf Ionic 5 (iOS UIWebview Deprecation)"
+      en: "Update to Ionic 5 (iOS UIWebview Deprecation)"
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software development"
+    tech:
+      de: "JavaScript, Typescript, Ionic 3, Ionic 5, Capacitor, Node 14, iOS, Git"
+      en: "JavaScript, Typescript, Ionic 3, Ionic 5, Capacitor, Node 14, iOS, Git"
+
+  - id: tevidi-next
+    start: 2019
+    end: 2021
+    title: { de: "TEVIDI NEXT - APP UND API BACKEND", en: "TEVIDI NEXT - APP UND API BACKEND" }
+    company: { de: "teVidi GmbH, Bochum", en: "teVidi GmbH, Bochum/Germany" }
+    summary:
+      de: |
+        Entwicklung einer Cloud-basierten Lösung zur Verwaltung des teVidi Routers,
+        zur Integration von IP Kameras, Einlieferung von Kamerabildern und
+        Standortdaten und der dazugehörigen hybriden App.
+      en: |
+        Development of a cloud-based solution for the management of the teVidi router,
+        integration of IP cameras, delivery of camera images and location data and the
+        corresponding hybrid app.
+    tasks:
+      de: "FullStack Software Entwicklung, System Architektur"
+      en: "FullStack software development, System architecture"
+    tech:
+      de: "JavaScript, React, Redux, iOS, Android, React Native, NodeJS, AWS Lambda, Serverless Framework, S3, DynamoDB, Git"
+      en: "JavaScript, React, Redux, iOS, Android, React Native, NodeJS, AWS Lambda, Serverless Framework, S3, DynamoDB, Git"
+
+  - id: arena-mietmoebel
+    start: 2019
+    end: 2021
+    title: { de: "ARENA MIETMÖBEL WEBANWENDUNG", en: "ARENA MIETMÖBEL WEBAPPLICATION" }
+    company: { de: "Arena Mietmöbel GmbH, Frechen", en: "Arena Mietmöbel GmbH, Frechen/Germany" }
+    urls: ["https://arena-mietmoebel.de"]
+    summary:
+      de: "Weiterentwicklung und Betreuung der Webanwendung."
+      en: "Development and enhancements for the existing webapp."
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "Ruby 2.1, Ruby on Rails 4.1, mySQL 5.5, Git"
+      en: "Ruby 2.1, Ruby on Rails 4.1, mySQL 5.5, Git"
+
+  - id: poesi
+    start: 2019
+    end: 2023
+    title: { de: "POESI IONIC 3 APP", en: "POESI IONIC 3 APP" }
+    company: { de: "Lukas Hermann, Essen", en: "Lukas Hermann, Essen/Germany" }
+    urls: ["https://poesiapp.org"]
+    summary:
+      de: |
+        Weiterentwicklung der bestehenden App:
+        Poesi ist eine digitale Sammlung deutscher Gedichte von den Anfängen im
+        Mittelalter bis ins 20. Jahrhundert.
+      en: |
+        Development and enhancements for the existing app:
+        Poesi is a digital collection of poems.
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "Ionic 3.9, Typescript, Node 10, AngularJS Admin, REST, JSON, iOS, Android, Git"
+      en: "Ionic 3.9, Typescript, Node 10, AngularJS Admin, REST, JSON, iOS, Android, Git"
+
+  - id: mobile-api
+    start: 2019
+    title: { de: "MOBILE API & BACKEND PROJEKT", en: "MOBILE API & BACKEND PROJECT" }
+    company: { de: "DOMENICEAU, Aachen", en: "DOMENICEAU, Aachen/Germany" }
+    summary:
+      de: |
+        Mitwirkung an einem App Projekt aus der Modebranche.
+        Umsetzung der API für die App & Backend Verwaltungsoberfläche.
+      en: |
+        Participation in the software development of an app project in the fashion
+        industry.
+        Development of a mobile API & a backend admin webinterface.
+    tasks:
+      de: "FullStack Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "Angular 7, Typescript, Javascript, Serverless Framework (AWS Lambda / Node 8), AWS S3, AWS DynamoDB, REST, JSON, Git"
+      en: "Angular 7, Typescript, Javascript, Serverless (AWS Lambda / Node 8), AWS S3, AWS DynamoDB, REST, JSON, Git"
+
+  - id: mybusiness-ai
+    start: 2018
+    title: { de: "MYBUSINESS.AI", en: "MYBUSINESS.AI" }
+    company: { de: "Mobile2b GmbH, Köln", en: "Mobile2b GmbH, Cologne/Germany" }
+    summary:
+      de: |
+        Mitwirkung an der internen Software Entwicklung des Web-Frontends.
+        myBusiness.AI ist eine App für Audits, Inspektionen und Kontrollen aller Art
+        (Digitalisierung).
+      en: "Participation in the software development of the Angular web frontend."
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "Angular 5, Typescript, Javascript, Node 8, REST, JSON, Git"
+      en: "Angular 5, Typescript, Javascript, Node 8, REST, JSON, Git"
+
+  - id: radiomonster
+    title: { de: "RADIOMONSTER.FM", en: "RADIOMONSTER.FM" }
+    company: { de: "Streampanel, Hannover", en: "Streampanel, Hannover/Germany" }
+    summary:
+      de: "Internetradio App mit Background Audio Streaming."
+      en: "Internetradio app with background audio streaming."
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "React, React Native, Javascript, iOS, Android"
+      en: "React, React Native, Javascript, iOS, Android"
+
+  - id: enigmax
+    title: { de: "ENIGMAX", en: "ENIGMAX" }
+    company: { de: "Netempire Software GmbH, Rösrath", en: "Netempire Software GmbH, Cologne/Germany" }
+    summary:
+      de: "Web- und Desktopanwendung zur unternehmensinternen Passwortverwaltung (mit hybrider Inhaltsverschlüsselung)."
+      en: "Web- and desktop app for company wide password management (using hybrid encryption)."
+    tasks:
+      de: "Beratung, Software Entwicklung"
+      en: "Consulting, Software Development"
+    tech:
+      de: "Angular 5.2, Typescript, PGP, Electron (MacOS, Windows, Linux), REST, JSON, Ruby 2.5, Ruby on Rails 5.2, MongoDB 3.6"
+      en: "Angular 5.2, Typescript, PGP, Electron (MacOS, Windows, Linux), REST, JSON, Ruby 2.5, Ruby on Rails 5.2, MongoDB 3.6"
+
+  - id: studitemps
+    title: { de: "STUDITEMPS MOBILE APP", en: "STUDITEMPS MOBILE APP" }
+    company: { de: "Studitemps GmbH, Köln", en: "Studitemps GmbH, Cologne/Germany" }
+    summary:
+      de: "Beratung und Mitwirkung bei der Entwicklung einer hybriden Mobile App (bis 2018)."
+      en: "Consulting and participation in the development of a hybrid mobile app (until 2018)."
+    tasks:
+      de: "Beratung, Software Entwicklung"
+      en: "Consulting, Software Development"
+    tech:
+      de: "Ionic 3.9, Typescript, Jasmine, Karma, REST, JSON, Node 6, iOS, Android"
+      en: "Ionic 3.9, Typescript, Jasmine, Karma, REST, JSON, Node 6, iOS, Android"
+
+  - id: smpp
+    start: 2016
+    end: 2017
+    title: { de: "SECURE MOBILE PAYMENT PLATTFORM (SMPP)", en: "SECURE MOBILE PAYMENT PLATTFORM (SMPP)" }
+    company: { de: "rheinlandmobil GmbH, ein Unternehmen der Sparkassen-Finanzgruppe, Köln", en: "rheinlandmobil GmbH, a company of Sparkassen-Finanzgruppe, Cologne, Germany" }
+    summary:
+      de: |
+        Plattform zur sicheren Abwicklung von mobilen Prozessen und Transaktionen
+        (Bezahlung).
+        Entwicklung von nativen Apps (iOS/Android), mobilen SDK's und einem API
+        Backend (Ruby).
+      en: |
+        Platform for secure payment transactions and processes.
+        Development of native apps (iOS/Android), mobile SDK's and an API Backend
+        (Ruby).
+    tasks:
+      de: "Beratung, Software Entwicklung"
+      en: "Consulting, Software Development"
+    tech:
+      de: "iOS 10 (Swift 3), Android 7 (Java), Inhaltsverschlüsselung, Ruby 2.2 / JRuby, Ruby on Rails 4.2, MySQL 5.7"
+      en: "iOS 10 (Swift 3), Android 7 (Java), Encryption, Ruby 2.2 / JRuby, Ruby on Rails 4.2, MySQL 5.7"
+
+  - id: skopos
+    title: { de: "SKOPOS CONNECT BACKENDS", en: "SKOPOS CONNECT BACKEND" }
+    company: { de: "SKOPOS CONNECT verbindet Unternehmen in Insight Communities direkt mit ihren Kunden.", en: "SKOPOS CONNECT connects companies directly with their customers by utilizing insight communities." }
+    summary:
+      de: "Mitwirkung an einer Backend Software (API) zur Teilnehmerverwaltung und einem zentralen Data Hub und den dazugehörigen AngularJS-basierten HTML5 Frontends."
+      en: "Participation in the development of a backend API for community participant management and an Angular based HTML5 frontend"
+    tasks:
+      de: "Beratung, Software Entwicklung, System Architektur"
+      en: "Consulting, Software Development, System Architecture"
+    tech:
+      de: "NodeJS 4, ExpressJS, mySQL 5.5, Sequelize, Javascript, HTML5, AngularJS 1.4, Grunt, Mocha/Karma, PhantomJS; NodeJS 6, ExpressJS, MongoDB 3.4, Mongoose, Babel/ES6, AngularJS 1.6, Gulp, Docker"
+      en: "NodeJS, ExpressJS, mySQL 5.5, Sequelize, Javascript, HTML5, AngularJS 1.4, Grunt, Mocha/Karma, PhantomJS"
+
+  - id: ilovemymedia-relaunch
+    title: { de: "I LOVE MYMEDIA IOS & ANDROID APP (RELAUNCH)", en: "I LOVE MYMEDIA IOS & ANDROID APP (RELAUNCH)" }
+    company: { de: "IP Deutschland GmbH / GapFish GmbH / Smartclick Solutions, Köln", en: "IP Deutschland GmbH / GapFish GmbH / Smartclick Solutions, Cologne, Germany" }
+    urls:
+      - "http://itunes.apple.com/de/app/id508003010?mt=8"
+      - "https://play.google.com/store/apps/details?id=de.ipdeutschland.ilovemymedia&hl=de"
+    summary:
+      de: "Bestimmen Sie die Medienwelt von Morgen mit Ihrer Meinung mit!"
+      en: ""
+    tasks:
+      de: "Beratung, Software Entwicklung"
+      en: "Consulting, Software Development"
+    tech:
+      de: |
+        iOS Universal App: iOS 8, Swift 1.2, XCode 6.3, CocoaPods, JSON API, OAuth 2, CircleCI
+        Android: Android 5.0, Java 7, Android Studio, JSON API, OAuth 2, CircleCI
+      en: |
+        iOS Universal App: iOS 8, Swift 1.2, XCode 6.3, CocoaPods, JSON API, OAuth 2, CircleCI
+        Android: Android 5.0, Java 7, Android Studio, JSON API, OAuth 2, CircleCI
+
+  - id: mingle
+    title: { de: "MINGLE ANDROID APP", en: "MINGLE ANDROID APP" }
+    company: { de: "respondi AG / Smartclick Solutions, Köln", en: "respondi AG / Smartclick Solutions, Cologne, Germany" }
+    urls: ["https://play.google.com/store/apps/details?id=de.respondi.app"]
+    summary:
+      de: |
+        Bei mingle können Sie sich per App an den Entscheidungsprozessen beteiligen,
+        die Wirtschaft, Wissenschaft und Öffentlichkeit heute bewegen. So üben Sie
+        Einfluss auf die Gesellschaft aus, in der wir morgen leben werden. Als mingle
+        Mitglied laden wir Sie regelmäßig zu mobilen Markt- und
+        Meinungsforschungsprojekten ein.
+      en: |
+        By using the mingle app you may participate in topics of decision-making, the
+        economy, science and current affairs.
+    tasks:
+      de: "Beratung, Software Entwicklung"
+      en: "Consulting, Software Development"
+    tech:
+      de: "Java, Android 4.x, Eclipse, XML, SOAP"
+      en: "Java, Android 4.x, Eclipse, XML, SOAP"
+
+  - id: tevidi-remote
+    title: { de: "TEVIDI REMOTE", en: "TEVIDI REMOTE" }
+    company: { de: "teVidi GmbH, Frechen", en: "teVidi GmbH, Frechen, Germany" }
+    urls: ["https://itunes.apple.com/de/app/id618354626?mt=8"]
+    summary:
+      de: |
+        Umstellung auf iOS 7
+        Refactoring (Netzwerk & Sicherheit)
+        teVidi bietet integrierte Sicherheits- und Informationssystem für Reisemobile und Caravans.
+      en: |
+        iOS 7 Optimization
+        Refactoring (Network & Security)
+        teVidi offers integrated security and information systems for motorhomes and caravans.
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "iOS 7.1 (Universal App / iPhone & iPad), Objective-C, XCode 5.2"
+      en: "iOS 7.1 (Universal App / iPhone & iPad), Objective-C, XCode 5.2"
+
+  - id: sayway
+    start: 2012
+    end: 2015
+    title: { de: "SAYWAY ANDROID APP & ONLINE REPORTING", en: "SAYWAY ANDROID APP & ONLINE REPORTING" }
+    company: { de: "SayWay GmbH, Köln", en: "SayWay GmbH / Cologne, Germany" }
+    summary:
+      de: |
+        SayWay liefert Kundenfeedback für alle: Tablet PC's mit der SayWay
+        Fragebogen App stehen für den mobilen oder stationären Einsatz zur
+        Verfügung. Die Daten werden auf einen Server übertragen und können im
+        Online-Reporting sofort ausgewertet werden.
+      en: |
+        SayWay delivers customer feedback systems for everyone: Tablet PC's with the
+        SayWay survey app are used in a mobile or stationary setting. The survey data
+        is being sent back to the server in order to be used in an online-reporting
+        analysis tool for the customer (benchmark and branch comparison included).
+    tasks:
+      de: "Beratung, Software Entwicklung (Backend & App), System Architektur"
+      en: "Consulting, Software Development (Backend & App), System Architecture"
+    tech:
+      de: "Android 2.3 & 3.2, Java, Javascript, JQuery, Ajax, REST Webservices (JSON), Ruby 1.9.3, Ruby on Rails 3.2, MongoDB 2.0, Amazon EC2 & S3"
+      en: "Android 2.3 & 3.2, Java, Javascript, JQuery, Ajax, REST Webservices (JSON), Ruby 1.9.3, Ruby on Rails 3.2, MongoDB 2.0, Amazon EC2 & S3"
+
+  - id: mynewspanel
+    title: { de: "MYNEWSPANEL IOS/ANDROID APP", en: "MYNEWSPANEL IOS/ANDROID APP" }
+    company: { de: "IP Deutschland GmbH / Smartclick Solutions, Köln", en: "IP Deutschland GmbH / Smartclick Solutions, Cologne, Germany" }
+    urls:
+      - "https://itunes.apple.com/de/app/id698580042?mt=8"
+      - "https://play.google.com/store/apps/details?id=de.ntv.mynewspanel&hl=de"
+    summary:
+      de: "Als n-tv-Zuschauer sind Sie gut informiert und vielseitig interessiert. Nehmen Sie regelmäßig an unseren Umfragen teil und sammeln Sie Prämienpunkte."
+      en: ""
+    tasks:
+      de: "Beratung, Software Entwicklung"
+      en: "Consulting, Software Development"
+    tech:
+      de: |
+        Android: Java, Android 2.2, Eclipse, XML, SOAP
+        iPhone: iOS 6.1, Objective-C, XCode 4.6, XML, SOAP
+      en: |
+        Android: Java, Android 2.2, Eclipse, XML, SOAP
+        iPhone: iOS 6.1, Objective-C, XCode 4.6, XML, SOAP
+
+  - id: b4fun
+    title: { de: "B4FUN IOS APP", en: "B4FUN IOS APP" }
+    company: { de: "triAGENS GmbH / Lucreo GmbH & Co. KG, Köln", en: "triAGENS GmbH / Lucreo GmbH & Co. KG / Cologne, Germany" }
+    urls: ["https://itunes.apple.com/de/app/b4fun/id560155253?mt=8"]
+    summary:
+      de: |
+        Mitwirkung an der B4FUN App
+        Bei der B4Fun Wett-App geht es nicht ums Geld, sondern um den Spaß:
+        Kreative Einsätze können selber erstellt oder in der App ausgewählt werden.
+      en: |
+        Participation in the B4Fun project
+        The B4Fun app is a betting app that's not about winning money. It's all about
+        creativity and enjoying the fun of betting with your friends.
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "iOS 5, Objective-C, XCode 4.3, Twitter, Facebook, JSON Webservices"
+      en: "iOS 5, Objective-C, XCode 4.3, Twitter, Facebook, JSON Webservices"
+
+  - id: ilovemymedia
+    title: { de: "I LOVE MYMEDIA IOS & ANDROID APP", en: "I LOVE MYMEDIA IOS & ANDROID APP" }
+    company: { de: "IP Deutschland GmbH / Smartclick Solutions, Köln", en: "IP Deutschland GmbH / Smartclick Solutions, Cologne, Germany" }
+    urls:
+      - "http://itunes.apple.com/de/app/id508003010?mt=8"
+      - "https://play.google.com/store/apps/details?id=de.ipdeutschland.ilovemymedia&hl=de"
+    summary:
+      de: "Bestimmen Sie die Medienwelt von Morgen mit Ihrer Meinung mit!"
+      en: ""
+    tasks:
+      de: "Beratung, Software Entwicklung"
+      en: "Consulting, Software Development"
+    tech:
+      de: |
+        Android: Java, Android 2.2, Eclipse, XML, SOAP
+        iPhone: iOS 5, Objective-C, XCode 4.3, XML, SOAP
+      en: |
+        Android: Java, Android 2.2, Eclipse, XML, SOAP
+        iPhone: iOS 5, Objective-C, XCode 4.3, XML, SOAP
+
+  - id: gp-onsite
+    title: { de: "GP ONSITE FOR ANDROID", en: "GP ONSITE FOR ANDROID" }
+    company: { de: "Globalpark Inc. (a QuestBack company) / Smartclick Solutions, Köln / New York, USA", en: "Globalpark Inc. (a QuestBack company) / Smartclick Solutions, Cologne, Germany / New York, USA" }
+    urls: ["https://play.google.com/store/apps/details?id=com.globalpark.android"]
+    summary:
+      de: "Globalpark ONSite is the way to connect with your Android phone to your Globalpark online community."
+      en: "Globalpark ONSite is the way to connect with your Android phone to your Globalpark online community."
+    tasks:
+      de: "Beratung, Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "Java, Android 2.3, Eclipse, XML, SOAP"
+      en: "Java, Android 2.3, Eclipse, XML, SOAP"
+
+  - id: boostervoc
+    title: { de: "BOOSTERVOC® QUERYBUILDER", en: "BOOSTERVOC® QUERYBUILDER" }
+    company: { de: "triAGENS GmbH, Köln", en: "triAGENS GmbH, Cologne, Germany" }
+    urls: ["http://www.worldofvoc.com/products/boostervoc/summary/"]
+    summary:
+      de: "Umsetzung einer Verwaltungsoberfläche zum visuellen Anlegen und Ausführen von Abfragen in BoosterVOC."
+      en: "Implementation of a webadministration interface to visually create and execute queries in BoosterVOC."
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "Javascript, jQuery, Underscore.js, Ajax, REST Webservices (JSON), NoSQL"
+      en: "Javascript, jQuery, Underscore.js, Ajax, REST Webservices (JSON), NoSQL"
+
+  - id: sessionvoc
+    title: { de: "SESSIONVOC® SESSION STORE", en: "SESSIONVOC® SESSION STORE" }
+    company: { de: "triAGENS GmbH, Köln", en: "triAGENS GmbH, Cologne, Germany" }
+    urls:
+      - "http://www.sessionvoc.com/"
+      - "https://github.com/triAGENS/SessionVocRuby-OPEN"
+    summary:
+      de: "Implementation einer Open Source Ruby on Rails Library für den SessionVOC® Open der Firma triAGENS. Der SessionVOC® ist eine noSQL Datenbank optimiert für die Sessionverwaltung."
+      en: "Implementation of an Open Source Ruby on Rails library for the SessionVOC® Open by triAGENS. The SessionVOC® is a noSQL database optimized for the management of user sessions."
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "Ruby 1.8.7, Ruby on Rails 3.0, SessionVOC® Open 1.7.3, NoSQL, REST Webservices (JSON)"
+      en: "Ruby 1.8, Ruby on Rails 3.0, SessionVOC® Open 1.7.3, NoSQL, REST Webservices (JSON)"
+
+  - id: kidskarton
+    title: { de: "KIDSKARTON", en: "KIDSKARTON" }
+    company: { de: "Andreas Schwab & Pascal Auber GbR, Markgröningen", en: "Andreas Schwab & Pascal Auber GbR, Markgröningen, Germany" }
+    summary:
+      de: |
+        Auf KidsKarton Kindersachen tauschen...
+        KidsKarton.de ist eine Online-Tauschbörse für Kinderbekleidung in Deutschland.
+        Umsetzung, Refactoring und Weiterentwicklung der Webanwendung
+        Migration zu Amazon EC2
+      en: |
+        KidsKarton.de is a german online marketplace for parents to swap used
+        children's clothing.
+        Software Development & Refactoring of the webapplication
+        Migration to Amazon EC2
+    tasks:
+      de: "Beratung, Software Entwicklung, System Architektur"
+      en: "Consulting, Software Development, System Architecture"
+    tech:
+      de: "Ruby 1.8.7, Rails 3.0.5, mySQL5, Amazon EC2 & S3"
+      en: "Ruby 1.8.7, Rails 3.0.5, mySQL5, Amazon EC2 & S3"
+
+  - id: simplevoc
+    title: { de: "SIMPLEVOC® OPEN RUBY API", en: "SIMPLEVOC® OPEN RUBY API" }
+    company: { de: "triAGENS GmbH, Köln", en: "triAGENS GmbH, Cologne, Germany" }
+    urls:
+      - "http://www.simplevoc.com/"
+      - "https://github.com/triAGENS/SimpleVOCopen-Ruby"
+    summary:
+      de: "Implementation einer Open Source Ruby Library für den SimpleVOC® Open der Firma triAGENS. Der SimpleVOC® ist ein in-memory Key/Value Store mit einer REST Webservices Schnittstelle."
+      en: "Implementation of an Open Source Ruby library for the SimpleVOC® Open by triAGENS. SimpleVOC® is a pure in-memory key/value store with a REST Interface."
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "Ruby 1.8.7, SimpleVOC® Open 1.8, NoSQL, REST Webservices (JSON)"
+      en: "Ruby 1.8, SimpleVOC® Open 1.8, NoSQL, REST Webservices (JSON)"
+
+  - id: bigsky
+    title: { de: "BIGSKY IOS APP", en: "BIGSKY IOS APP" }
+    company: { de: "Globalpark AG / Smartclick Solutions & Globalpark AG, Hürth", en: "Globalpark AG / Smartclick Solutions & Globalpark AG, Hürth, Germany" }
+    urls: ["http://itunes.apple.com/de/app/bigsky/id413505317?mt=8"]
+    summary:
+      de: |
+        BigSky ist eine Globalpark Outdoor Community. Mit der App kann der Benutzer
+        News abrufen und Feedback zu verschiedenen Umfragethemen abgeben.
+        Bereitstellung serverseitige Anbindung an Apple Push Gateway
+      en: |
+        BigSky is the Globalpark outdoor community. This app connects your iPhone or
+        iPod touch to Globalpark feedback software. Get the latest news, participate in
+        interesting surveys and share photos with other community members.
+        Development of a Serverside Apple Push Gateway Integration
+    tasks:
+      de: "Beratung, Software Entwicklung, System Architektur"
+      en: "Consulting, Software Development, System Architecture"
+    tech:
+      de: "XCode, Objective-C, iPhone SDK 4.x, XML, SOAP, Push Nachrichten"
+      en: "XCode, Objective-C, iPhone SDK 4.x, XML, SOAP, Push Messages"
+
+  - id: surfonaut
+    title: { de: "SURFONAUT.COM", en: "SURFONAUT.COM" }
+    company: { de: "SURFONAUT.COM E.K.", en: "SURFONAUT.COM E.K." }
+    urls: ["http://surfonaut.com"]
+    summary:
+      de: |
+        Entdecke die Weiten des Internets
+        Mitwirkung an der Surfonaut Webanwendung
+        Umsetzung Gewinnspiel
+        Migration zu Amazon EC2
+      en: |
+        Website Discovery Community
+        Participation in the Development of the Webapplication
+        Realization of the iPhone Competition
+        Migration to Amazon EC2
+    tasks:
+      de: "Beratung, Software Entwicklung, System Architektur"
+      en: "Consulting, Software Development, System Architecture"
+    tech:
+      de: "Ruby 1.8.7, Rails 2.3.5, mySQL5, Amazon EC2 & S3"
+      en: "Ruby 1.8.7, Rails 2.3.5, mySQL5, Amazon EC2 & S3"
+
+  - id: hitmeister
+    title: { de: "HITMEISTER IPHONE APP", en: "HITMEISTER IPHONE APP" }
+    company: { de: "Hitflip Media Trading GmbH", en: "Hitflip Media Trading GmbH" }
+    urls:
+      - "http://www.hitmeister.de"
+      - "http://itunes.apple.com/de/app/hitmeister-100-sicher-kaufen/id364149852"
+    summary:
+      de: "Mit der Hitmeister iPhone App kann man von unterwegs die Preise von mehr als 7.000.000 Produkten direkt vergleichen und über einen komfortablen Barcode Scanner erkennen."
+      en: "You use the Hitmeister iPhone App to search for more than 7.000.000 products on the go and compare prices. It also comes with an incredibly useful barcode scanner to easily identify a product."
+    tasks:
+      de: "Beratung, Software Entwicklung"
+      en: "Consulting, Software Development"
+    tech:
+      de: "XCode, Objective-C, iPhone SDK 3.0, Redlaser SDK"
+      en: "XCode, Objective-C, iPhone SDK 3.0, Redlaser SDK"
+
+  - id: ballside
+    title: { de: "BALLSIDE", en: "BALLSIDE" }
+    company: { de: "BallSide GmbH", en: "BallSide GmbH" }
+    urls: ["http://www.ballside.com"]
+    summary:
+      de: "Das Basketball Portal mit Statistiken für den Jugend- und Amateurbasketball (Web 2.0 / Social Network)"
+      en: "The Global Statistics Network for Youth and Amateur Basketball Teams (Web 2.0 / Social Network)"
+    tasks:
+      de: "Beratung, System Architektur, Software Entwicklung, Scrum Master"
+      en: "Consulting, System Architecture, Software Development, Scrum Master"
+    tech:
+      de: "Ruby 1.8.7, Rails 2.3.5, mySQL5, ImageMagick, Ajax, Javascript/Prototype, Amazon EC2 & S3, Google Charts API, PDF Generierung, PayPal API Anbindung, Twitter Anbindung (OAuth)"
+      en: "Ruby 1.8.7, Rails 2.3.5, mySQL5, ImageMagick, Ajax, Javascript/Prototype, Amazon EC2 & S3, Google Charts API, PDF Generation, PayPal API Integration, Twitter Integration (OAuth)"
+
+  - id: fairytown
+    title: { de: "FAIRYTOWN", en: "FAIRYTOWN" }
+    company: { de: "fairytown UG", en: "fairytown UG" }
+    urls: ["http://fairytown.de"]
+    summary:
+      de: "fairytown - Das Wunschportal (Web 2.0 / Social Network / Local Search)"
+      en: "fairytown (Web 2.0 / Social Network / Local Search)"
+    tasks:
+      de: "System Architektur, Software Entwicklung"
+      en: "System Architecture, Software Development"
+    tech:
+      de: "Ruby 1.8.6, Rails 2.3.2, mySQL5, ImageMagick, Ajax, Javascript/Prototype, Amazon EC2 & S3"
+      en: "Ruby 1.8.6, Rails 2.3.2, mySQL5, ImageMagick, Ajax, Javascript/Prototype, Amazon EC2 & S3"
+
+  - id: freelance-status
+    title: { de: "FREELANCE STATUS IPHONE APP", en: "FREELANCE STATUS IPHONE APP" }
+    company: { de: "Freelance Status / Oliver Kiessler", en: "Freelance Status / Oliver Kiessler" }
+    urls: ["http://freelancestatus.com"]
+    summary:
+      de: "Anzeige der eigenen Anfragen und Kunden/Interessenten aus freelancestatus.com"
+      en: "iPhone App to display Requests and Clients from an freelancestatus.com account"
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "Objective-C, iPhone 3.1 SDK, XML, Webservices, Anbindung Merb-basiertes Backend"
+      en: "Objective-C, iPhone 3.1 SDK, XML, Webservices, Integration with Merb-based Backend (Ruby)"
+
+  - id: goodstock-relaunch
+    title: { de: "GOODSTOCK RELAUNCH", en: "GOODSTOCK RELAUNCH" }
+    company: { de: "Goodstock / Netempire AG", en: "Goodstock / Netempire AG" }
+    urls: ["http://goodstock.eu"]
+    summary:
+      de: "Relaunch der Goodstock Website (Online Shop für HDR Premium Photography)"
+      en: "Goodstock Website Relaunch (Online Shop for HDR Premium Photography)"
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "Ruby 1.8, Rails 2.3.2, mySQL5, ImageMagick, Ajax, Prototype"
+      en: "Ruby 1.8, Rails 2.3.2, mySQL5, ImageMagick, Ajax, Prototype"
+
+  - id: splus
+    start: 2009
+    title: { de: "SPLUS", en: "SPLUS" }
+    company: { de: "Sparkasse Köln-Bonn / Netempire AG", en: "Sparkasse Koeln-Bonn / Netempire AG" }
+    summary:
+      de: "Interne Anwendung zur Personalabrechnung"
+      en: "Internal Banking Application (HR)"
+    tasks:
+      de: "Software Entwicklung"
+      en: "Software Development"
+    tech:
+      de: "JRuby (Ruby 1.8), JBoss 4.2.3 (War File Deployment mit Warbler), Oracle 9i (JDBC), Rails 2.2, SOAP Webservices (soap4r)"
+      en: "JRuby (Ruby 1.8), JBoss 4.2.3 (War File Deployment with Warbler), Oracle 9i (JDBC), Rails 2.2, SOAP Webservices (soap4r)"
+
+  - id: bannerserver
+    title: { de: "BANNERSERVER", en: "BANNERSERVER" }
+    company: { de: "Netempire AG", en: "Netempire AG" }
+    summary:
+      de: "Ausfallsicherer auf Amazon S3 basierender Bannerserver bzw. Banner Editor (Banner werden als HTML Iframe komplett aus Amazon S3 ausgeliefert / das Tracking geht zurueck in den Bannerserver)"
+      en: "Failsafe Amazon S3 based Bannerserver / Banner Editor (Banner are published to and served from Amazon S3 as HTML IFrame's / Tracking goes back to the Bannerserver)"
+    tasks:
+      de: "System Architektur, Software Entwicklung"
+      en: "System Architecture, Software Development"
+    tech:
+      de: "Ruby 1.8, Rails 2.3.2, File Uploads, Imagemagick, mySQL5, Amazon S3, Banner, Flash Banner"
+      en: "Ruby 1.8, Rails 2.3.2, File Uploads, Imagemagick, mySQL5, Amazon S3, Banner, Flash Banner"
+
+  - id: uniiks
+    title: { de: "UNIIKS CAREER NETWORK", en: "UNIIKS CAREER NETWORK" }
+    company: { de: "forumtelemedia Verlags GmbH & Co. KG", en: "forumtelemedia Verlags GmbH & Co. KG" }
+    urls: ["http://www.uniiks.com"]
+    summary:
+      de: "Uniiks Career Network / LLM.Uniiks.com / MBA.Uniiks.com / BM.Uniiks.com"
+      en: "Uniiks Career Network / LLM.Uniiks.com / MBA.Uniiks.com / BM.Uniiks.com"
+    tasks:
+      de: "Software Entwicklung / Systemadministration"
+      en: "Software Development / Systemadministration"
+    tech:
+      de: "Ruby 1.8, Debian Linux, Mac OSX, mySQL 5, Rails 2.1, REST Webservices (ActiveResource), Ajax/Prototype, Ferret, Amazon S3, Agile, TDD, Scrum"
+      en: "Ruby 1.8, Debian Linux, Mac OSX, mySQL 5, Rails 2.1, REST Webservices (ActiveResource), Ajax/Prototype, Ferret, Amazon S3, Agile, TDD, Scrum"
+
+  - id: ephunk
+    title: { de: "EPHUNK", en: "EPHUNK" }
+    company: { de: "ephunk Limited", en: "ephunk Limited" }
+    urls: ["http://www.ephunk.net"]
+    tasks:
+      de: "Software Entwicklung / Dokumentation"
+      en: "Software Development / Documentation"
+    tech:
+      de: "Ruby 1.8, Rails 2.0, mySQL 5, Sphinx, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster)"
+      en: "Ruby 1.8, Rails 2.0, mySQL 5, Sphinx, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster)"
+
+  - id: stylespotted
+    title: { de: "STYLESPOTTED", en: "STYLESPOTTED" }
+    company: { de: "Spotted Media", en: "Spotted Media" }
+    urls: ["http://www.stylespotted.com"]
+    summary:
+      de: "Web 2.0 / Social Network / Local Search"
+      en: "Web 2.0 / Social Network / Local Search"
+    tasks:
+      de: "Software Entwicklung & System Architektur / Beratung"
+      en: "Software Development & System Architecture / Scrum Master"
+    tech:
+      de: "Ruby 1.8, Rails 2.0, Google Maps, mySQL 5, Sphinx, Prototype/Ajax, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster), Agile, Scrum, TDD"
+      en: "Ruby 1.8, Rails 2.0, Google Maps, mySQL 5, Sphinx, Prototype/Ajax, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster), Agile, Scrum, TDD"
+
+  - id: dhl
+    title: { de: "DHL WEB 2.0 ANWENDUNG", en: "DHL WEB 2.0 APPLICATION" }
+    company: { de: "DHL / Netempire AG", en: "DHL / Netempire AG" }
+    urls: ["http://www.dhl.de"]
+    tasks:
+      de: "Software Entwicklung (Ruby on Rails)"
+      en: "Software Development (Ruby on Rails)"
+    tech:
+      de: "Ruby 1.8, Rails 2.0, mySQL 5, Prototype/Ajax, Linux, Mac OSX, TDD, RSpec"
+      en: "Ruby 1.8, Rails 2.0, mySQL 5, Prototype/Ajax, Linux, Mac OSX, TDD, RSpec"
+
+  - id: bzl-3
+    start: 2010
+    title: { de: "BZL SENDUNGSVERFOLGUNG 3.0", en: "BZL TRACK AND TRACE 3.0" }
+    company: { de: "Deutsche Post AG / Netempire AG", en: "Deutsche Post World Net / Netempire AG" }
+    urls: ["http://www.deutschepost.de"]
+    tasks:
+      de: "Software Entwicklung (Java)"
+      en: "Software Development (Java)"
+    tech:
+      de: "JDK 5, J2EE (Servlets, JSP, EJB), BEA Weblogic 9.2 Cluster, Solaris, Oracle 10g, Struts2, XML, Webservices (Axis2), JPA mit Hibernate, Spring 2 Framework, Javascript, Google Maps"
+      en: "JDK 5, J2EE (Servlets, JSP, EJB), BEA Weblogic 9.2 Cluster, Solaris, Oracle 10g, Struts2, XML, Webservices (Axis2), JPA with Hibernate, Spring 2 Framework, Javascript, Google Maps"
+
+  - id: townster
+    title: { de: "TOWNSTER", en: "TOWNSTER" }
+    company: { de: "Netlabs GmbH", en: "Netlabs GmbH" }
+    urls: ["http://www.townster.de"]
+    summary:
+      de: "Web 2.0 / Social Local Search"
+      en: "Web 2.0 / Social Local Search"
+    tasks:
+      de: "Software Entwicklung & System Architektur / Scrum Master"
+      en: "Software Development & System Architecture / Scrum Master"
+    tech:
+      de: "Ruby 1.8, Rails 1.2, Google Maps, mySQL 5, Ajax, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster), Agile, Scrum, TDD"
+      en: "Ruby 1.8, Rails 1.2, Google Maps, mySQL 5, Ajax, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster), Agile, Scrum, TDD"
+
+  - id: llm-uniiks
+    title: { de: "LLM.UNIIKS.COM / UNIIKS CAREER NETWORK", en: "LLM.UNIIKS.COM / UNIIKS CAREER NETWORK" }
+    company: { de: "forumtelemedia GmbH / uniiks GmbH", en: "forumtelemedia GmbH" }
+    urls: ["http://llm.uniiks.com"]
+    tasks:
+      de: ""
+      en: "Software Development (Ruby on Rails) / Scrum Consulting"
+    tech:
+      de: "Ruby 1.8, Linux, Mac OSX, mySQL 5, Rails 1.2, Ajax, Agile, TDD, Scrum"
+      en: "Ruby 1.8, Linux, Mac OSX, mySQL 5, Rails 1.2, Ajax, Agile, Scrum, TDD"
+
+  - id: online-kredit
+    start: 2006
+    title: { de: "ONLINE KREDIT SYSTEM 3.0", en: "ONLINE CREDIT SYSTEM 3.0" }
+    company: { de: "SWK Bank / Netempire AG", en: "SWK Bank / Netempire AG" }
+    urls: ["http://www.swkbank.de"]
+    tasks:
+      de: ""
+      en: "Software Development (Java)"
+    tech:
+      de: "JDK 5, J2EE (Servlets), Tomcat 5.5, Linux, PostgreSQL, Corba (Jacorb), XML, Webservices (Axis), Spring Framework (IOC, ORM, AOP), iBatis SQL-Maps, PDF Lib"
+      en: "JDK 5, J2EE (Servlets), Tomcat 5.5, Linux, PostgreSQL, Corba (Jacorb), XML, Webservices (Axis), Spring Framework (IOC, ORM, AOP), iBatis SQL-Maps, PDF Lib"
+
+  - id: design-related
+    title: { de: "DESIGN:RELATED", en: "DESIGN:RELATED" }
+    company: { de: "Design Related LLC", en: "Design Related LLC" }
+    urls: ["http://www.designrelated.com"]
+    summary:
+      de: "Web 2.0 / Social Networking Site für Designer und Kreative"
+      en: "Web 2.0 / Social Networking"
+    tech:
+      de: "Ruby 1.8, Linux, Mac OSX, mySQL 5, Rails 1.2, Ajax, Clustering (nginx, mongrel, mongrel_cluster)"
+      en: "Ruby 1.8, Linux, mySQL 5, Rails 1.2, Ajax, Clustering (nginx, mongrel, mongrel_cluster)"
+
+  - id: goodstock
+    title: { de: "GOODSTOCK", en: "GOODSTOCK" }
+    company: { de: "Milk / Netempire AG", en: "Milk / Netempire AG" }
+    urls: ["http://www.goodstock.de"]
+    summary:
+      de: "HDR-Image Online-Shop"
+      en: "HDR-Image Online-Shop"
+    tasks:
+      de: ""
+      en: "Software Development (Ruby on Rails)"
+    tech:
+      de: "Ruby 1.8, Linux, mySQL, Rails 1.0, Ajax"
+      en: "Ruby 1.8, Linux, mySQL, Rails 1.0, Ajax"
+
+  - id: bzl-2
+    start: 2005
+    title: { de: "BZL SENDUNGSVERFOLGUNG 2.0", en: "BZL TRACK AND TRACE / SNV CUSTOMER MANAGEMENT" }
+    company: { de: "Deutsche Post AG / Netempire AG", en: "Deutsche Post World Net / Netempire AG" }
+    urls: ["http://www.deutschepost.de"]
+    summary:
+      de: |
+        Deutsche Post AG - BZL Sendungsnummernverwaltung/Kundenverwaltung
+        Deutsche Post AG - BZL Sendungsverfolgung
+      en: ""
+    tasks:
+      de: ""
+      en: "Software Development (Java)"
+    tech:
+      de: "J2EE (Servlets, JSP, EJB, JMS), BEA Weblogic Cluster, Solaris, Oracle, Struts, XML, Webservices (Axis), Tomcat, Hibernate, Spring Framework"
+      en: "J2EE (Servlets, JSP, EJB, JMS), BEA Weblogic Cluster, Solaris, Oracle, Struts, XML, Webservices, Tomcat, Hibernate, Spring Framework"
+
+  - id: bzl-online
+    title: { de: "BZL ONLINE SERVICES / AMPROXY", en: "BZL TRACK AND TRACE ONLINE SERVICES / AMPROXY" }
+    company: { de: "Deutsche Post AG / Netempire AG", en: "Deutsche Post World Net / Netempire AG" }
+    summary:
+      de: "BZL Sendungsverfolgung Online Services (Frontend) und BZL Auftragsmanagement Webservice (AMProxy)"
+      en: "BZL Track and Trace Online Services and Ordermanagement webservice"
+    tasks:
+      de: ""
+      en: "Technical project management and software development of webapplications and webservices (mostly J2EE)"
+    tech:
+      de: "J2EE (Servlets, JSP, EJB), BEA Weblogic Cluster, Solaris, Oracle, Struts, XML, Webservices"
+      en: "J2EE (Servlets, JSP, EJB), BEA Weblogic Cluster, Solaris, Oracle, Struts, XML, Webservices"
+
+  - id: comin
+    title: { de: "COMIN EXTRANET / CMS", en: "COMIN EXTRANET / CMS" }
+    company: { de: "DaimlerChrysler / clicktivities AG", en: "DaimlerChrysler / clicktivities AG" }
+    summary:
+      de: "Software Entwicklung von Webapplikationen basierend auf dem internen Java Framework"
+      en: "Development of framework-based java webapplications"
+    tech:
+      de: "J2EE (Servlets), IBM Websphere, Solaris, Oracle, Custom Java Framework, XML"
+      en: "J2EE (Servlets), IBM Websphere, Solaris, Oracle, Custom Java Framework, XML"
+
+  - id: dotspowerpark
+    title: { de: "DOTSPOWERPARK", en: "DOTSPOWERPARK" }
+    company: { de: "dots'n daisies GmbH", en: "dots'n daisies GmbH" }
+    summary:
+      de: "Community und Portal Framework"
+      en: "Community and Portal Framework"
+    tasks:
+      de: "Fuehrende Rolle beim Design und der Entwicklung des Portal und Community Framework Produkts dotspowerpark"
+      en: ""
+    tech:
+      de: "PHP, Linux, Oracle"
+      en: "PHP, Linux, Oracle"
+
+  - id: projektpilot
+    title: { de: "PROJEKTPILOT", en: "PROJEKTPILOT" }
+    company: { de: "dots'n daisies GmbH", en: "dots'n daisies GmbH" }
+    summary:
+      de: "Webbasiertes Projektmanagement"
+      en: "Webbased Projectmanagement Tool"
+    tech:
+      de: "PHP, Linux, mySQL"
+      en: "PHP, Linux, mySQL"
+
+career:
+  - start: "04/2006"
+    title: { de: "Senior Software Entwickler / IT Berater", en: "IT Consultant / Senior Software Developer" }
+    company: { de: "selbstständig freiberuflich, Köln", en: "Independent Contractor/Freelancer, Cologne, Germany" }
+    tasks:
+      de: "Entwicklung von Apps und Webanwendungen inklusive Beratung, Konzeption, Qualitätssicherung und Optimierung"
+      en: "Development of webapplications and apps including consulting, development, deployment, scaling and optimization."
+
+  - start: "05/2004 - 03/2006"
+    title: { de: "Technik Vorstand (CTO)", en: "CTO" }
+    company: { de: "Netempire AG, Köln", en: "Netempire AG, Cologne, Germany" }
+    tasks:
+      de: "Beratung, technisches Projektmanagement und komplexe Software Entwicklung. Koordination der technischen Ausrichtung des Unternehmens."
+      en: "IT Consulting (J2EE), technical project management and complex software development. Coordination of the IT strategy of the company."
+
+  - start: "01/2003 - 05/2004"
+    title: { de: "Leiter Software Entwicklung", en: "Technical Lead" }
+    company: { de: "Netempire AG, Köln", en: "Netempire AG, Cologne, Germany" }
+    tasks:
+      de: "Technisches Projektmanagement und Software Entwicklung von Webapplikationen und Webservices (hauptsächlich J2EE)"
+      en: "Technical project management and software development of webapplications and webservices (mostly J2EE)"
+
+  - start: "08/2002 - 12/2002"
+    title: { de: "Senior Software Engineer", en: "Senior Software Engineer" }
+    company: { de: "clicktivities AG, Düsseldorf", en: "clicktivities AG, Duesseldorf, Germany" }
+    tasks:
+      de: "Software Entwicklung von Webapplikationen basierend auf dem internen Java Framework"
+      en: "Development of Framework based Java Webapplications"
+
+  - start: "09/2000 - 07/2002"
+    title: { de: "Leiter Software Entwicklung", en: "Technical Lead" }
+    company: { de: "pawils GmbH / dot's n daisies GmbH, Essen", en: "pawils GmbH / dots'n daisies GmbH, Essen, Germany" }
+    tasks:
+      de: "Führende Rolle beim Design und der Entwicklung des Portal und Community Framework Produkts dotspowerpark"
+      en: "Leading role in design and development of a portal and community framework product"
+
+  - start: "05/2000 - 08/2000"
+    title: { de: "Senior Webdeveloper", en: "Senior Webdeveloper" }
+    company: { de: "more interactive GmbH, Düsseldorf", en: "more interactive GmbH, Duesseldorf, Germany" }
+    tasks:
+      de: "Software Entwicklung von Portal Webapplikationen und Websites"
+      en: "Software development for portal web applications"
+    clients:
+      de: ["Sony Germany Microsites", "WAP/Mobile Portal für c-com one", "Norisbank", "Interne Tools und Entwicklung"]
+      en: ["Sony Germany Microsites", "WAP/Mobile Portal for c-com one", "Norisbank", "Internal Development"]
+    tech:
+      de: "PHP, ASP, Python/ZOPE, HTML"
+      en: "PHP, ASP, Python/ZOPE, HTML"
+
+  - start: "01/1999 - 05/2000"
+    title: { de: "Geschäftsführender Gesellschafter", en: "CTO/Founder" }
+    company: { de: "eins punkt null GmbH, Köln", en: "eins punkt null GmbH, Cologne, Germany" }
+    tasks:
+      de: "Geschäftsentwicklung, technische Geschäftsführung und Projektmanagement für verschiedene Kunden (hauptsächlich New Economy). Mitgründung der DINA6 AG, Berlin, Deutschland"
+      en: "Business development and technical project management (including software development) for various clients mostly from the new economy"
+    clients:
+      de: ["Volvo GmbH, Deutschland", "Steilman Corporate Fashion", "Dorint Hotels", "ebay/alando Deutschland", "dooyoo.de", "vaybee.de", "urbia.de", "dina6 AG", "Norisbank für more-interactive", "und weitere..."]
+      en: ["Volvo GmbH, Germany", "Steilman Corporate Fashion", "Dorint Hotels", "ebay/alando Germany", "dooyoo.de", "vaybee.de", "urbia.de", "dina6 AG", "Norisbank for more-interactive", "and more..."]
+    tech:
+      de: "PHP, JSP/Servlets, Linux, Oracle, mySQL, HTML"
+      en: "PHP, JSP/Servlets, Linux, Oracle, mySQL, HTML"
+
+  - start: "01/1998 - 12/1998"
+    title: { de: "Online Producer/Webdeveloper (selbstständig)", en: "Online Producer/Webdeveloper (Self-Employed)" }
+    company: { de: "kiessler newmedia, Essen", en: "kiessler newmedia, Essen, Germany" }
+    tasks:
+      de: "Projektmanagement und Umsetzung von Websites (konzeptionell, grafisch und technisch)"
+      en: "Project management and coordination of the development of web-based applications"
+    clients:
+      de: ["Canon GmbH, Germany für BMZ!FCA/Profact", "Dorint Hotels für rationet AG (Leverkusen, Deutschland)", "Daihatsu Deutschland GmbH für rationet AG (Leverkusen, Deutschland)", "und weitere..."]
+      en: ["Canon GmbH, Germany for BMZ!FCA/Profact", "Dorint Hotels for rationet AG (Leverkusen, Germany)", "Daihatsu Germany for rationet AG (Leverkusen/Germany)"]
+    tech:
+      de: "ASP, PHP, SQL Server, Linux, HTML"
+      en: "ASP, PHP, SQL Server, Linux, HTML"
+
+  - start: "02/1997 - 12/1998"
+    title: { de: "Online Producer/Webdeveloper", en: "Online Producer/Webdeveloper" }
+    company: { de: "selbstständig freiberuflich", en: "Self-Employed / Contractor, Essen, Germany" }
+    tasks:
+      de: "Design und Umsetzung von Websites"
+      en: "Design and development of web-based applications"
+    clients:
+      de: ["BBDO Interactive (Düsseldorf, Deutschland)", "Nordis, Heidelbach & Sawatzki (Essen, Deutschland)", "BMZ!FCA Düsseldorf/Profact (Essen, Deutschland)", "agenda-media (Münster, Deutschland)", "BOV (Essen, Deutschland)", "und weitere..."]
+      en: ["BBDO Interactive (Duesseldorf, Germany)", "Nordis, Heidelbach & Sawatzki (Essen, Germany)", "BMZ!FCA Duesseldorf/Profact (Essen, Germany)", "agenda-media (Muenster, Germany)", "BOV (Essen, Germany)", "and more..."]
+    tech:
+      de: "ASP, PHP, SQL Server, Linux, HTML"
+      en: "ASP, PHP, SQL Server, Linux, HTML"
+
+education:
+  - date: "05/2025"
+    title: { de: "AWS Certified AI Practitioner Zertifikat", en: "AWS Certified AI Practitioner certification" }
+    issuer: { de: "Amazon Web Services Training and Certification", en: "Amazon Web Services Training and Certification" }
+
+  - date: "06/2024"
+    title: { de: "AWS Certified Developer Zertifikat", en: "AWS Certified Developer certification" }
+    issuer: { de: "Amazon Web Services Training and Certification", en: "Amazon Web Services Training and Certification" }
+
+  - date: "04/2024"
+    title: { de: "AWS Certified Cloud Practitioner Zertifikat", en: "AWS Certified Cloud Practitioner certification" }
+    issuer: { de: "Amazon Web Services Training and Certification", en: "Amazon Web Services Training and Certification" }
+
+  - date: "12/2004"
+    title: { de: "Sun J2EE Web Component Developer Zertifikat", en: "Sun J2EE Web Component Developer Certification" }
+    issuer: { de: "Sun", en: "Sun" }
+
+  - date: "11/2004"
+    title: { de: "LPI (Linux) Level 1 Zertifikat", en: "LPI (Linux) Level 1 Certification" }
+    issuer: { de: "Linux Professional Institute", en: "Linux Professional Institute" }
+
+  - date: "2004"
+    title: { de: "BA Computer Sciences", en: "BA Computer Sciences" }
+    issuer: { de: "Fernuniversität Hagen, Hagen", en: "Fernuniversitaet Hagen, Hagen, Germany" }
+
+  - date: "08/2003"
+    title: { de: "SCJP Zertifikat / Sun Certified Java Programmer", en: "SCJP Certification / Sun Certified Java Programmer" }
+    issuer: { de: "Sun", en: "Sun" }
+
+  - date: "2001 - 2002"
+    title: { de: "Diplomstudiengang BWL", en: "BWL (Business)" }
+    issuer: { de: "Fernuniversität Hagen, Hagen", en: "Fernuniversitaet Hagen (University), Hagen, Germany" }
+
+  - date: "1995 - 1996"
+    title: { de: "Magisterstudiengang Soziologie", en: "Social sciences" }
+    issuer: { de: "Ruhr-Universität Bochum, Bochum", en: "University Bochum, Bochum, Germany" }
+
+  - date: "1994"
+    title: { de: "Abitur", en: "Highschool Graduation (Abitur)" }
+    issuer: { de: "Gymnasium Essen-Werden, Essen", en: "Gymnasium Essen-Werden (Highschool), Essen, Germany" }
+
+  - date: "1991"
+    title: { de: "Highschool Graduation (Schüleraustausch)", en: "Highschool Graduation / Exchange student" }
+    issuer: { de: "Darrington Highschool, Darrington, WA, USA", en: "Darrington Highschool, Darrington, WA, USA" }
