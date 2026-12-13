@@ -53,7 +53,11 @@
 #set page(
   paper: "a4",
   margin: (x: 2.0cm, y: 1.8cm),
-  numbering: "1 / 1",
+  numbering: (n, total) => if lang == "de" [
+    Seite #n von #total
+  ] else [
+    Page #n of #total
+  ],
 )
 #set text(font: ("Helvetica Neue", "Helvetica", "Arial"), size: 9.5pt)
 #set par(justify: false, leading: 0.55em)
@@ -77,9 +81,9 @@
     columns: (1fr, auto),
     column-gutter: 1cm,
     [
-      #text(size: 11pt)[#tr(meta.at("document_title"))]
+      #text(size: 11pt, fill: accent)[#tr(meta.at("document_title"))]
       #linebreak()
-      #text(size: 22pt, weight: "bold")[#meta.at("name")]
+      #text(size: 22pt, weight: "bold", fill: accent)[#meta.at("name")]
       #linebreak()
       #text(size: 9pt, fill: gray)[#L("updated"): #datetime.today().display("[day].[month].[year]")]
     ],
