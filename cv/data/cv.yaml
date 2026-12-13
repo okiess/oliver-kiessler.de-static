@@ -304,7 +304,7 @@ projects:
       - "https://play.google.com/store/apps/details?id=de.ipdeutschland.ilovemymedia&hl=de"
     summary:
       de: "Bestimmen Sie die Medienwelt von Morgen mit Ihrer Meinung mit!"
-      en: ""
+      en: "Help shape the media world of tomorrow with your opinion!"
     tasks:
       de: "Beratung, Software Entwicklung"
       en: "Consulting, Software Development"
@@ -388,7 +388,7 @@ projects:
       - "https://play.google.com/store/apps/details?id=de.ntv.mynewspanel&hl=de"
     summary:
       de: "Als n-tv-Zuschauer sind Sie gut informiert und vielseitig interessiert. Nehmen Sie regelmäßig an unseren Umfragen teil und sammeln Sie Prämienpunkte."
-      en: ""
+      en: "As an n-tv viewer you are well informed and broadly interested. Take part in our surveys regularly and collect bonus points."
     tasks:
       de: "Beratung, Software Entwicklung"
       en: "Consulting, Software Development"
@@ -428,7 +428,7 @@ projects:
       - "https://play.google.com/store/apps/details?id=de.ipdeutschland.ilovemymedia&hl=de"
     summary:
       de: "Bestimmen Sie die Medienwelt von Morgen mit Ihrer Meinung mit!"
-      en: ""
+      en: "Help shape the media world of tomorrow with your opinion!"
     tasks:
       de: "Beratung, Software Entwicklung"
       en: "Consulting, Software Development"
@@ -744,7 +744,7 @@ projects:
     company: { de: "forumtelemedia GmbH / uniiks GmbH", en: "forumtelemedia GmbH" }
     urls: ["http://llm.uniiks.com"]
     tasks:
-      de: ""
+      de: "Software Entwicklung (Ruby on Rails) / Scrum Beratung"
       en: "Software Development (Ruby on Rails) / Scrum Consulting"
     tech:
       de: "Ruby 1.8, Linux, Mac OSX, mySQL 5, Rails 1.2, Ajax, Agile, TDD, Scrum"
@@ -756,7 +756,7 @@ projects:
     company: { de: "SWK Bank / Netempire AG", en: "SWK Bank / Netempire AG" }
     urls: ["http://www.swkbank.de"]
     tasks:
-      de: ""
+      de: "Software Entwicklung (Java)"
       en: "Software Development (Java)"
     tech:
       de: "JDK 5, J2EE (Servlets), Tomcat 5.5, Linux, PostgreSQL, Corba (Jacorb), XML, Webservices (Axis), Spring Framework (IOC, ORM, AOP), iBatis SQL-Maps, PDF Lib"
@@ -781,7 +781,7 @@ projects:
       de: "HDR-Image Online-Shop"
       en: "HDR-Image Online-Shop"
     tasks:
-      de: ""
+      de: "Software Entwicklung (Ruby on Rails)"
       en: "Software Development (Ruby on Rails)"
     tech:
       de: "Ruby 1.8, Linux, mySQL, Rails 1.0, Ajax"
@@ -796,9 +796,11 @@ projects:
       de: |
         Deutsche Post AG - BZL Sendungsnummernverwaltung/Kundenverwaltung
         Deutsche Post AG - BZL Sendungsverfolgung
-      en: ""
+      en: |
+        Deutsche Post AG - BZL shipment number management / customer management
+        Deutsche Post AG - BZL track and trace
     tasks:
-      de: ""
+      de: "Software Entwicklung (Java)"
       en: "Software Development (Java)"
     tech:
       de: "J2EE (Servlets, JSP, EJB, JMS), BEA Weblogic Cluster, Solaris, Oracle, Struts, XML, Webservices (Axis), Tomcat, Hibernate, Spring Framework"
@@ -811,7 +813,7 @@ projects:
       de: "BZL Sendungsverfolgung Online Services (Frontend) und BZL Auftragsmanagement Webservice (AMProxy)"
       en: "BZL Track and Trace Online Services and Ordermanagement webservice"
     tasks:
-      de: ""
+      de: "Technisches Projektmanagement und Software Entwicklung von Webapplikationen und Webservices (hauptsächlich J2EE)"
       en: "Technical project management and software development of webapplications and webservices (mostly J2EE)"
     tech:
       de: "J2EE (Servlets, JSP, EJB), BEA Weblogic Cluster, Solaris, Oracle, Struts, XML, Webservices"
@@ -834,8 +836,8 @@ projects:
       de: "Community und Portal Framework"
       en: "Community and Portal Framework"
     tasks:
-      de: "Fuehrende Rolle beim Design und der Entwicklung des Portal und Community Framework Produkts dotspowerpark"
-      en: ""
+      de: "Führende Rolle beim Design und der Entwicklung des Portal und Community Framework Produkts dotspowerpark"
+      en: "Leading role in the design and development of the portal and community framework product dotspowerpark"
     tech:
       de: "PHP, Linux, Oracle"
       en: "PHP, Linux, Oracle"
