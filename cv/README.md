@@ -8,7 +8,9 @@ PDF (Typst) und DOCX (Pandoc) für Deutsch und Englisch erzeugt werden.
 ```
 cv/
 ├── data/cv.yaml          # EINZIGE Quelle der Wahrheit (de + en nebeneinander)
+├── assets/portrait.png   # Portrait (Headshot) für Kopfzeile
 ├── templates/cv.typ      # Typst-Template -> PDF
+├── templates/reference.docx  # Word-Styles (inkl. KeepTogether) für DOCX
 ├── scripts/build.py      # Build: yaml -> markdown -> DOCX (pandoc) + PDF (typst)
 ├── build/                # Zwischen-Markdown (generiert, nicht committet)
 ├── cv_okiess_de.pdf/.docx  # generierte Artefakte

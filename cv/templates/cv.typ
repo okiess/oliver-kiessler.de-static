@@ -54,13 +54,18 @@
 
 // --- header ------------------------------------------------------------------
 #block(breakable: false)[
-  #align(center)[
-    #text(size: 11pt)[#tr(meta.at("document_title"))]
-    #linebreak()
-    #text(size: 22pt, weight: "bold")[#meta.at("name")]
-    #linebreak()
-    #text(size: 9pt, fill: gray)[#L("updated"): #datetime.today().display("[day].[month].[year]")]
-  ]
+  #grid(
+    columns: (1fr, auto),
+    column-gutter: 1cm,
+    [
+      #text(size: 11pt)[#tr(meta.at("document_title"))]
+      #linebreak()
+      #text(size: 22pt, weight: "bold")[#meta.at("name")]
+      #linebreak()
+      #text(size: 9pt, fill: gray)[#L("updated"): #datetime.today().display("[day].[month].[year]")]
+    ],
+    align(top + right)[#image("../assets/portrait.png", width: 3.4cm)],
+  )
   #v(8pt)
   #align(center)[
     #let c = meta.at("contact")

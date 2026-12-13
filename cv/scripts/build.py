@@ -68,6 +68,10 @@ def gen_markdown(data, lang):
     c = m["contact"]
     lines = []
 
+    # portrait (top of first page)
+    lines.append(f"![{m['name']}](cv/assets/portrait.png){{ width=3cm }}")
+    lines.append("")
+
     # header
     lines.append(f"# {tr(m['document_title'], lang)}")
     lines.append("")
@@ -75,7 +79,9 @@ def gen_markdown(data, lang):
     lines.append("")
     lines.append(f"{L['updated']}: {datetime.date.today().strftime('%d.%m.%Y')}")
     lines.append("")
-    lines.append(f"**{c['street']}, {c['postal_code']} {tr(c['city'], lang)}, {tr(c['country'], lang)}**  ")
+    lines.append(
+        f"**{c['street']}, {c['postal_code']} {tr(c['city'], lang)}, {tr(c['country'], lang)}**  "
+    )
     lines.append(f"{tr(c['website'], lang)} - {c['email']}  ")
     lines.append(f"{c['linkedin']}")
     lines.append("")
@@ -98,6 +104,7 @@ def gen_markdown(data, lang):
     lines.append(f"*{L['projects_sub']}*")
     lines.append("")
     for p in data["projects"]:
+        lines.append('::: {custom-style="KeepTogether"}')
         lines.append(f"### {tr(p['title'], lang)}{period(p)}")
         lines.append("")
         for cl in tr(p["company"], lang).split("\n"):
@@ -117,6 +124,8 @@ def gen_markdown(data, lang):
             lines.append(f"**{L['tech']}:**  ")
             lines.append(tr(p["tech"], lang))
             lines.append("")
+        lines.append(":::")
+        lines.append("")
 
     # career
     lines.append(f"## {L['career']}")
@@ -167,9 +176,22 @@ def build():
         docx_out = os.path.join(OUT, f"cv_okiess_{lang}.docx")
         pdf_out = os.path.join(OUT, f"cv_okiess_{lang}.pdf")
 
-        subprocess.run(["pandoc", md_path, "-o", docx_out], check=True)
         subprocess.run(
-            ["typst", "compile", "--root", REPO, "--input", f"lang={lang}", TPL, pdf_out],
+            ["pandoc", md_path, "-o", docx_out,
+             "--reference-doc", os.path.join(REPO, "cv", "templates", "reference.docx")],
+            check=True,
+        )
+        subprocess.run(
+            [
+                "typst",
+                "compile",
+                "--root",
+                REPO,
+                "--input",
+                f"lang={lang}",
+                TPL,
+                pdf_out,
+            ],
             check=True,
         )
         print(f"built: {pdf_out}")
