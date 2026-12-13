@@ -177,8 +177,14 @@ def build():
         pdf_out = os.path.join(OUT, f"cv_okiess_{lang}.pdf")
 
         subprocess.run(
-            ["pandoc", md_path, "-o", docx_out,
-             "--reference-doc", os.path.join(REPO, "cv", "templates", "reference.docx")],
+            [
+                "pandoc",
+                md_path,
+                "-o",
+                docx_out,
+                "--reference-doc",
+                os.path.join(REPO, "cv", "templates", "reference.docx"),
+            ],
             check=True,
         )
         subprocess.run(
