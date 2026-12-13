@@ -83,7 +83,7 @@
     [
       #text(size: 11pt, fill: accent)[#tr(meta.at("document_title"))]
       #linebreak()
-      #text(size: 22pt, weight: "bold", fill: accent)[#meta.at("name")]
+      #text(size: 22pt, weight: "bold", fill: accent)[#tr(meta.at("name"))]
       #linebreak()
       #text(size: 9pt, fill: gray)[#L("updated"): #datetime.today().display("[day].[month].[year]")]
     ],

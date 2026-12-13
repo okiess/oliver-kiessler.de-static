@@ -3,7 +3,9 @@
 # `last_updated` is injected by the build script at generation time.
 
 meta:
-  name: "Oliver Kießler"
+  name:
+    de: "Oliver Kießler"
+    en: "Oliver Kiessler"
   document_title:
     de: "CURRICULUM VITAE VON"
     en: "CURRICULUM VITAE OF"

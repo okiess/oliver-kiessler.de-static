@@ -75,7 +75,7 @@ def gen_markdown(data, lang):
     # header
     lines.append(f"# {tr(m['document_title'], lang)}")
     lines.append("")
-    lines.append(f"**{m['name']}**")
+    lines.append(f"**{tr(m['name'], lang)}**")
     lines.append("")
     lines.append(f"{L['updated']}: {datetime.date.today().strftime('%d.%m.%Y')}")
     lines.append("")
