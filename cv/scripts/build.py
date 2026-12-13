@@ -69,7 +69,7 @@ def gen_markdown(data, lang):
     lines = []
 
     # portrait (top of first page)
-    lines.append(f"![{m['name']}](cv/assets/portrait.png){{ width=3cm }}")
+    lines.append(f"![](cv/assets/portrait.png){{ width=3cm }}")
     lines.append("")
 
     # header
