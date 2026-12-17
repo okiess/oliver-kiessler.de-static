@@ -22,11 +22,18 @@
 		// Disable animations/transitions until the page has loaded.
 			$body.addClass('is-loading');
 
-			$window.on('load', function() {
+			var onLoad = function() {
 				window.setTimeout(function() {
 					$body.removeClass('is-loading');
 				}, 100);
-			});
+			};
+
+			// jQuery 3.x may attach the load handler after the event has fired
+			// (e.g. on reload with cached assets), leaving is-loading stuck.
+			if (document.readyState === 'complete')
+				onLoad();
+			else
+				$window.on('load', onLoad);
 
 		// Touch?
 			if (skel.vars.touch)
