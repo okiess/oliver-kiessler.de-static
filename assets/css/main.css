@@ -3675,3 +3675,7 @@ p:has(> .homepage-link) { gap: var(--space-3) var(--space-8); }
 .services h3 { margin: var(--space-8) 0 var(--space-2) 0; }
 .services ul { margin-bottom: var(--space-4); }
 .services .cta h2 { margin-top: 0; }
+
+/* Root landing page: the name in the header is the h1, the claim is styled like an h1 */
+#header .logo h1.title { font: inherit; letter-spacing: inherit; line-height: inherit; color: inherit; text-transform: inherit; text-wrap: inherit; margin: 0; max-width: none; }
+#main > .inner > header > p.claim { font-family: var(--font-display); color: var(--color-ink); text-transform: none; font-size: var(--text-h1); font-weight: 500; line-height: 1.08; letter-spacing: -0.02em; max-width: 960px; text-wrap: balance; margin: 0 0 var(--space-8) 0; }
