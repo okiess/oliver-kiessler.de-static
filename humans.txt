@@ -1,11 +1,13 @@
 /* TEAM */
-Your title: Oliver Kießler
+Senior Fullstack Developer & AI Product Engineer: Oliver Kießler
 Site: https://oliver-kiessler.de
-Bluesky: okiessler.bsky.social
-Instagram: okiess
+LinkedIn: https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/
+GitHub: okiess
+X: okiess
+Instagram: okiessler
 Location: Cologne, Germany
 
 /* SITE */
-Last update: 2026/11/29
+Last update: 2026/12/18
 Standards: HTML5, CSS3
 Software: VS Code, Claude Code, OpenCode, Pi
