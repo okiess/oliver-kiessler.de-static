@@ -57,8 +57,11 @@
 			"@graph": [
 				{
 					"@type": "Person",
+					"@id": "https://oliver-kiessler.de/#person",
 					"name": "Oliver Kießler",
-					"url": "https://oliver-kiessler.de",
+					"alternateName": "Oliver Kiessler",
+					"url": "https://oliver-kiessler.de/",
+					"image": "https://oliver-kiessler.de/images/logo-oliver-kiessler.jpg",
 					"jobTitle": "Senior Fullstack Entwickler & AI Product Engineer",
 					"description": "Freiberuflicher Senior Fullstack Entwickler und AI Product Engineer aus Köln mit 30 Jahren Berufserfahrung. Spezialisiert auf TypeScript, Node.js, Angular und AWS. Agentic Coding einführen oder verbessern.",
 					"address": {
@@ -68,6 +71,10 @@
 						"postalCode": "50858",
 						"addressCountry": "DE"
 					},
+					"knowsLanguage": [
+						"de",
+						"en"
+					],
 					"knowsAbout": [
 						"Agentic Coding",
 						"TypeScript",
@@ -75,32 +82,62 @@
 						"Angular",
 						"AWS",
 						"Claude Code",
-						"KI-gestützte Softwareentwicklung",
+						"KI-Softwareentwicklung",
+						"KI-Agenten",
 						"Multi-Agent-Systeme"
 					],
 					"sameAs": [
 						"https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/",
 						"https://github.com/okiess",
-						"https://x.com/okiess"
-					]
+						"https://x.com/okiess",
+						"https://instagram.com/okiessler"
+					],
+					"worksFor": {
+						"@id": "https://oliver-kiessler.de/#business"
+					}
 				},
 				{
 					"@type": "ProfessionalService",
+					"@id": "https://oliver-kiessler.de/#business",
 					"name": "Oliver Kießler – Agentic Coding & Fullstack Entwicklung",
-					"url": "https://oliver-kiessler.de",
-					"description": "Individuelle Web- und Cloud-Anwendungen für Unternehmen. Agentic Coding einführen oder verbessern für schnellere Lieferung und bessere Ergebnisse.",
-					"provider": {
-						"@type": "Person",
-						"name": "Oliver Kießler"
+					"url": "https://oliver-kiessler.de/",
+					"image": "https://oliver-kiessler.de/images/logo-oliver-kiessler.jpg",
+					"description": "Individuelle Web- und Cloud-Anwendungen für Unternehmen mit TypeScript, Node.js, Angular und AWS. Agentic Coding einführen oder verbessern.",
+					"address": {
+						"@type": "PostalAddress",
+						"addressLocality": "Köln",
+						"addressRegion": "Nordrhein-Westfalen",
+						"postalCode": "50858",
+						"addressCountry": "DE"
 					},
-					"areaServed": "Deutschland, Österreich, Schweiz",
+					"founder": {
+						"@id": "https://oliver-kiessler.de/#person"
+					},
+					"areaServed": [
+						"Deutschland",
+						"Österreich",
+						"Schweiz"
+					],
 					"serviceType": [
 						"Fullstack Softwareentwicklung",
 						"Agentic Coding",
 						"AWS Cloud-Entwicklung",
 						"KI-Integration",
-						"TypeScript / NodeJS / Angular Entwicklung"
+						"TypeScript / Node.js / Angular Entwicklung"
 					]
+				},
+				{
+					"@type": "WebSite",
+					"@id": "https://oliver-kiessler.de/#website",
+					"url": "https://oliver-kiessler.de/",
+					"name": "Oliver Kießler",
+					"inLanguage": [
+						"de",
+						"en"
+					],
+					"publisher": {
+						"@id": "https://oliver-kiessler.de/#person"
+					}
 				}
 			]
 		}
