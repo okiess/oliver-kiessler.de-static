@@ -56,8 +56,11 @@
 			"@graph": [
 				{
 					"@type": "Person",
-					"name": "Oliver Kiessler",
-					"url": "https://oliver-kiessler.de",
+					"@id": "https://oliver-kiessler.de/#person",
+					"name": "Oliver Kießler",
+					"alternateName": "Oliver Kiessler",
+					"url": "https://oliver-kiessler.de/",
+					"image": "https://oliver-kiessler.de/images/logo-oliver-kiessler.jpg",
 					"jobTitle": "Senior Fullstack Developer & AI Product Engineer",
 					"description": "Freelance Senior Fullstack Developer and AI Product Engineer based in Cologne, Germany with 30 years of professional experience. Specialized in TypeScript, Node.js, Angular and AWS. I help you introduce or improve Agentic Coding.",
 					"address": {
@@ -67,6 +70,10 @@
 						"postalCode": "50858",
 						"addressCountry": "DE"
 					},
+					"knowsLanguage": [
+						"de",
+						"en"
+					],
 					"knowsAbout": [
 						"Agentic Coding",
 						"AI software development",
@@ -81,19 +88,35 @@
 					"sameAs": [
 						"https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/",
 						"https://github.com/okiess",
-						"https://x.com/okiess"
-					]
+						"https://x.com/okiess",
+						"https://instagram.com/okiessler"
+					],
+					"worksFor": {
+						"@id": "https://oliver-kiessler.de/#business"
+					}
 				},
 				{
 					"@type": "ProfessionalService",
+					"@id": "https://oliver-kiessler.de/#business",
 					"name": "Oliver Kiessler – Fullstack Development & Agentic Coding",
-					"url": "https://oliver-kiessler.de",
+					"url": "https://oliver-kiessler.de/",
+					"image": "https://oliver-kiessler.de/images/logo-oliver-kiessler.jpg",
 					"description": "Custom web and AWS cloud applications built with TypeScript, Node.js and Angular. Introduce or improve Agentic Coding for faster delivery and better results.",
-					"provider": {
-						"@type": "Person",
-						"name": "Oliver Kiessler"
+					"address": {
+						"@type": "PostalAddress",
+						"addressLocality": "Cologne",
+						"addressRegion": "North Rhine-Westphalia",
+						"postalCode": "50858",
+						"addressCountry": "DE"
 					},
-					"areaServed": "Germany, Austria, Switzerland",
+					"founder": {
+						"@id": "https://oliver-kiessler.de/#person"
+					},
+					"areaServed": [
+						"Germany",
+						"Austria",
+						"Switzerland"
+					],
 					"serviceType": [
 						"Fullstack Software Development",
 						"Agentic Coding",
@@ -101,6 +124,19 @@
 						"AI Integration",
 						"TypeScript / Node.js / Angular Development"
 					]
+				},
+				{
+					"@type": "WebSite",
+					"@id": "https://oliver-kiessler.de/#website",
+					"url": "https://oliver-kiessler.de/",
+					"name": "Oliver Kießler",
+					"inLanguage": [
+						"de",
+						"en"
+					],
+					"publisher": {
+						"@id": "https://oliver-kiessler.de/#person"
+					}
 				}
 			]
 		}
@@ -116,7 +152,7 @@
 
 							<!-- Logo -->
 								<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home">
-									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" /></span><span class="title">Oliver Kiessler</span>
+									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><span class="title">Oliver Kiessler</span>
 								</a>
 
 							<!-- Nav -->
@@ -173,7 +209,7 @@
 <section class="tiles" style="margin-top: -30px;">
 	<article class="style1">
 		<span class="image" style="max-height: 248px;">
-			<img src="/images/screenshots/scobees.png" title="Typescript, Node, NestJS, Postgres, Angular" alt="Typescript, Node, NestJS, Postgres, Angular" />
+			<img src="/images/screenshots/scobees.png" title="Typescript, Node, NestJS, Postgres, Angular" alt="Typescript, Node, NestJS, Postgres, Angular" width="279" height="279" />
 		</span>
 		<a href="/en/projects.html#1" title="Scobees – FullStack development with Agentic Coding">
 			<h2>Scobees - FullStack development with Agentic Coding</h2>
@@ -187,7 +223,7 @@
   </article>
   <article class="style1">
 		<span class="image" style="max-height: 248px;">
-			<img src="/images/screenshots/samson.png" title="Typescript, Node, AWS, MongoDB" alt="Typescript, Node, AWS, MongoDB" />
+			<img src="/images/screenshots/samson.png" title="Typescript, Node, AWS, MongoDB" alt="Typescript, Node, AWS, MongoDB" width="279" height="279" loading="lazy" />
 		</span>
 		<a href="/en/projects.html#2" title="Samson D41 – FullStack development">
 			<h2>Samson - FullStack development</h2>
@@ -201,7 +237,7 @@
   </article>
   <article class="style1">
 		<span class="image" style="max-height: 248px;">
-			<img src="/images/screenshots/isure.png" title="Angular, Web" alt="Cloud developer, AWS Lambda" />
+			<img src="/images/screenshots/isure.png" title="Angular, Web" alt="Cloud developer, AWS Lambda" width="558" height="404" loading="lazy" />
 		</span>
 		<a href="/en/projects.html#3" title="iSure – Webapp and AWS API Backend">
 			<h2>iSure -<br/> Webapp and API Backend</h2>
