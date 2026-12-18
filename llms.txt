@@ -1,0 +1,35 @@
+# Oliver Kießler
+
+> Senior Fullstack Entwickler und AI Product Engineer aus Köln mit 30 Jahren Berufserfahrung. TypeScript, Node.js, Angular, AWS. Ich baue Web- und Cloud-Anwendungen und helfe Ihnen, Agentic Coding einzuführen oder zu verbessern.
+
+Die KI ist schnell. Aber sie hat keine 30 Jahre Berufserfahrung.
+
+## Leistungen
+
+- [Meine Dienstleistungen](https://oliver-kiessler.de/de/meine-dienstleistungen.html): Web- und Cloud-Software von der Idee bis zum Produkt mit Agentic Coding. Einführung im Team, KI-Integration, Vibe Code Cleanup und AI Code Rescue, AWS und Beratung. Aus Köln, remote im DACH-Raum.
+- [KI für Unternehmen](https://oliver-kiessler.de/de/ki-llm-loesungen-fuer-unternehmen.html): Schnellere Softwareentwicklung durch Agentic Coding, KI-Automatisierung mit n8n und KI-Agenten, Agentic Coding im Team einführen oder verbessern. Senior Fullstack Entwickler mit 30 Jahren Berufserfahrung.
+- [AWS zertifizierter Entwickler](https://oliver-kiessler.de/de/aws-zertifizierter-entwickler.html): AWS Certified Developer: Cloud-native Anwendungen, Serverless, Container & Datenbanken – sicher & skalierbar. Umgesetzt mit Agentic Coding und 30 Jahren Berufserfahrung.
+
+## Über mich
+
+- [Startseite](https://oliver-kiessler.de/de/index.html): Senior Fullstack Entwickler und AI Product Engineer aus Köln mit 30 Jahren Berufserfahrung. TypeScript, Node.js, Angular, AWS. Ich baue Web- und Cloud-Anwendungen und helfe Ihnen, Agentic Coding einzuführen oder zu verbessern.
+- [Über mich](https://oliver-kiessler.de/de/ueber_mich.html): Über mich: Senior Fullstack Entwickler & Berater aus Köln – zuverlässig und hands-on. Ich helfe Ihnen, Agentic Coding einzuführen oder zu verbessern.
+- [Lebenslauf](https://oliver-kiessler.de/de/lebenslauf.html): Lebenslauf von Oliver Kießler: Senior Fullstack Entwickler aus Köln mit 30 Jahren Berufserfahrung. TypeScript, Node.js, Angular, AWS und Agentic Coding.
+- [Projekte und Referenzen](https://oliver-kiessler.de/de/projekte.html): Kundenprojekte & Referenzen: Fullstack-Entwicklung mit TypeScript, Node.js, Angular & AWS – umgesetzt mit Agentic Coding.
+
+## English
+
+- [Home](https://oliver-kiessler.de/en/index.html): Freelance Senior Fullstack Developer and AI Product Engineer with 30 years of professional experience. TypeScript, Node.js, Angular, AWS. I build web & cloud applications and help teams adopt and optimize Agentic Coding.
+- [My services](https://oliver-kiessler.de/en/my-services.html): Web and cloud software from idea to product, built with agentic coding. I help teams adopt agentic coding or get more out of it, and I offer AI integration, Vibe Code Cleanup, AI Code Rescue and AWS expertise.
+- [AWS Certified Developer](https://oliver-kiessler.de/en/aws-certified-developer.html): AWS Certified Developer: cloud-native apps, serverless, containers & databases – secure & scalable. Delivered with agentic coding, backed by 30 years of experience.
+- [About me](https://oliver-kiessler.de/en/about.html): About me: Senior Fullstack Developer & Consultant with 30 years of experience – reliable and hands-on. Helping teams adopt and optimize Agentic Coding.
+- [CV](https://oliver-kiessler.de/en/cv.html): Oliver Kiessler's CV: Senior Fullstack Developer with 30 years of experience. TypeScript, Node.js, Angular, AWS and Agentic Coding.
+- [Projects and references](https://oliver-kiessler.de/en/projects.html): Client projects & references: Fullstack delivery with TypeScript, Node.js, Angular & AWS – built with Agentic Coding. Selected case studies.
+
+## Kontakt
+
+- Telefon: +49 221 95490120
+- [Kostenloses Erstgespräch buchen](https://tidycal.com/oliver-kiessler/30-minute-meeting)
+- [Impressum](https://oliver-kiessler.de/de/impressum.html)
+- [LinkedIn](https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/)
+- [GitHub](https://github.com/okiess)
