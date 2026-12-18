@@ -23,8 +23,8 @@ meta:
 profile:
   de: |
     Mein Name ist Oliver Kießler, ich bin freiberuflicher Fullstack-Softwareentwickler und AI Engineer aus Köln. Ich entwickle individuelle Webanwendungen und Cloud-Anwendungen für Unternehmen,
-    unter anderem mit TypeScript, Node.js und Angular. Ich kann Sie von der ersten Idee bis zum
-    fertigen Produkt durchgehend begleiten. Dabei arbeite ich konsequent mit
+    unter anderem mit TypeScript, Node.js und Angular. Als AI Product Engineer begleite ich Sie
+    durchgehend von der ersten Idee bis zum fertigen Produkt. Dabei arbeite ich konsequent mit
     Agentic Coding. KI-Agenten übernehmen die Detailplanung der Umsetzung,
     die Implementierung und das Review, ich entwerfe und steuere das System, in
     dem sie arbeiten. Architektur, Fachlogik und Qualitätsmaßstäbe gebe ich vor,
@@ -33,8 +33,8 @@ profile:
     My name is Oliver Kiessler. I'm a freelance full-stack software developer and
     AI engineer based in Cologne, Germany. I build custom web applications and
     cloud applications for businesses, using TypeScript, Node.js and Angular
-    among others. I can support you all the way from the first idea to the finished
-    product. My work is built on agentic coding: AI agents handle detailed
+    among others. As a remote AI Product Engineer, I support you all the way from
+    the first idea to the finished product. My work is built on agentic coding: AI agents handle detailed
     planning, implementation and review, while I design and run the system they
     work in. I define the architecture, the business logic and the quality
     standards, backed by 30 years of professional experience.
@@ -67,7 +67,7 @@ projects:
       en: "FullStack software development - Focus on backend (NestJS)"
     tech:
       de: "NodeJS 24, Typescript, NestJS 11, TypeORM / Postgres, Angular 22, Git / Gitlab, Jira, Claude Code"
-      en: "NodeJS 24, Typescript, NestJS 11, TypeORM / Postgres, Angular 22, Git / Gitlab, Jira"
+      en: "NodeJS 24, Typescript, NestJS 11, TypeORM / Postgres, Angular 22, Git / Gitlab, Jira, Claude Code"
 
   - id: samson-d41
     start: 2024
@@ -854,7 +854,7 @@ projects:
 
 career:
   - start: "04/2006"
-    title: { de: "Senior Software Entwickler / IT Berater", en: "IT Consultant / Senior Software Developer" }
+    title: { de: "Senior Software Entwickler / AI Product Engineer / IT Berater", en: "IT Consultant / Senior Software Developer / AI Product Engineer" }
     company: { de: "selbstständig freiberuflich, Köln", en: "Independent Contractor/Freelancer, Cologne, Germany" }
     tasks:
       de: "Entwicklung von Apps und Webanwendungen inklusive Beratung, Konzeption, Qualitätssicherung und Optimierung"
