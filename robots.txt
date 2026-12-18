@@ -6,5 +6,6 @@
 
 User-agent: *
 Disallow:
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://oliver-kiessler.de/sitemap.xml
