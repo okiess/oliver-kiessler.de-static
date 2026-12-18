@@ -6,3 +6,4 @@ AGENTS.md
 cv/build/
 docs/tasks/
 docs/plans/
+__pycache__/
