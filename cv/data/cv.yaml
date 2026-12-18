@@ -854,11 +854,11 @@ projects:
 
 career:
   - start: "04/2006"
-    title: { de: "Senior Software Entwickler / AI Product Engineer / IT Berater", en: "IT Consultant / Senior Software Developer / AI Product Engineer" }
+    title: { de: "Senior Fullstack Entwickler / AI Product Engineer / IT Berater", en: "Senior Fullstack Developer / AI Product Engineer / IT Consultant" }
     company: { de: "selbstständig freiberuflich, Köln", en: "Independent Contractor/Freelancer, Cologne, Germany" }
     tasks:
-      de: "Entwicklung von Apps und Webanwendungen inklusive Beratung, Konzeption, Qualitätssicherung und Optimierung"
-      en: "Development of webapplications and apps including consulting, development, deployment, scaling and optimization."
+      de: "Entwicklung von Web-, Cloud- und App-Anwendungen inklusive Beratung, Konzeption, Umsetzung, Qualitätssicherung und Optimierung. Seit 2025 mit Agentic Coding: KI-Agenten setzen um, Architektur und Qualitätsmaßstäbe gebe ich vor."
+      en: "Web, cloud and mobile application development, from consulting and concept through implementation to quality assurance and optimization. Since 2025 built on agentic coding, with AI agents doing the implementation while I set the architecture and quality standards."
 
   - start: "05/2004 - 03/2006"
     title: { de: "Technik Vorstand (CTO)", en: "CTO" }
