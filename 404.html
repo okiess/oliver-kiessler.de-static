@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 <head>
-  <title>The page you were looking for doesn't exist (404)</title>
+  <meta charset="utf-8">
+  <title>Seite nicht gefunden / Page not found (404) – Oliver Kießler</title>
+  <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Page not found (404) – the requested page doesn’t exist. Use the navigation to find what you’re looking for." />
+  <meta name="description" content="Seite nicht gefunden (404). Page not found (404)." />
   <style>
   :root {
     --color-bg: #f8f5f0; --color-surface: #ffffff; --color-ink: #1c1a17; --color-muted: #6b6259;
@@ -52,17 +54,21 @@
     font-size: 0.9375rem;
     color: var(--color-muted);
   }
+
+  a {
+    color: var(--color-accent-strong);
+  }
   </style>
 </head>
 
 <body>
-  <!-- This file lives in public/404.html -->
   <div class="dialog">
     <div>
-      <h1>The page you were looking for doesn't exist.</h1>
-      <p>You may have mistyped the address or the page may have moved.</p>
+      <h1>Seite nicht gefunden / Page not found</h1>
+      <p>Die Adresse ist falsch geschrieben oder die Seite wurde verschoben.</p>
+      <p lang="en">The address may be mistyped or the page may have moved.</p>
     </div>
-    <p>If you are the application owner check the logs for more information.</p>
+    <p><a href="/de/index.html">Zur Startseite</a> · <a href="/en/index.html" lang="en">Go to home page</a></p>
   </div>
 </body>
 </html>
