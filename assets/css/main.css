@@ -261,20 +261,17 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 .plate img { mix-blend-mode: multiply; }
 
 .tiles { display: grid; gap: clamp(1rem, 1.8vw, 1.75rem); margin-top: clamp(1.75rem, 4vw, 3.5rem); }
-.tiles article { position: relative; display: flex; flex-direction: column; background: var(--tint); transition: background-color 0.4s; }
-.tiles .plate { flex: 1; min-height: 17rem; padding: 2rem; background: inherit; }
-.tiles .plate img { max-height: 15rem; width: auto; transition: transform 0.9s var(--ease-out); }
+.tiles article { position: relative; display: flex; flex-direction: column; background: var(--tint); }
+.tiles .plate { flex: 1; min-height: 17rem; padding: 2rem; }
+.tiles .plate img { max-height: 15rem; width: auto; }
 .tiles article > a { display: block; padding: 0 clamp(1.25rem, 2vw, 2rem) clamp(1.25rem, 2vw, 2rem); color: var(--ink); text-decoration: none; }
-.tiles article > a::after { content: ''; position: absolute; inset: 0; }
+/* The card answers as one piece: a frame around image and text, nothing inside moves or changes */
+.tiles article > a::after { content: ''; position: absolute; inset: 0; border: 3px solid var(--brand); opacity: 0; transition: opacity 0.2s; }
 .tiles article > a:focus-visible { outline: 0; }
 .tiles article:focus-within:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; }
 .tiles h2 { font-size: clamp(1.35rem, 1.9vw, 1.75rem); letter-spacing: -0.02em; }
-.tiles .content { margin-top: 0.75rem; font-size: 1rem; line-height: 1.5; color: var(--muted); transition: color 0.4s; }
-@media (hover: hover) {
-	.tiles article:hover { background: #bcc6dc; }
-	.tiles article:hover .content { color: var(--ink); }
-	.tiles article:hover .plate img { transform: scale(1.07); }
-}
+.tiles .content { margin-top: 0.75rem; font-size: 1rem; line-height: 1.5; color: var(--muted); }
+@media (hover: hover) { .tiles article:hover > a::after { opacity: 1; } }
 @media (min-width: 800px) {
 	.tiles { grid-template-columns: 7fr 6fr; }
 	.tiles article:first-child { grid-row: span 2; }
@@ -282,9 +279,9 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 	.tiles article:first-child h2 { font-size: clamp(1.75rem, 3vw, 2.75rem); line-height: 1.05; }
 }
 @media (min-width: 1200px) {
-	.tiles article:not(:first-child) { display: grid; grid-template-columns: 5fr 7fr; align-items: end; }
+	.tiles article:not(:first-child) { display: grid; grid-template-columns: 5fr 7fr; align-items: center; }
 	.tiles article:not(:first-child) .plate { align-self: center; padding: 1.5rem 0 1.5rem 1.5rem; min-height: 20rem; }
-	.tiles article:not(:first-child) > a { padding-top: 2rem; }
+	.tiles article:not(:first-child) > a { padding-block: 2rem; }
 }
 .tiles-footer { margin-top: clamp(1.25rem, 2.5vw, 2rem); }
 .tiles-footer a { display: inline-flex; align-items: center; min-height: 3.25rem; padding: 0.6rem 1.6rem; border-radius: 99px; background: var(--ink); color: var(--paper); font-weight: 600; text-decoration: none; transition: background-color 0.25s, color 0.25s; }
@@ -369,7 +366,7 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 .project + .project { border-top: 1.5px solid var(--ink); }
 #main > .inner > .project:first-child { margin-top: 0; }
 .project .plate { min-height: 17rem; padding: 1.75rem; }
-.project .plate img { max-height: 15rem; width: auto; transition: transform 0.9s var(--ease-out); }
+.project .plate img { max-height: 15rem; width: auto; }
 .project h2 { overflow-wrap: anywhere; font-size: clamp(1.75rem, 3.5vw, 3.25rem); font-weight: 750; font-stretch: 108%; line-height: 1.04; letter-spacing: -0.03em; }
 .project .years { display: inline-block; font-weight: 400; font-stretch: 80%; letter-spacing: -0.015em; white-space: nowrap; }
 .project-body > p { max-width: 64ch; margin-top: 1rem; }
@@ -387,7 +384,6 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 	.project-media .plate { position: sticky; top: 5.5rem; min-height: 22rem; }
 	.project .plate img { min-width: 17.5rem; max-height: 18rem; object-fit: contain; }
 }
-@media (hover: hover) { .project:hover .plate img { transform: scale(1.05); } }
 
 .pagination { display: flex; flex-wrap: wrap; gap: 0.5rem; padding-top: 2.5rem; border-top: 1.5px solid var(--ink); }
 .pagination .button { width: 3.25rem; padding: 0; }
