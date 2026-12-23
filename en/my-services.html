@@ -1,9 +1,4 @@
 <!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
 <html lang="en">
 	<head>
 		<title>My services: Software with Agentic Coding</title>
@@ -15,7 +10,9 @@
 		<link rel="alternate" href="https://oliver-kiessler.de/en/my-services.html" hreflang="en" />
 		<link rel="alternate" href="https://oliver-kiessler.de/de/meine-dienstleistungen.html" hreflang="x-default" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href="/assets/fonts/monasans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/assets/css/main.css" />
+		<script src="/assets/js/site.js" defer></script>
 		<meta name="robots" content="all" />
 		<meta name="language" content="en" />
 		<meta name="author" content="Oliver Kiessler" />
@@ -46,9 +43,9 @@
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="manifest" href="/manifest.json" />
 		<link rel="author" href="humans.txt" />
-		<meta name="msapplication-TileColor" content="#f8f5f0" />
+		<meta name="msapplication-TileColor" content="#597498" />
 		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-		<meta name="theme-color" content="#f8f5f0" />
+		<meta name="theme-color" content="#597498" />
 		<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -127,55 +124,43 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="inner">
+				<header id="header">
+					<div class="inner">
+						<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home"><span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" width="128" height="128" /></span><span class="title">Oliver Kiessler</span></a>
+						<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+						<nav id="menu" aria-labelledby="menu-title">
+							<h2 id="menu-title">Pages</h2>
+							<ul class="pages">
+								<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
+								<li><a href="/en/my-services.html" aria-current="page" title="My services – Software with Agentic Coding">My services</a></li>
+								<li><a href="/en/about.html" title="About me">About me</a></li>
+								<li><a href="/en/projects.html" title="Projects &amp; references">Projects</a></li>
+								<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
+							</ul>
+							<ul class="lang">
+								<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
 
-							<!-- Logo -->
-								<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home">
-									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><span class="title">Oliver Kiessler</span>
-								</a>
+			<!-- Main -->
+					<main id="main">
+				<header class="masthead" data-rings="once">
+					<div class="inner">
+      <h1>My services</h1>
+					</div>
+				</header>
 
-							<!-- Nav -->
-								<nav>
-									<ul>
-										<li><a href="#menu">Menu</a></li>
-									</ul>
-								</nav>
+				<div class="inner">
 
-						</div>
-					</header>
 
-				<!-- Menu -->
-					<nav id="menu">
-						<h2>Pages</h2>
-						<ul>
-							<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
-							<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
-							<li><a href="/en/about.html" title="About me">About me</a></li>
-							<li><a href="/en/projects.html" title="Projects &amp; references">Projects</a></li>
-							<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
-						</ul>
-
-						<br/>
-
-						<ul>
-							<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-              <header>
-  <h1>My services</h1>
-</header>
-
-<div class="row uniform">
-  <div class="12u 12u$(medium) services">
     <p>As an AI Product Engineer, I support you all the way from the first idea to the finished product. My work is built on agentic coding: AI agents handle detailed planning, implementation and review, while I design and run the system they work in. I define the architecture, the business logic and the quality standards, backed by 30 years of professional experience. For you, that means the experience of a senior developer with the delivery capacity of a small team.</p>
     <p>If your team wants to work this way too, I'll help you introduce agentic coding or take it further. Not just as an outside consultant, but as a developer who works alongside your team day to day and shows how agents fit into your existing workflows.</p>
 
-    <h2>Bringing agentic coding to your team, or making it work better</h2>
+    <section class="split">
+  <h2>Bringing agentic coding to your team, or making it work better</h2>
+  <div class="split-body">
     <ul>
       <li>Analyzing your current approach and improving your pipeline, AGENTS.md configuration, skills and tools, and agent orchestration</li>
       <li>Fitting agents into your existing Git workflows and processes</li>
@@ -183,16 +168,24 @@
       <li>Hands-on training and coaching for teams and individuals, using your own project and stack</li>
       <li>Guardrails for your agents: coding standards, review steps and sign-offs</li>
     </ul>
+  </div>
+</section>
 
-    <h2>Building software with agentic coding</h2>
+<section class="split">
+  <h2>Building software with agentic coding</h2>
+  <div class="split-body">
     <ul>
       <li>Building new web and cloud applications, from concept to go-live</li>
       <li>Taking over, extending and modernizing existing applications</li>
       <li>Integrating AI/LLM models and AI features into your applications</li>
       <li>Troubleshooting and resolving development issues</li>
     </ul>
+  </div>
+</section>
 
-    <h2>Vibe code cleanup and AI code rescue</h2>
+<section class="split">
+  <h2>Vibe code cleanup and AI code rescue</h2>
+  <div class="split-body">
     <p>Many applications are now built in a few days with Lovable, Bolt, v0, Cursor, Claude Code or ChatGPT. That works well in a demo, but real users and real data surface the problems, such as security gaps, duplicated logic, missing error handling and tests that check nothing. The tool is rarely to blame. More often, nobody set the architecture or the quality bar. I take over such projects and turn them into maintainable applications.</p>
     <ul>
       <li>Code audit with a prioritized risk list, so you know what has to be fixed before going live</li>
@@ -200,8 +193,12 @@
       <li>AI code rescue for stalled projects where the AI only keeps patching in circles</li>
       <li>Adding tests, error handling and security, then continuing development with you or handing over to your team</li>
     </ul>
+  </div>
+</section>
 
-    <h2>Other services</h2>
+<section class="split">
+  <h2>Other services</h2>
+  <div class="split-body">
     <h3>Cloud and infrastructure</h3>
     <ul>
       <li><a href="/en/aws-certified-developer.html">AWS consulting, development and support</a></li>
@@ -220,8 +217,10 @@
       <li>Consultation and planning for online and app-based businesses</li>
       <li>Support with team and project planning for startups</li>
     </ul>
+  </div>
+</section>
 
-    <section class="cta">
+<section class="cta">
   <h2>Request a project or training</h2>
   <p>A short call is enough to find out what makes sense for your company. No sales pitch, no presentation, just a direct conversation between professionals.</p>
   <script type="text/javascript">
@@ -237,14 +236,11 @@
   </script>
   <a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call">Book a free intro call</a>
 </section>
-  </div>
-</div>
+				</div>
+			</main>
 
-						</div>
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
+			<!-- Footer -->
+					<footer id="footer" data-rings="still">
 						<div class="inner">
 							<section>
 								<h2>Contact</h2>
@@ -270,39 +266,35 @@
 										</span>
 									</span>
 									<br/>
-									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call">Book a free intro call</a>
+									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call" class="button">Book a free intro call</a>
 								</p>
 								<p>
 							</section>
 							<section>
 								<h2>Social Media</h2>
 
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" class="icon style2 fa-brands fa-linkedin" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://x.com/okiess" class="icon style2 fa-brands fa-x-twitter" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
-									<li><a href="https://github.com/okiess" class="icon style2 fa-brands fa-github" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
-									<li><a href="https://instagram.com/okiessler" class="icon style2 fa-brands fa-instagram" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
+								<ul class="footer-links">
+									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://x.com/okiess" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
+									<li><a href="https://github.com/okiess" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
+									<li><a href="https://instagram.com/okiessler" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
 								</ul>
 
-								<br/>
-
+								</section>
+							<section>
 								<h2>CV Download</h2>
 
-								<ul class="icons">
-                  <li><a href="/cv/cv_okiess_en.pdf" class="icon style2 fa-regular fa-file-pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
-									<li><a href="/cv/cv_okiess_en.docx" class="icon style2 fa-regular fa-file-word" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
+								<ul class="footer-links">
+                  <li><a href="/cv/cv_okiess_en.pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
+									<li><a href="/cv/cv_okiess_en.docx" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
 								<li>&copy; 2017-2026 Oliver Kiessler. All rights reserved</li><li><a href="/en/impressum.html">Site Notice</a></li>
 								<li><a href="/en/privacy.html">Privacy Policy</a></li>
-								<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
 							</ul>
 						</div>
 					</footer>
 			</div>
-
-			<!-- Scripts -->
-			<script src="/assets/js/combined.min.js"></script>
 	</body>
 </html>

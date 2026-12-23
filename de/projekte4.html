@@ -1,9 +1,4 @@
 <!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
 <html lang="de">
 	<head>
 		<title>Projekte – Web-Anwendungen &amp; Portale (Seite 4)</title>
@@ -18,7 +13,9 @@
 		<link rel="alternate" href="https://oliver-kiessler.de/en/projects4.html" hreflang="en" />
 		<link rel="alternate" href="https://oliver-kiessler.de/de/projekte4.html" hreflang="x-default" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href="/assets/fonts/monasans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/assets/css/main.css" />
+		<script src="/assets/js/site.js" defer></script>
 		<meta name="robots" content="all" />
 		<meta name="language" content="de" />
 		<meta name="author" content="Oliver Kießler" />
@@ -47,9 +44,9 @@
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="manifest" href="/manifest.json" />
 		<link rel="author" href="humans.txt" />
-		<meta name="msapplication-TileColor" content="#f8f5f0" />
+		<meta name="msapplication-TileColor" content="#597498" />
 		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-		<meta name="theme-color" content="#f8f5f0" />
+		<meta name="theme-color" content="#597498" />
 		<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -86,63 +83,47 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="inner">
+				<header id="header">
+					<div class="inner">
+						<a href="/de/index.html" class="logo" title="Oliver Kießler – Senior Fullstack Entwickler &amp; AI Product Engineer, Agentic Coding" rel="home"><span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kießler" width="128" height="128" /></span><span class="title">Oliver Kie&szlig;ler</span></a>
+						<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+						<nav id="menu" aria-labelledby="menu-title">
+							<h2 id="menu-title">Seiten</h2>
+							<ul class="pages">
+								<li><a href="/de/index.html" title="Startseite – Senior Fullstack Entwickler &amp; AI Product Engineer">Home</a></li>
+								<li><a href="/de/meine-dienstleistungen.html" title="Dienstleistungen – Software mit Agentic Coding">Dienstleistungen</a></li>
+								<li><a href="/de/ki-llm-loesungen-fuer-unternehmen.html" title="Agentic Coding und KI-Automatisierung für Unternehmen">KI &amp; Agentic Coding</a></li>
+								<li><a href="/de/ueber_mich.html" title="Über mich">Über mich</a></li>
+								<li><a href="/de/projekte.html" aria-current="page" title="Projekte &amp; Referenzen">Projekte</a></li>
+								<li><a href="/de/lebenslauf.html" title="Lebenslauf von Oliver Kießler">Lebenslauf</a></li>
+							</ul>
+							<ul class="lang">
+								<li><a href="/en/index.html" title="English version">English</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
 
-							<!-- Logo -->
-								<a href="/de/index.html" class="logo" title="Oliver Kießler – Senior Fullstack Entwickler &amp; AI Product Engineer, Agentic Coding" rel="home">
-									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kießler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><span class="title">Oliver Kie&szlig;ler</span>
-								</a>
+			<!-- Main -->
+					<main id="main">
+				<header class="masthead" data-rings="once">
+					<div class="inner">
+      <h1>Kunden Projekte (4)</h1>
+					</div>
+				</header>
 
-							<!-- Nav -->
-								<nav>
-									<ul>
-										<li><a href="#menu">Menu</a></li>
-									</ul>
-								</nav>
-
-						</div>
-					</header>
-
-				<!-- Menu -->
-					<nav id="menu">
-						<h2>Seiten</h2>
-						<ul>
-							<li><a href="/de/index.html" title="Startseite – Senior Fullstack Entwickler &amp; AI Product Engineer">Home</a></li>
-							<li><a href="/de/meine-dienstleistungen.html" title="Dienstleistungen – Software mit Agentic Coding">Dienstleistungen</a></li>
-							<li><a href="/de/ki-llm-loesungen-fuer-unternehmen.html" title="Agentic Coding und KI-Automatisierung für Unternehmen">KI &amp; Agentic Coding</a></li>
-							<li><a href="/de/ueber_mich.html" title="Über mich">Über mich</a></li>
-							<li><a href="/de/projekte.html" title="Projekte &amp; Referenzen">Projekte</a></li>
-							<li><a href="/de/lebenslauf.html" title="Lebenslauf von Oliver Kießler">Lebenslauf</a></li>
-						</ul>
-
-						<br/>
-
-						<ul>
-							<li><a href="/en/index.html" title="English version">English</a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-              <header>
-  <h1>Kunden Projekte (4)</h1>
-</header>
-
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+				<div class="inner">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/beko1.png" alt="Beko BBL Analyzer Integration" title="Beko BBL Analyzer Integration" width="233" height="190" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Beko BBL Analyzer Integration</h2>
 
-    <p>
+    <p class="client">
       <b>BallSide GmbH, Köln</b>
     </p>
 
@@ -150,31 +131,23 @@
       Umsetzung Ballside Statistikschnittstelle für die Basketball Bundesligen
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Beratung, System Architektur, Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Beratung, System Architektur, Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      Ruby 1.8.7, Rails 2.3.5, mySQL5, Ajax, Rest XML Webservices, Amazon EC2 &amp; S3
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>Ruby 1.8.7, Rails 2.3.5, mySQL5, Ajax, Rest XML Webservices, Amazon EC2 &amp; S3</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/Home.png" alt="BallSide" title="BallSide" width="286" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>BallSide</h2>
 
-    <p>
+    <p class="client">
       <b>BallSide GmbH, Köln</b>
     </p>
 
@@ -182,31 +155,23 @@
       Das Basketball Portal mit Statistiken für den Jugend- und Amateurbasketball (Web 2.0 / Social Network)
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Beratung, System Architektur, Software Entwicklung, Scrum Master
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Beratung, System Architektur, Software Entwicklung, Scrum Master</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      Ruby 1.8.7, Rails 2.3.5, mySQL5, ImageMagick, Ajax, Javascript/Prototype, Amazon EC2 &amp; S3, Google Charts API, PDF Generierung, PayPal API Anbindung, Twitter Anbindung (OAuth)
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>Ruby 1.8.7, Rails 2.3.5, mySQL5, ImageMagick, Ajax, Javascript/Prototype, Amazon EC2 &amp; S3, Google Charts API, PDF Generierung, PayPal API Anbindung, Twitter Anbindung (OAuth)</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/Fairytown.png" alt="fairytown" title="fairytown" width="288" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>fairytown</h2>
 
-    <p>
+    <p class="client">
       <b>fairytown UG, Hennef / Köln</b>
     </p>
 
@@ -214,31 +179,23 @@
       fairytown - Das Wunschportal (Web 2.0 / Social Network / Local Search)
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      System Architektur, Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>System Architektur, Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      Ruby 1.8.6, Rails 2.3.2, mySQL5, ImageMagick, Ajax, Javascript/Prototype, Amazon EC2 &amp; S3
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>Ruby 1.8.6, Rails 2.3.2, mySQL5, ImageMagick, Ajax, Javascript/Prototype, Amazon EC2 &amp; S3</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/Bild_1.png" alt="Goodstock Relaunch" title="Goodstock Relaunch" width="292" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Goodstock Relaunch</h2>
 
-    <p>
+    <p class="client">
       <b>Goodstock / Netempire AG, Köln</b>
     </p>
 
@@ -246,32 +203,24 @@
       Relaunch der Goodstock Website (Online Shop für HDR Premium Photography)
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      Ruby 1.8, Rails 2.3.2, mySQL5, ImageMagick, Ajax, Prototype
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>Ruby 1.8, Rails 2.3.2, mySQL5, ImageMagick, Ajax, Prototype</span></p>
   </div>
 </div>
 
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/splus.jpg" alt="SPlus" title="SPlus" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>SPlus (2009)</h2>
+  <div class="project-body">
+    <h2>SPlus <span class="years">(2009)</span></h2>
 
-    <p>
+    <p class="client">
       <b>Sparkasse K&ouml;ln-Bonn / Netempire AG, Köln</b>
     </p>
 
@@ -279,31 +228,23 @@
       Interne Anwendung zur Personalabrechnung
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      JRuby (Ruby 1.8), JBoss 4.2.3 (War File Deployment mit Warbler), Oracle 9i (JDBC), Rails 2.2, SOAP Webservices (soap4r)
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>JRuby (Ruby 1.8), JBoss 4.2.3 (War File Deployment mit Warbler), Oracle 9i (JDBC), Rails 2.2, SOAP Webservices (soap4r)</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/default.png" alt="Bannerserver" title="Bannerserver" width="285" height="186" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Bannerserver</h2>
 
-    <p>
+    <p class="client">
       <b>Netempire AG, Köln</b>
     </p>
 
@@ -311,31 +252,23 @@
       Ausfallsicherer auf Amazon S3 basierender Bannerserver bzw. Banner Editor (Banner werden als HTML iFrame komplett aus Amazon S3 ausgeliefert / das Tracking geht zurück in den Bannerserver)
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      System Architektur, Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>System Architektur, Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      Ruby 1.8, Rails 2.3.2, File Uploads, Imagemagick, mySQL5, Amazon S3, Banner, Flash Banner
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>Ruby 1.8, Rails 2.3.2, File Uploads, Imagemagick, mySQL5, Amazon S3, Banner, Flash Banner</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/uniiks.jpg" alt="Uniiks Career Network" title="Uniiks Career Network" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Uniiks Career Network</h2>
 
-    <p>
+    <p class="client">
       <b>forumtelemedia Verlags GmbH &amp; Co. KG, Hamburg</b>
     </p>
 
@@ -343,59 +276,43 @@
       Uniiks Career Network / LLM.Uniiks.com / MBA.Uniiks.com / BM.Uniiks.com
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung, Systemadministration
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung, Systemadministration</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien/Vorgehensweisen:</b><br/>
-      Ruby 1.8, Debian Linux, Mac OSX, mySQL 5, Rails 2.1, REST Webservices (ActiveResource), Ajax/Prototype, Ferret, Amazon S3, Agile, TDD, Scrum
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien/Vorgehensweisen:</b> <span>Ruby 1.8, Debian Linux, Mac OSX, mySQL 5, Rails 2.1, REST Webservices (ActiveResource), Ajax/Prototype, Ferret, Amazon S3, Agile, TDD, Scrum</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/ephunk.jpg" alt="ephunk" title="ephunk" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>ephunk</h2>
 
-    <p>
+    <p class="client">
       <b>ephunk Limited, Köln</b>
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung, Dokumentation
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung, Dokumentation</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien/Vorgehensweisen:</b><br/>
-      Ruby 1.8, Rails 2.0, mySQL 5, Sphinx, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster)
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien/Vorgehensweisen:</b> <span>Ruby 1.8, Rails 2.0, mySQL 5, Sphinx, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster)</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/stylespotted.jpg" alt="Stylespotted" title="Stylespotted" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Stylespotted</h2>
 
-    <p>
+    <p class="client">
       <b>Spotted Media, Köln</b>
     </p>
 
@@ -403,33 +320,23 @@
       Web 2.0 / Social Network / Local Search
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Beratung, System Architektur, Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Beratung, System Architektur, Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien/Vorgehensweisen:</b><br/>
-      Ruby 1.8, Rails 2.0, Google Maps, mySQL 5, Sphinx, Prototype/Ajax, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster), Agile, Scrum, TDD
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien/Vorgehensweisen:</b> <span>Ruby 1.8, Rails 2.0, Google Maps, mySQL 5, Sphinx, Prototype/Ajax, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster), Agile, Scrum, TDD</span></p>
   </div>
 </div>
-
-<br/>
 
 <p class="pagination">
   <a href="/de/projekte.html" class="button small"> 1 </a> <a href="/de/projekte2.html" class="button small"> 2 </a> <a href="/de/projekte3.html" class="button small"> 3 </a> <a href="/de/projekte4.html" class="button small special"> 4 </a> <a href="/de/projekte5.html" class="button small"> 5 </a> <a href="/de/projekte6.html" class="button small"> 6 </a>
 </p>
+				</div>
+			</main>
 
-						</div>
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
+			<!-- Footer -->
+					<footer id="footer" data-rings="still">
 						<div class="inner">
 							<section>
-								<a name="kontakt"></a>
-								<h2>Kontakt</h2>
+								<h2 id="kontakt">Kontakt</h2>
 								<p>
 									<span class="fn">Oliver Kie&szlig;ler</span><br />
 									<span class="adr">
@@ -452,39 +359,35 @@
 										</span>
 									</span>
 									<br/>
-									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Kostenloses Erstgespräch buchen">Kostenloses Erstgespräch buchen</a>
+									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Kostenloses Erstgespräch buchen" class="button">Kostenloses Erstgespräch buchen</a>
 								</p>
 							</section>
 							<section>
 								<h2>Social Media</h2>
 
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" class="icon style2 fa-brands fa-linkedin" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://x.com/okiess" class="icon style2 fa-brands fa-x-twitter" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
-									<li><a href="https://github.com/okiess" class="icon style2 fa-brands fa-github" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
-									<li><a href="https://instagram.com/okiessler" class="icon style2 fa-brands fa-instagram" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
+								<ul class="footer-links">
+									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://x.com/okiess" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
+									<li><a href="https://github.com/okiess" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
+									<li><a href="https://instagram.com/okiessler" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
 								</ul>
 
-								<br/>
-
+								</section>
+							<section>
 								<h2>Lebenslauf</h2>
 
-								<ul class="icons">
-									<li><a href="/cv/cv_okiess_de.pdf" class="icon style2 fa-regular fa-file-pdf" target="_blank" title="PDF CV Download (Deutsch)" rel="me"><span class="label">PDF Lebenslauf (de)</span></a></li>
-									<li><a href="/cv/cv_okiess_de.docx" class="icon style2 fa-regular fa-file-word" target="_blank" title="Word CV Download (Deutsch)" rel="me"><span class="label">Word Lebenslauf (de)</span></a></li>
+								<ul class="footer-links">
+									<li><a href="/cv/cv_okiess_de.pdf" target="_blank" title="PDF CV Download (Deutsch)" rel="me"><span class="label">PDF Lebenslauf (de)</span></a></li>
+									<li><a href="/cv/cv_okiess_de.docx" target="_blank" title="Word CV Download (Deutsch)" rel="me"><span class="label">Word Lebenslauf (de)</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
 								<li>&copy; 2017-2026 Oliver Kie&szlig;ler. All rights reserved</li>
 								<li><a href="/de/impressum.html">Impressum</a></li>
 								<li><a href="/de/datenschutz.html">Datenschutzerklärung</a></li>
-								<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
 							</ul>
 						</div>
 					</footer>
 			</div>
-
-			<!-- Scripts -->
-			<script src="/assets/js/combined.min.js"></script>
 	</body>
 </html>

@@ -1,9 +1,4 @@
 <!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
 <html lang="en">
 	<head>
 		<title>Oliver Kiessler – Projects &amp; References – Agentic Coding</title>
@@ -15,7 +10,9 @@
 		<link rel="alternate" href="https://oliver-kiessler.de/en/projects.html" hreflang="en" />
 		<link rel="alternate" href="https://oliver-kiessler.de/de/projekte.html" hreflang="x-default" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href="/assets/fonts/monasans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/assets/css/main.css" />
+		<script src="/assets/js/site.js" defer></script>
 		<meta name="robots" content="all" />
 		<meta name="language" content="en" />
 		<meta name="author" content="Oliver Kiessler" />
@@ -46,9 +43,9 @@
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="manifest" href="/manifest.json" />
 		<link rel="author" href="humans.txt" />
-		<meta name="msapplication-TileColor" content="#f8f5f0" />
+		<meta name="msapplication-TileColor" content="#597498" />
 		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-		<meta name="theme-color" content="#f8f5f0" />
+		<meta name="theme-color" content="#597498" />
 		<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -79,65 +76,50 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="inner">
+				<header id="header">
+					<div class="inner">
+						<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home"><span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" width="128" height="128" /></span><span class="title">Oliver Kiessler</span></a>
+						<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+						<nav id="menu" aria-labelledby="menu-title">
+							<h2 id="menu-title">Pages</h2>
+							<ul class="pages">
+								<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
+								<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
+								<li><a href="/en/about.html" title="About me">About me</a></li>
+								<li><a href="/en/projects.html" aria-current="page" title="Projects &amp; references">Projects</a></li>
+								<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
+							</ul>
+							<ul class="lang">
+								<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
 
-							<!-- Logo -->
-								<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home">
-									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><span class="title">Oliver Kiessler</span>
-								</a>
-
-							<!-- Nav -->
-								<nav>
-									<ul>
-										<li><a href="#menu">Menu</a></li>
-									</ul>
-								</nav>
-
-						</div>
-					</header>
-
-				<!-- Menu -->
-					<nav id="menu">
-						<h2>Pages</h2>
-						<ul>
-							<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
-							<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
-							<li><a href="/en/about.html" title="About me">About me</a></li>
-							<li><a href="/en/projects.html" title="Projects &amp; references">Projects</a></li>
-							<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
-						</ul>
-
-						<br/>
-
-						<ul>
-							<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-              <header>
-  <h1>Client projects</h1>
+			<!-- Main -->
+					<main id="main">
+				<header class="masthead" data-rings="once">
+					<div class="inner">
+      <h1>Client projects</h1>
 
   <p>
     Over 30 years I've worked in startups, built my own ventures and delivered projects for major enterprise clients. Whether you need someone to own the build or to strengthen your team, I'll help you ship reliably. My current projects are built with agentic coding.
   </p>
-</header>
+					</div>
+				</header>
 
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <a name="1"></a>
-    <div class="screenshot-box">
-      <img src="/images/screenshots/scobees.png" alt="Typescript, Node, NestJS, Postgres, Angular" title="Typescript, Node, NestJS, Postgres, Angular" width="279" height="279" />
+				<div class="inner">
+<div class="project" id="1">
+  <div class="project-media">
+    <div class="plate" style="view-transition-name: project-1">
+      <img class="logo-image" src="/images/screenshots/scobees.svg" alt="Typescript, Node, NestJS, Postgres, Angular" title="Typescript, Node, NestJS, Postgres, Angular" width="523" height="138" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>Scobees - FullStack development (2025 - 2026)</h2>
+  <div class="project-body">
+    <h2>Scobees - FullStack development <span class="years">(2025 - 2026)</span></h2>
 
-    <p>
+    <p class="client">
       <b>Scobees GmbH, Cologne/Germany</b><br/>
       <a href="https://scobees.com" target="_blank" title="Scobees">scobees.com</a>
     </p>
@@ -150,32 +132,23 @@
       Setup of an AI agentic coding workflow covering detailed code planning, implementation and code review.
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      FullStack software development - Focus on backend (NestJS)
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>FullStack software development - Focus on backend (NestJS)</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      NodeJS 24, Typescript, NestJS 11, TypeORM / Postgres, Angular 22, Git / Gitlab, Jira, Claude Code
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>NodeJS 24, Typescript, NestJS 11, TypeORM / Postgres, Angular 22, Git / Gitlab, Jira, Claude Code</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <a name="2"></a>
-    <div class="screenshot-box">
+<div class="project" id="2">
+  <div class="project-media">
+    <div class="plate" style="view-transition-name: project-2">
       <img src="/images/screenshots/samson.png" alt="AWS ECS, Typescript, Node" title="AWS ECS, Typescript, Node" width="279" height="279" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>Samson D41 - FullStack development (2024 - 2025)</h2>
+  <div class="project-body">
+    <h2>Samson D41 - FullStack development <span class="years">(2024 - 2025)</span></h2>
 
-    <p>
+    <p class="client">
       <b>Peak One GmbH, Hamburg, Germany<br/>Samson AG, Frankfurt, Germany</b>
     </p>
 
@@ -183,32 +156,23 @@
       Member of the web development team and responsible for one of the central API’s (microservice).
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      FullStack software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>FullStack software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      NodeJS 20, Typescript, Angular, AWS Cloud (ECS / Kubernetes), MongoDB / DocumentDB, Git, Jira, Unit testing, Integration testing
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>NodeJS 20, Typescript, Angular, AWS Cloud (ECS / Kubernetes), MongoDB / DocumentDB, Git, Jira, Unit testing, Integration testing</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <a name="3"></a>
-    <div class="screenshot-box">
+<div class="project" id="3">
+  <div class="project-media">
+    <div class="plate" style="view-transition-name: project-3">
       <img src="/images/screenshots/isure.png" alt="AWS Cloud expert, AWS Lambda, Serverless framework consultant" title="AWS Cloud expert, AWS Lambda, Serverless framework consultant" width="279" height="202" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>iSure - Webapp and AWS API Backend (2019 - 2024)</h2>
+  <div class="project-body">
+    <h2>iSure - Webapp and AWS API Backend <span class="years">(2019 - 2024)</span></h2>
 
-    <p>
+    <p class="client">
       <b>HB Solutions Enterprises AG, Ruggell, Liechtenstein<br/>iSure AG, Schindellegi/Switzerland</b>
     </p>
 
@@ -216,32 +180,23 @@
       Participation in internal software development of webfrontend, iOS app and API backend in the insurance business.
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Software development, system architecture
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Software development, system architecture</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Angular 15, Typescript, NodeJS 18, NestJS, AWS Lambda, AWS Amplify, GraphQL, Serverless Framework, S3, DynamoDB, mySQL, MongoDB Atlas, iOS Swift 5, SwiftUI, FileMaker plugin development (C++), CodeCommit, Git, TDD, Unit testing, Integration testing
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Angular 15, Typescript, NodeJS 18, NestJS, AWS Lambda, AWS Amplify, GraphQL, Serverless Framework, S3, DynamoDB, mySQL, MongoDB Atlas, iOS Swift 5, SwiftUI, FileMaker plugin development (C++), CodeCommit, Git, TDD, Unit testing, Integration testing</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <a name="4"></a>
-    <div class="screenshot-box">
+<div class="project" id="4">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/pares-finance-java-angular.png" alt="Java Spark and Angular" title="Java Spark and Angular" width="279" height="205" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>Pares - Integrated finance (2018 - 2024)</h2>
+  <div class="project-body">
+    <h2>Pares - Integrated finance <span class="years">(2018 - 2024)</span></h2>
 
-    <p>
+    <p class="client">
       <b>PARES Strategiepartner GmbH, Cologne/Germany</b><br/>
       <a href="https://finance.pares.de" target="_blank" title="Java Spark and Angular - Pares Webapp">finance.pares.de</a>
     </p>
@@ -250,32 +205,23 @@
       Consulting, coaching and participation in software development and system architecture of the backend and frontend application.
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Fullstack software development, system architecture
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Fullstack software development, system architecture</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Java 19, Spark, Hibernate, Typescript, Angular 14, AWS Amplify, mySQL, Gitlab, Git
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Java 19, Spark, Hibernate, Typescript, Angular 14, AWS Amplify, mySQL, Gitlab, Git</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <a name="5"></a>
-    <div class="screenshot-box">
+<div class="project" id="5">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/profimis.png" alt="Ionic App Entwickler" title="Ionic App Entwickler" width="279" height="202" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>PROFI MIS Ionic App Migration/Update (2021)</h2>
+  <div class="project-body">
+    <h2>PROFI MIS Ionic App Migration/Update <span class="years">(2021)</span></h2>
 
-    <p>
+    <p class="client">
       <b>Netempire Software GmbH, Rösrath/Germany<br />BBM Beratung Beteiligung Management GmbH, Bonn/Germany</b><br/>
       <a href="https://bbm-bonn.de" target="_blank">www.bbm-bonn.de</a>
     </p>
@@ -284,32 +230,23 @@
       Update to Ionic 5 (iOS UIWebview Deprecation)
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      JavaScript, Typescript, Ionic 3, Ionic 5, Capacitor, Node 14, iOS, Git
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>JavaScript, Typescript, Ionic 3, Ionic 5, Capacitor, Node 14, iOS, Git</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <a name="6"></a>
-    <div class="screenshot-box">
+<div class="project" id="6">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/tevidinext.jpg" alt="App Entwickler, Cloud Entwickler, AWS Lambda" title="App Entwickler, Cloud Entwickler, AWS Lambda" width="279" height="202" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>teVidi Next - App and API Backend (2019 - 2021)</h2>
+  <div class="project-body">
+    <h2>teVidi Next - App and API Backend <span class="years">(2019 - 2021)</span></h2>
 
-    <p>
+    <p class="client">
       <b>teVidi GmbH, Bochum/Germany</b><br/>
       <a href="https://www.tevidi.com" target="_blank">www.tevidi.com</a>
     </p>
@@ -318,32 +255,23 @@
       Development of a cloud-based solution for the management of the teVidi router, integration of IP cameras, delivery of camera images and location data and the corresponding hybrid app.
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      FullStack software development, system architecture
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>FullStack software development, system architecture</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      JavaScript, React, Redux, iOS, Android, React Native, NodeJS, AWS Lambda, Serverless Framework, S3, DynamoDB, Git
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>JavaScript, React, Redux, iOS, Android, React Native, NodeJS, AWS Lambda, Serverless Framework, S3, DynamoDB, Git</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <a name="7"></a>
-    <div class="screenshot-box">
+<div class="project" id="7">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/arena-mietmoebel.png" alt="Web Entwicklung, Web Entwickler, Ruby on Rails" title="Web Entwicklung, Web Entwickler, Ruby on Rails" width="279" height="202" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>Arena Mietmöbel Webapplication (2019 - 2021)</h2>
+  <div class="project-body">
+    <h2>Arena Mietmöbel Webapplication <span class="years">(2019 - 2021)</span></h2>
 
-    <p>
+    <p class="client">
       <b>Arena Mietmöbel GmbH, Frechen/Germany</b>
     </p>
 
@@ -354,32 +282,23 @@
       <a href="https://arena-mietmoebel.de/" target="_blank">arena-mietmoebel.de</a>
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Ruby 2.1, Ruby on Rails 4.1, mySQL 5.5, Git
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Ruby 2.1, Ruby on Rails 4.1, mySQL 5.5, Git</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <a name="8"></a>
-    <div class="screenshot-box">
+<div class="project" id="8">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/poesi-app.png" alt="Ionic Angular Framework, App Entwicklung" title="Ionic Angular Framework, App Entwicklung" width="279" height="202" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>poesi Ionic 3 App (2019 - 2023)</h2>
+  <div class="project-body">
+    <h2>poesi Ionic 3 App <span class="years">(2019 - 2023)</span></h2>
 
-    <p>
+    <p class="client">
       <b>Lukas Hermann, Essen/Germany</b>
     </p>
 
@@ -394,32 +313,23 @@
       <a href="https://play.google.com/store/apps/details?id=com.projects.poesie" target="_blank">Android</a>
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Ionic 3.9, Typescript, Node 10, AngularJS Admin, REST, JSON, iOS, Android, Git
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Ionic 3.9, Typescript, Node 10, AngularJS Admin, REST, JSON, iOS, Android, Git</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <a name="9"></a>
-    <div class="screenshot-box">
+<div class="project" id="9">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/default.png" alt="FaaS-Entwicklung (Serverless Framework/AWS Lambda), Serverless Framework AWS Developer Specialist Expert" title="FaaS-Entwicklung (Serverless Framework/AWS Lambda), Serverless Framework AWS Developer Specialist Expert" width="285" height="186" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>Mobile API & Backend Project (2019)</h2>
+  <div class="project-body">
+    <h2>Mobile API & Backend Project <span class="years">(2019)</span></h2>
 
-    <p>
+    <p class="client">
       <b>DOMENICEAU, Aachen/Germany</b>
     </p>
 
@@ -430,32 +340,23 @@
       Development of a mobile API &amp; a backend admin webinterface.
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      FullStack software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>FullStack software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Angular 7, Typescript, Javascript, Serverless (AWS Lambda / Node 8), AWS S3, AWS DynamoDB, REST, JSON, Git
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Angular 7, Typescript, Javascript, Serverless (AWS Lambda / Node 8), AWS S3, AWS DynamoDB, REST, JSON, Git</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <a name="10"></a>
-    <div class="screenshot-box">
+<div class="project" id="10">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/mybusinessai.png" alt="Angular Web Entwicklung" title="Angular Web Entwicklung" width="279" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>myBusiness.AI (2018)</h2>
+  <div class="project-body">
+    <h2>myBusiness.AI <span class="years">(2018)</span></h2>
 
-    <p>
+    <p class="client">
       <b>Mobile2b GmbH, Cologne/Germany</b>
     </p>
 
@@ -463,27 +364,20 @@
       Participation in the software development of the Angular web frontend.
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Angular 5, Typescript, Javascript, Node 8, REST, JSON, Git
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Angular 5, Typescript, Javascript, Node 8, REST, JSON, Git</span></p>
   </div>
 </div>
 
 <p class="pagination">
   <a href="/en/projects.html" class="button small special"> 1 </a> <a href="/en/projects2.html" class="button small"> 2 </a> <a href="/en/projects3.html" class="button small"> 3 </a> <a href="/en/projects4.html" class="button small"> 4 </a> <a href="/en/projects5.html" class="button small"> 5 </a> <a href="/en/projects6.html" class="button small"> 6 </a>
 </p>
+				</div>
+			</main>
 
-						</div>
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
+			<!-- Footer -->
+					<footer id="footer" data-rings="still">
 						<div class="inner">
 							<section>
 								<h2>Contact</h2>
@@ -509,39 +403,35 @@
 										</span>
 									</span>
 									<br/>
-									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call">Book a free intro call</a>
+									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call" class="button">Book a free intro call</a>
 								</p>
 								<p>
 							</section>
 							<section>
 								<h2>Social Media</h2>
 
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" class="icon style2 fa-brands fa-linkedin" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://x.com/okiess" class="icon style2 fa-brands fa-x-twitter" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
-									<li><a href="https://github.com/okiess" class="icon style2 fa-brands fa-github" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
-									<li><a href="https://instagram.com/okiessler" class="icon style2 fa-brands fa-instagram" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
+								<ul class="footer-links">
+									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://x.com/okiess" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
+									<li><a href="https://github.com/okiess" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
+									<li><a href="https://instagram.com/okiessler" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
 								</ul>
 
-								<br/>
-
+								</section>
+							<section>
 								<h2>CV Download</h2>
 
-								<ul class="icons">
-                  <li><a href="/cv/cv_okiess_en.pdf" class="icon style2 fa-regular fa-file-pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
-									<li><a href="/cv/cv_okiess_en.docx" class="icon style2 fa-regular fa-file-word" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
+								<ul class="footer-links">
+                  <li><a href="/cv/cv_okiess_en.pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
+									<li><a href="/cv/cv_okiess_en.docx" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
 								<li>&copy; 2017-2026 Oliver Kiessler. All rights reserved</li><li><a href="/en/impressum.html">Site Notice</a></li>
 								<li><a href="/en/privacy.html">Privacy Policy</a></li>
-								<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
 							</ul>
 						</div>
 					</footer>
 			</div>
-
-			<!-- Scripts -->
-			<script src="/assets/js/combined.min.js"></script>
 	</body>
 </html>

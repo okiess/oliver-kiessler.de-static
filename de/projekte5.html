@@ -1,9 +1,4 @@
 <!DOCTYPE HTML>
-<!--
-	Phantom by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
 <html lang="de">
 	<head>
 		<title>Projekte – Web-Anwendungen 2005–2010 (Seite 5)</title>
@@ -18,7 +13,9 @@
 		<link rel="alternate" href="https://oliver-kiessler.de/en/projects5.html" hreflang="en" />
 		<link rel="alternate" href="https://oliver-kiessler.de/de/projekte5.html" hreflang="x-default" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href="/assets/fonts/monasans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/assets/css/main.css" />
+		<script src="/assets/js/site.js" defer></script>
 		<meta name="robots" content="all" />
 		<meta name="language" content="de" />
 		<meta name="author" content="Oliver Kießler" />
@@ -47,9 +44,9 @@
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="manifest" href="/manifest.json" />
 		<link rel="author" href="humans.txt" />
-		<meta name="msapplication-TileColor" content="#f8f5f0" />
+		<meta name="msapplication-TileColor" content="#597498" />
 		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-		<meta name="theme-color" content="#f8f5f0" />
+		<meta name="theme-color" content="#597498" />
 		<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -86,63 +83,47 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="inner">
+				<header id="header">
+					<div class="inner">
+						<a href="/de/index.html" class="logo" title="Oliver Kießler – Senior Fullstack Entwickler &amp; AI Product Engineer, Agentic Coding" rel="home"><span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kießler" width="128" height="128" /></span><span class="title">Oliver Kie&szlig;ler</span></a>
+						<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+						<nav id="menu" aria-labelledby="menu-title">
+							<h2 id="menu-title">Seiten</h2>
+							<ul class="pages">
+								<li><a href="/de/index.html" title="Startseite – Senior Fullstack Entwickler &amp; AI Product Engineer">Home</a></li>
+								<li><a href="/de/meine-dienstleistungen.html" title="Dienstleistungen – Software mit Agentic Coding">Dienstleistungen</a></li>
+								<li><a href="/de/ki-llm-loesungen-fuer-unternehmen.html" title="Agentic Coding und KI-Automatisierung für Unternehmen">KI &amp; Agentic Coding</a></li>
+								<li><a href="/de/ueber_mich.html" title="Über mich">Über mich</a></li>
+								<li><a href="/de/projekte.html" aria-current="page" title="Projekte &amp; Referenzen">Projekte</a></li>
+								<li><a href="/de/lebenslauf.html" title="Lebenslauf von Oliver Kießler">Lebenslauf</a></li>
+							</ul>
+							<ul class="lang">
+								<li><a href="/en/index.html" title="English version">English</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
 
-							<!-- Logo -->
-								<a href="/de/index.html" class="logo" title="Oliver Kießler – Senior Fullstack Entwickler &amp; AI Product Engineer, Agentic Coding" rel="home">
-									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kießler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><span class="title">Oliver Kie&szlig;ler</span>
-								</a>
+			<!-- Main -->
+					<main id="main">
+				<header class="masthead" data-rings="once">
+					<div class="inner">
+      <h1>Kunden Projekte (5)</h1>
+					</div>
+				</header>
 
-							<!-- Nav -->
-								<nav>
-									<ul>
-										<li><a href="#menu">Menu</a></li>
-									</ul>
-								</nav>
-
-						</div>
-					</header>
-
-				<!-- Menu -->
-					<nav id="menu">
-						<h2>Seiten</h2>
-						<ul>
-							<li><a href="/de/index.html" title="Startseite – Senior Fullstack Entwickler &amp; AI Product Engineer">Home</a></li>
-							<li><a href="/de/meine-dienstleistungen.html" title="Dienstleistungen – Software mit Agentic Coding">Dienstleistungen</a></li>
-							<li><a href="/de/ki-llm-loesungen-fuer-unternehmen.html" title="Agentic Coding und KI-Automatisierung für Unternehmen">KI &amp; Agentic Coding</a></li>
-							<li><a href="/de/ueber_mich.html" title="Über mich">Über mich</a></li>
-							<li><a href="/de/projekte.html" title="Projekte &amp; Referenzen">Projekte</a></li>
-							<li><a href="/de/lebenslauf.html" title="Lebenslauf von Oliver Kießler">Lebenslauf</a></li>
-						</ul>
-
-						<br/>
-
-						<ul>
-							<li><a href="/en/index.html" title="English version">English</a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-              <header>
-  <h1>Kunden Projekte (5)</h1>
-</header>
-
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+				<div class="inner">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/default.png" alt="Web 2.0 Anwendung" title="Web 2.0 Anwendung" width="285" height="186" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Web 2.0 Anwendung</h2>
 
-    <p>
+    <p class="client">
       <b>DHL / Netempire AG, Köln</b>
     </p>
 
@@ -150,31 +131,23 @@
       Mitwirkung an Ruby on Rails Webanwendung
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      Ruby 1.8, Rails 2.0, mySQL 5, Prototype/Ajax, Linux, Mac OSX, TDD, RSpec
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>Ruby 1.8, Rails 2.0, mySQL 5, Prototype/Ajax, Linux, Mac OSX, TDD, RSpec</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/default.png" alt="BZL Sendungsverfolgung 3.0" title="BZL Sendungsverfolgung 3.0" width="285" height="186" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>BZL Sendungsverfolgung 3.0 (2010)</h2>
+  <div class="project-body">
+    <h2>BZL Sendungsverfolgung 3.0 <span class="years">(2010)</span></h2>
 
-    <p>
+    <p class="client">
       <b>Deutsche Post AG / Netempire AG, Köln</b>
     </p>
 
@@ -182,31 +155,23 @@
       Mitwirkung an Java Webanwendung
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      JDK 5, J2EE (Servlets, JSP, EJB), BEA Weblogic 9.2 Cluster, Solaris, Oracle 10g, Struts2, XML, Webservices (Axis2), JPA mit Hibernate, Spring 2 Framework, Javascript, Google Maps
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>JDK 5, J2EE (Servlets, JSP, EJB), BEA Weblogic 9.2 Cluster, Solaris, Oracle 10g, Struts2, XML, Webservices (Axis2), JPA mit Hibernate, Spring 2 Framework, Javascript, Google Maps</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/townster.jpg" alt="Townster 1" title="Townster 1" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Townster</h2>
 
-    <p>
+    <p class="client">
       <b>Netlabs GmbH, Hürth</b>
     </p>
 
@@ -214,87 +179,63 @@
       Web 2.0 / Social Local Search
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung, System Architektur, Scrum Master
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung, System Architektur, Scrum Master</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien/Vorgehensweisen:</b><br/>
-      Ruby 1.8, Rails 1.2, Google Maps, mySQL 5, Ajax, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster), Agile, Scrum, TDD
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien/Vorgehensweisen:</b> <span>Ruby 1.8, Rails 1.2, Google Maps, mySQL 5, Ajax, Debian Linux, Mac OSX, Clustering (nginx, mongrel, mongrel_cluster), Agile, Scrum, TDD</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/llm.jpg" alt="LLM.Uniiks.com / Uniiks Career Network" title="LLM.Uniiks.com / Uniiks Career Network" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>LLM.Uniiks.com / Uniiks Career Network</h2>
 
-    <p>
+    <p class="client">
       <b>forumtelemedia GmbH / uniiks GmbH, Hamburg</b>
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung, System Architektur
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung, System Architektur</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien/Vorgehensweisen:</b><br/>
-      Ruby 1.8, Linux, Mac OSX, mySQL 5, Rails 1.2, Ajax, Agile, TDD, Scrum
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien/Vorgehensweisen:</b> <span>Ruby 1.8, Linux, Mac OSX, mySQL 5, Rails 1.2, Ajax, Agile, TDD, Scrum</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/swkbank.jpg" alt="Online Kredit System 3.0" title="Online Kredit System 3.0" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>Online Kredit System 3.0 (2006)</h2>
+  <div class="project-body">
+    <h2>Online Kredit System 3.0 <span class="years">(2006)</span></h2>
 
-    <p>
+    <p class="client">
       <b>SWK Bank / Netempire AG, Köln</b>
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien/Vorgehensweisen:</b><br/>
-      JDK 5, J2EE (Servlets), Tomcat 5.5, Linux, PostgreSQL, Corba (Jacorb), XML, Webservices (Axis), Spring Framework (IOC, ORM, AOP), iBatis SQL-Maps, PDF Lib
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien/Vorgehensweisen:</b> <span>JDK 5, J2EE (Servlets), Tomcat 5.5, Linux, PostgreSQL, Corba (Jacorb), XML, Webservices (Axis), Spring Framework (IOC, ORM, AOP), iBatis SQL-Maps, PDF Lib</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/designrelated.jpg" alt="design:related" title="design:related" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>design:related</h2>
 
-    <p>
+    <p class="client">
       <b>Design Related LLC, New York City, USA</b>
     </p>
 
@@ -302,31 +243,23 @@
       Web 2.0 / Social Networking Site für Designer und Kreative
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      Ruby 1.8, Linux, Mac OSX, mySQL 5, Rails 1.2, Ajax, Clustering (nginx, mongrel, mongrel_cluster)
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>Ruby 1.8, Linux, Mac OSX, mySQL 5, Rails 1.2, Ajax, Clustering (nginx, mongrel, mongrel_cluster)</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/goodstock.jpg" alt="Goodstock" title="Goodstock" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Goodstock</h2>
 
-    <p>
+    <p class="client">
       <b>Milk / Netempire AG, Köln</b>
     </p>
 
@@ -334,32 +267,24 @@
       HDR-Image Online-Shop
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      Ruby 1.8, Linux, mySQL, Rails 1.0, Ajax
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>Ruby 1.8, Linux, mySQL, Rails 1.0, Ajax</span></p>
   </div>
 </div>
 
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/bzl2.jpg" alt="BZL Sendungsverfolgung 2.0" title="BZL Sendungsverfolgung 2.0" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>BZL Sendungsverfolgung 2.0 (2005)</h2>
+  <div class="project-body">
+    <h2>BZL Sendungsverfolgung 2.0 <span class="years">(2005)</span></h2>
 
-    <p>
+    <p class="client">
       <b>Deutsche Post AG / Netempire AG, Köln</b>
     </p>
 
@@ -368,31 +293,23 @@
       Deutsche Post AG - BZL Sendungsverfolgung
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      J2EE (Servlets, JSP, EJB, JMS), BEA Weblogic Cluster, Solaris, Oracle, Struts, XML, Webservices (Axis), Tomcat, Hibernate, Spring Framework
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>J2EE (Servlets, JSP, EJB, JMS), BEA Weblogic Cluster, Solaris, Oracle, Struts, XML, Webservices (Axis), Tomcat, Hibernate, Spring Framework</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/bzl2.jpg" alt="BZL Online Services / AMProxy" title="BZL Online Services / AMProxy" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>BZL Online Services / AMProxy</h2>
 
-    <p>
+    <p class="client">
       <b>Deutsche Post AG / Netempire AG, Köln</b>
     </p>
 
@@ -400,31 +317,23 @@
       BZL Sendungsverfolgung Online Services (Frontend) und BZL Auftragsmanagement Webservice (AMProxy)
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      J2EE (Servlets, JSP, EJB), BEA Weblogic Cluster, Solaris, Oracle, Struts, XML, Webservices
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>J2EE (Servlets, JSP, EJB), BEA Weblogic Cluster, Solaris, Oracle, Struts, XML, Webservices</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/default.png" alt="Comin Extranet / CMS" title="Comin Extranet / CMS" width="285" height="186" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Comin Extranet / CMS</h2>
 
-    <p>
+    <p class="client">
       <b>DaimlerChrysler / clicktivities AG, Düsseldorf</b>
     </p>
 
@@ -432,33 +341,23 @@
       Software Entwicklung von Webapplikationen basierend auf dem internen Java Framework
     </p>
 
-    <p>
-      <b>Aufgabenbereich:</b><br/>
-      Software Entwicklung
-    </p>
+    <p class="fact"><b>Aufgabenbereich:</b> <span>Software Entwicklung</span></p>
 
-    <p>
-      <b>Eingesetzte Technologien:</b><br/>
-      J2EE (Servlets), IBM Websphere, Solaris, Oracle, Custom Java Framework, XML
-    </p>
+    <p class="fact"><b>Eingesetzte Technologien:</b> <span>J2EE (Servlets), IBM Websphere, Solaris, Oracle, Custom Java Framework, XML</span></p>
   </div>
 </div>
-
-<br/>
 
 <p class="pagination">
   <a href="/de/projekte.html" class="button small"> 1 </a> <a href="/de/projekte2.html" class="button small"> 2 </a> <a href="/de/projekte3.html" class="button small"> 3 </a> <a href="/de/projekte4.html" class="button small"> 4 </a> <a href="/de/projekte5.html" class="button small special"> 5 </a> <a href="/de/projekte6.html" class="button small"> 6 </a>
 </p>
+				</div>
+			</main>
 
-						</div>
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
+			<!-- Footer -->
+					<footer id="footer" data-rings="still">
 						<div class="inner">
 							<section>
-								<a name="kontakt"></a>
-								<h2>Kontakt</h2>
+								<h2 id="kontakt">Kontakt</h2>
 								<p>
 									<span class="fn">Oliver Kie&szlig;ler</span><br />
 									<span class="adr">
@@ -481,39 +380,35 @@
 										</span>
 									</span>
 									<br/>
-									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Kostenloses Erstgespräch buchen">Kostenloses Erstgespräch buchen</a>
+									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Kostenloses Erstgespräch buchen" class="button">Kostenloses Erstgespräch buchen</a>
 								</p>
 							</section>
 							<section>
 								<h2>Social Media</h2>
 
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" class="icon style2 fa-brands fa-linkedin" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://x.com/okiess" class="icon style2 fa-brands fa-x-twitter" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
-									<li><a href="https://github.com/okiess" class="icon style2 fa-brands fa-github" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
-									<li><a href="https://instagram.com/okiessler" class="icon style2 fa-brands fa-instagram" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
+								<ul class="footer-links">
+									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://x.com/okiess" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
+									<li><a href="https://github.com/okiess" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
+									<li><a href="https://instagram.com/okiessler" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
 								</ul>
 
-								<br/>
-
+								</section>
+							<section>
 								<h2>Lebenslauf</h2>
 
-								<ul class="icons">
-									<li><a href="/cv/cv_okiess_de.pdf" class="icon style2 fa-regular fa-file-pdf" target="_blank" title="PDF CV Download (Deutsch)" rel="me"><span class="label">PDF Lebenslauf (de)</span></a></li>
-									<li><a href="/cv/cv_okiess_de.docx" class="icon style2 fa-regular fa-file-word" target="_blank" title="Word CV Download (Deutsch)" rel="me"><span class="label">Word Lebenslauf (de)</span></a></li>
+								<ul class="footer-links">
+									<li><a href="/cv/cv_okiess_de.pdf" target="_blank" title="PDF CV Download (Deutsch)" rel="me"><span class="label">PDF Lebenslauf (de)</span></a></li>
+									<li><a href="/cv/cv_okiess_de.docx" target="_blank" title="Word CV Download (Deutsch)" rel="me"><span class="label">Word Lebenslauf (de)</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
 								<li>&copy; 2017-2026 Oliver Kie&szlig;ler. All rights reserved</li>
 								<li><a href="/de/impressum.html">Impressum</a></li>
 								<li><a href="/de/datenschutz.html">Datenschutzerklärung</a></li>
-								<li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
 							</ul>
 						</div>
 					</footer>
 			</div>
-
-			<!-- Scripts -->
-			<script src="/assets/js/combined.min.js"></script>
 	</body>
 </html>

@@ -62,7 +62,7 @@
 #set text(font: ("Helvetica Neue", "Helvetica", "Arial"), size: 9.5pt)
 #set par(justify: false, leading: 0.55em)
 
-#let accent = rgb("#1a5fb4")
+#let accent = rgb("#3b5578")  // same as --brand-deep in assets/css/main.css
 #let gray = rgb("#555555")
 #let card-border = rgb("#e0e0e0")  // very light gray for card borders
 

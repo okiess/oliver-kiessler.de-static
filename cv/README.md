@@ -63,6 +63,12 @@ Wichtige Konventionen:
 - `tech`, `tasks`, `summary` sind optional; leere Felder werden übersprungen.
 - Projekt-Titel ohne Jahreszahl schreiben; die Jahreszahl kommt aus `start`/`end`.
 
+## Akzentfarbe
+
+Überschriften und Links nutzen das dunkle Blau-Grau der Website (`#3b5578`, dort `--brand-deep`).
+Bei einer Änderung beide Stellen anpassen: `accent` in `templates/cv.typ` (PDF) und die
+Überschriften- und Hyperlink-Stile in `templates/reference.docx` (Word).
+
 ## Balance / Pagination
 
 - **PDF (Typst)**: Jeder Projekt-, Karriere- und Ausbildungsblock ist `breakable:
