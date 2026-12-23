@@ -19,7 +19,7 @@
 :root {
 	/* Picked from the profile photo: mountains, jacket, water, sky */
 	--brand: #597498;
-	--ring: #4c6587;
+	--ring: #536d90; /* quiet on subpages, stronger on the home masthead */
 	--on-brand: #ffffff;
 	--brand-deep: #3b5578;
 	--ink: #0e121d;
@@ -223,6 +223,7 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 .masthead h1 + p { max-width: 56ch; margin-top: 1.75rem; font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.5; font-weight: 500; }
 
 .masthead-home {
+	--ring: #4c6587;
 	--rings-x: 0.72;
 	--rings-y: 0.56;
 	--rings-size: 0.56;
