@@ -394,7 +394,7 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 }
 @media (min-width: 1000px) {
 	.project { grid-template-columns: 5fr 7fr; }
-	.project-media .plate { position: sticky; top: 5.5rem; min-height: 22rem; }
+	.project-media .plate { min-height: 22rem; }
 	.project .plate img { min-width: 17.5rem; max-height: 18rem; object-fit: contain; }
 }
 
@@ -498,13 +498,11 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 /* ---------- Motion ---------- */
 
 @keyframes bar-grow { from { transform: scaleX(0); } }
-@keyframes plate-open { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
 @media (prefers-reduced-motion: no-preference) {
 	@view-transition { navigation: auto; }
 	::view-transition-group(*) { animation-duration: 0.45s; animation-timing-function: var(--ease-out); }
 	@supports (animation-timeline: view()) {
 		.skills tr::after { animation: bar-grow linear both; animation-timeline: view(); animation-range: entry 0% cover 30%; }
-		.project + .project .plate { animation: plate-open linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; }
 	}
 }
 @media (prefers-reduced-motion: reduce) {
@@ -532,7 +530,7 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 
 @media print {
 	.rings, .menu-toggle, #menu, .lang-short { display: none !important; }
-	#header, .quote, .project-media .plate, .split > h2, .cv-skills { position: static; }
+	#header, .quote, .split > h2, .cv-skills { position: static; }
 	#header, .cta, .quote { background: none; color: var(--ink); }
 	.masthead .button, .cta a, #footer .button { color: var(--ink) !important; }
 	.masthead, .masthead-home { min-height: 0; padding: 1rem 0; background: none; color: var(--ink); }
