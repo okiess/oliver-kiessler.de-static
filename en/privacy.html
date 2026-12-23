@@ -15,7 +15,9 @@
 		<link rel="alternate" href="https://oliver-kiessler.de/en/privacy.html" hreflang="en" />
 		<link rel="alternate" href="https://oliver-kiessler.de/de/datenschutz.html" hreflang="x-default" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href="/assets/fonts/monasans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/assets/css/main.css" />
+		<script src="/assets/js/site.js" defer></script>
 		<meta name="robots" content="all" />
 		<meta name="language" content="en" />
 		<meta name="author" content="Oliver Kiessler" />
@@ -46,9 +48,9 @@
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="manifest" href="/manifest.json" />
 		<link rel="author" href="humans.txt" />
-		<meta name="msapplication-TileColor" content="#f8f5f0" />
+		<meta name="msapplication-TileColor" content="#21bd69" />
 		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-		<meta name="theme-color" content="#f8f5f0" />
+		<meta name="theme-color" content="#21bd69" />
 		<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -79,47 +81,35 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="inner">
+				<header id="header">
+					<div class="inner">
+						<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home"><span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" width="128" height="128" /></span><span class="title">Oliver Kiessler</span></a>
+						<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+						<nav id="menu" aria-labelledby="menu-title">
+							<h2 id="menu-title">Pages</h2>
+							<ul class="pages">
+								<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
+								<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
+								<li><a href="/en/about.html" title="About me">About me</a></li>
+								<li><a href="/en/projects.html" title="Projects &amp; references">Projects</a></li>
+								<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
+							</ul>
+							<ul class="lang">
+								<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
 
-							<!-- Logo -->
-								<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home">
-									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><span class="title">Oliver Kiessler</span>
-								</a>
+			<!-- Main -->
+					<main id="main">
+				<header class="masthead" data-rings="live">
+					<div class="inner">
+      <h1>Privacy Policy</h1>
+					</div>
+				</header>
 
-							<!-- Nav -->
-								<nav>
-									<ul>
-										<li><a href="#menu">Menu</a></li>
-									</ul>
-								</nav>
-
-						</div>
-					</header>
-
-				<!-- Menu -->
-					<nav id="menu">
-						<h2>Pages</h2>
-						<ul>
-							<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
-							<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
-							<li><a href="/en/about.html" title="About me">About me</a></li>
-							<li><a href="/en/projects.html" title="Projects &amp; references">Projects</a></li>
-							<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
-						</ul>
-
-						<br/>
-
-						<ul>
-							<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-              <h1>Privacy Policy</h1>
-
+				<div class="inner prose">
 <h2>1. An overview of data protection</h2>
 
 <h3>General</h3> <p>The following gives a simple overview of what happens to your personal information when you visit our website. Personal information is any data with which you could be personally identified. Detailed information on the subject of data protection can be found in our privacy policy found below.</p>
@@ -176,12 +166,11 @@ Germany</p>
 </ul>
 <p>This data is used for the technical provision of the website. The legal basis is Art. 6 (1) (f) GDPR (legitimate interest). Our legitimate interest lies in the proper provision of our website.</p>
 <p>For more information about GitHub's privacy practices, please see: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement</p>
+				</div>
+			</main>
 
-						</div>
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
+			<!-- Footer -->
+					<footer id="footer" data-rings="still">
 						<div class="inner">
 							<section>
 								<h2>Contact</h2>
@@ -207,27 +196,27 @@ Germany</p>
 										</span>
 									</span>
 									<br/>
-									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call">Book a free intro call</a>
+									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call" class="button">Book a free intro call</a>
 								</p>
 								<p>
 							</section>
 							<section>
 								<h2>Social Media</h2>
 
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" class="icon style2 fa-brands fa-linkedin" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://x.com/okiess" class="icon style2 fa-brands fa-x-twitter" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
-									<li><a href="https://github.com/okiess" class="icon style2 fa-brands fa-github" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
-									<li><a href="https://instagram.com/okiessler" class="icon style2 fa-brands fa-instagram" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
+								<ul class="footer-links">
+									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://x.com/okiess" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
+									<li><a href="https://github.com/okiess" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
+									<li><a href="https://instagram.com/okiessler" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
 								</ul>
 
-								<br/>
-
+								</section>
+							<section>
 								<h2>CV Download</h2>
 
-								<ul class="icons">
-                  <li><a href="/cv/cv_okiess_en.pdf" class="icon style2 fa-regular fa-file-pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
-									<li><a href="/cv/cv_okiess_en.docx" class="icon style2 fa-regular fa-file-word" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
+								<ul class="footer-links">
+                  <li><a href="/cv/cv_okiess_en.pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
+									<li><a href="/cv/cv_okiess_en.docx" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
@@ -238,8 +227,5 @@ Germany</p>
 						</div>
 					</footer>
 			</div>
-
-			<!-- Scripts -->
-			<script src="/assets/js/combined.min.js"></script>
 	</body>
 </html>

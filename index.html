@@ -18,7 +18,9 @@
 		<link rel="alternate" href="https://oliver-kiessler.de/de/index.html" hreflang="de" />
 		<link rel="alternate" href="https://oliver-kiessler.de/en/index.html" hreflang="en" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href="/assets/fonts/monasans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/assets/css/main.css" />
+		<script src="/assets/js/site.js" defer></script>
 		<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 		<meta name="language" content="de" />
 		<meta name="author" content="Oliver Kießler" />
@@ -56,9 +58,9 @@
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="manifest" href="/manifest.json" />
 		<link rel="author" href="humans.txt" />
-		<meta name="msapplication-TileColor" content="#f8f5f0" />
+		<meta name="msapplication-TileColor" content="#21bd69" />
 		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-		<meta name="theme-color" content="#f8f5f0" />
+		<meta name="theme-color" content="#21bd69" />
 
 		<script type="application/ld+json">
 		{
@@ -157,61 +159,53 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="inner">
-							<a href="/de/index.html" class="logo" title="Oliver Kießler – Senior Fullstack Entwickler &amp; AI Product Engineer, Agentic Coding" rel="home">
-								<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kießler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><h1 class="title">Oliver Kie&szlig;ler</h1>
-							</a>
-							<nav>
-								<ul>
-									<li><a href="#menu">Menu</a></li>
-								</ul>
-							</nav>
-						</div>
-					</header>
+				<header id="header">
+					<div class="inner">
+						<a href="/de/index.html" class="logo" title="Oliver Kießler – Senior Fullstack Entwickler &amp; AI Product Engineer, Agentic Coding" rel="home"><span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kießler" width="128" height="128" /></span><h1 class="title">Oliver Kie&szlig;ler</h1></a>
+						<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+						<nav id="menu" aria-labelledby="menu-title">
+							<h2 id="menu-title">Seiten</h2>
+							<ul class="pages">
+								<li><a href="/de/index.html" title="Startseite – Senior Fullstack Entwickler &amp; AI Product Engineer">Home</a></li>
+								<li><a href="/de/meine-dienstleistungen.html" title="Dienstleistungen – Software mit Agentic Coding">Dienstleistungen</a></li>
+								<li><a href="/de/ki-llm-loesungen-fuer-unternehmen.html" title="Agentic Coding und KI-Automatisierung für Unternehmen">KI &amp; Agentic Coding</a></li>
+								<li><a href="/de/ueber_mich.html" title="Über mich">Über mich</a></li>
+								<li><a href="/de/projekte.html" title="Projekte &amp; Referenzen">Projekte</a></li>
+								<li><a href="/de/lebenslauf.html" title="Lebenslauf von Oliver Kießler">Lebenslauf</a></li>
+							</ul>
+							<ul class="lang">
+								<li><a href="/en/index.html" title="English version">English</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
 
-				<!-- Menu -->
-					<nav id="menu">
-						<h2>Seiten</h2>
-						<ul>
-							<li><a href="/de/index.html" title="Startseite – Senior Fullstack Entwickler &amp; AI Product Engineer">Home</a></li>
-							<li><a href="/de/meine-dienstleistungen.html" title="Dienstleistungen – Software mit Agentic Coding">Dienstleistungen</a></li>
-							<li><a href="/de/ki-llm-loesungen-fuer-unternehmen.html" title="Agentic Coding und KI-Automatisierung für Unternehmen">KI &amp; Agentic Coding</a></li>
-							<li><a href="/de/ueber_mich.html" title="Über mich">Über mich</a></li>
-							<li><a href="/de/projekte.html" title="Projekte &amp; Referenzen">Projekte</a></li>
-							<li><a href="/de/lebenslauf.html" title="Lebenslauf von Oliver Kießler">Lebenslauf</a></li>
-						</ul>
-						<br/>
-						<ul>
-							<li><a href="/en/index.html" title="English version">English</a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-							<header>
-								<p class="claim">Die KI ist schnell. Aber sie hat keine 30 Jahre Berufserfahrung.</p>
-								<p>Als freiberuflicher <strong>Senior-Fullstack-Entwickler</strong> und <strong>AI Product Engineer</strong> entwickle ich Web- und Cloud-Anwendungen vom Konzept bis zum Go-Live, eigenst&auml;ndig oder als Teil Ihres Teams. Dabei arbeite ich mit <strong>Agentic Coding</strong>: KI-Agenten &uuml;bernehmen die Umsetzung, ich steuere das System und gebe Architektur, Fachlogik und Qualit&auml;tsma&szlig;st&auml;be vor. Wenn Ihr Team selbst so arbeiten m&ouml;chte, helfe ich Ihnen, Agentic Coding einzuf&uuml;hren oder weiterzuentwickeln, als Entwickler, der im Alltag mitarbeitet.</p>
-							</header>
-
-							<p style="font-size: 0.9em; color: var(--color-muted);">K&ouml;ln, Bonn &amp; D&uuml;sseldorf, NRW - remote im DACH-Raum</p>
-
-							<p>F&uuml;r weitere Informationen w&auml;hlen Sie bitte Ihre Sprache:</p>
-
-							<ul class="actions">
+			<!-- Main -->
+					<main id="main">
+				<header class="masthead masthead-home" data-rings="live">
+					<div class="inner">
+      <p class="claim"><span class="fast">Die KI ist schnell.</span> <span class="fast">Aber sie hat keine</span> <span class="slow">30 Jahre</span> <span class="slow">Berufserfahrung.</span></p>
+      <p class="place">K&ouml;ln, Bonn &amp; D&uuml;sseldorf, NRW - remote im DACH-Raum</p>
+      <p>F&uuml;r weitere Informationen w&auml;hlen Sie bitte Ihre Sprache:</p>
+      <ul class="actions">
 								<li><a href="/de/index.html" class="button special">Deutsch</a></li>
 								<li><a href="/en/index.html" class="button">English</a></li>
 							</ul>
-						</div>
 					</div>
+				</header>
 
-				<!-- Footer -->
-					<footer id="footer">
+				<div class="inner">
+<div class="intro">
+  <p>Als freiberuflicher <strong>Senior-Fullstack-Entwickler</strong> und <strong>AI Product Engineer</strong> entwickle ich Web- und Cloud-Anwendungen vom Konzept bis zum Go-Live, eigenst&auml;ndig oder als Teil Ihres Teams. Dabei arbeite ich mit <strong>Agentic Coding</strong>: KI-Agenten &uuml;bernehmen die Umsetzung, ich steuere das System und gebe Architektur, Fachlogik und Qualit&auml;tsma&szlig;st&auml;be vor. Wenn Ihr Team selbst so arbeiten m&ouml;chte, helfe ich Ihnen, Agentic Coding einzuf&uuml;hren oder weiterzuentwickeln, als Entwickler, der im Alltag mitarbeitet.</p>
+</div>
+				</div>
+			</main>
+
+			<!-- Footer -->
+					<footer id="footer" data-rings="still">
 						<div class="inner">
 							<section>
-								<a name="kontakt"></a>
-								<h2>Kontakt</h2>
+								<h2 id="kontakt">Kontakt</h2>
 								<p>
 									<span class="fn">Oliver Kie&szlig;ler</span><br />
 									<span class="adr">
@@ -234,26 +228,26 @@
 										</span>
 									</span>
 									<br/>
-									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Kostenloses Erstgespräch buchen">Kostenloses Erstgespräch buchen</a>
+									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Kostenloses Erstgespräch buchen" class="button">Kostenloses Erstgespräch buchen</a>
 								</p>
 							</section>
 							<section>
 								<h2>Social Media</h2>
 
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" class="icon style2 fa-brands fa-linkedin" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://x.com/okiess" class="icon style2 fa-brands fa-x-twitter" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
-									<li><a href="https://github.com/okiess" class="icon style2 fa-brands fa-github" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
-									<li><a href="https://instagram.com/okiessler" class="icon style2 fa-brands fa-instagram" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
+								<ul class="footer-links">
+									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://x.com/okiess" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
+									<li><a href="https://github.com/okiess" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
+									<li><a href="https://instagram.com/okiessler" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
 								</ul>
 
-								<br/>
-
+								</section>
+							<section>
 								<h2>Lebenslauf</h2>
 
-								<ul class="icons">
-									<li><a href="/cv/cv_okiess_de.pdf" class="icon style2 fa-regular fa-file-pdf" target="_blank" title="PDF CV Download (Deutsch)" rel="me"><span class="label">PDF Lebenslauf (de)</span></a></li>
-									<li><a href="/cv/cv_okiess_de.docx" class="icon style2 fa-regular fa-file-word" target="_blank" title="Word CV Download (Deutsch)" rel="me"><span class="label">Word Lebenslauf (de)</span></a></li>
+								<ul class="footer-links">
+									<li><a href="/cv/cv_okiess_de.pdf" target="_blank" title="PDF CV Download (Deutsch)" rel="me"><span class="label">PDF Lebenslauf (de)</span></a></li>
+									<li><a href="/cv/cv_okiess_de.docx" target="_blank" title="Word CV Download (Deutsch)" rel="me"><span class="label">Word Lebenslauf (de)</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
@@ -265,8 +259,5 @@
 						</div>
 					</footer>
 			</div>
-
-			<!-- Scripts -->
-			<script src="/assets/js/combined.min.js"></script>
 	</body>
 </html>

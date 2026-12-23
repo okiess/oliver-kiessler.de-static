@@ -15,7 +15,9 @@
 		<meta charset="utf-8" />
 		<link rel="canonical" href="https://oliver-kiessler.de/de/ki-llm-loesungen-fuer-unternehmen.html" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href="/assets/fonts/monasans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/assets/css/main.css" />
+		<script src="/assets/js/site.js" defer></script>
 		<meta name="robots" content="all" />
 		<meta name="language" content="de" />
 		<meta name="author" content="Oliver Kießler" />
@@ -44,9 +46,9 @@
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="manifest" href="/manifest.json" />
 		<link rel="author" href="humans.txt" />
-		<meta name="msapplication-TileColor" content="#f8f5f0" />
+		<meta name="msapplication-TileColor" content="#21bd69" />
 		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-		<meta name="theme-color" content="#f8f5f0" />
+		<meta name="theme-color" content="#21bd69" />
 		<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -125,56 +127,42 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="inner">
+				<header id="header">
+					<div class="inner">
+						<a href="/de/index.html" class="logo" title="Oliver Kießler – Senior Fullstack Entwickler &amp; AI Product Engineer, Agentic Coding" rel="home"><span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kießler" width="128" height="128" /></span><span class="title">Oliver Kie&szlig;ler</span></a>
+						<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+						<nav id="menu" aria-labelledby="menu-title">
+							<h2 id="menu-title">Seiten</h2>
+							<ul class="pages">
+								<li><a href="/de/index.html" title="Startseite – Senior Fullstack Entwickler &amp; AI Product Engineer">Home</a></li>
+								<li><a href="/de/meine-dienstleistungen.html" title="Dienstleistungen – Software mit Agentic Coding">Dienstleistungen</a></li>
+								<li><a href="/de/ki-llm-loesungen-fuer-unternehmen.html" aria-current="page" title="Agentic Coding und KI-Automatisierung für Unternehmen">KI &amp; Agentic Coding</a></li>
+								<li><a href="/de/ueber_mich.html" title="Über mich">Über mich</a></li>
+								<li><a href="/de/projekte.html" title="Projekte &amp; Referenzen">Projekte</a></li>
+								<li><a href="/de/lebenslauf.html" title="Lebenslauf von Oliver Kießler">Lebenslauf</a></li>
+							</ul>
+							<ul class="lang">
+								<li><a href="/en/index.html" title="English version">English</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
 
-							<!-- Logo -->
-								<a href="/de/index.html" class="logo" title="Oliver Kießler – Senior Fullstack Entwickler &amp; AI Product Engineer, Agentic Coding" rel="home">
-									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kießler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><span class="title">Oliver Kie&szlig;ler</span>
-								</a>
-
-							<!-- Nav -->
-								<nav>
-									<ul>
-										<li><a href="#menu">Menu</a></li>
-									</ul>
-								</nav>
-
-						</div>
-					</header>
-
-				<!-- Menu -->
-					<nav id="menu">
-						<h2>Seiten</h2>
-						<ul>
-							<li><a href="/de/index.html" title="Startseite – Senior Fullstack Entwickler &amp; AI Product Engineer">Home</a></li>
-							<li><a href="/de/meine-dienstleistungen.html" title="Dienstleistungen – Software mit Agentic Coding">Dienstleistungen</a></li>
-							<li><a href="/de/ki-llm-loesungen-fuer-unternehmen.html" title="Agentic Coding und KI-Automatisierung für Unternehmen">KI &amp; Agentic Coding</a></li>
-							<li><a href="/de/ueber_mich.html" title="Über mich">Über mich</a></li>
-							<li><a href="/de/projekte.html" title="Projekte &amp; Referenzen">Projekte</a></li>
-							<li><a href="/de/lebenslauf.html" title="Lebenslauf von Oliver Kießler">Lebenslauf</a></li>
-						</ul>
-
-						<br/>
-
-						<ul>
-							<li><a href="/en/index.html" title="English version">English</a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-
-<header>
-  <h1>KI für Ihr Unternehmen: konkret, nicht theoretisch</h1>
+			<!-- Main -->
+					<main id="main">
+				<header class="masthead" data-rings="live">
+					<div class="inner">
+      <h1>KI für Ihr Unternehmen: konkret, nicht theoretisch</h1>
   <p>
     Viele Unternehmen wissen, dass KI relevant ist, aber nicht genau, wo sie anfangen sollen oder wie sie den Nutzen messen. Ich helfe dabei, KI dort einzusetzen, wo sie echten Unterschied macht: in der Entwicklungsgeschwindigkeit, in der Produktqualität und in der Effizienz Ihrer Entwicklerteams.
   </p>
-</header>
+					</div>
+				</header>
 
-<section id="was-ist-agentic-coding">
+				<div class="inner">
+<section class="split" id="was-ist-agentic-coding">
   <h2>Was ist Agentic Coding?</h2>
+  <div class="split-body">
   <p>
     Agentic Coding ist eine Arbeitsweise in der Softwareentwicklung, bei der KI-Agenten Aufgaben eigenständig ausführen. Sie planen die Umsetzung im Detail, schreiben Code, führen Tests aus und prüfen Änderungen im Review. Anders als bei der Autovervollständigung im Editor arbeitet ein Agent einen Auftrag über mehrere Schritte und Dateien hinweg ab.
   </p>
@@ -184,10 +172,12 @@
   <p>
     Richtig eingesetzt liefert Agentic Coding Features deutlich schneller, ohne Abstriche bei Codequalität, Tests oder Wartbarkeit. Entscheidend ist die Erfahrung des Menschen, der das System steuert.
   </p>
+</div>
 </section>
 
-<section>
+<section class="split">
   <h2>1. Schnellere Softwareentwicklung durch Agentic Coding</h2>
+  <div class="split-body">
   <p>
     Wenn Sie externe Entwicklungskapazität benötigen, profitieren Sie direkt davon, dass ich Agentic Coding konsequent einsetze. Statt klassischer Einzelarbeit übernehmen spezialisierte KI-Agenten die Detailplanung der Umsetzung, die Implementierung und das Code-Review, orchestriert und kontrolliert von mir. Das Ergebnis: Features, die deutlich schneller fertig sind, ohne Abstriche bei Codequalität, Tests oder Wartbarkeit.
   </p>
@@ -197,10 +187,12 @@
   <p>
     Das ist kein Versprechen, das auf Hype basiert, sondern Praxis aus der laufenden Projektarbeit, zuletzt beim <a href="/de/projekte.html#1" title="Scobees – FullStack Entwicklung mit Agentic Coding">Lernsystem Scobees</a>. Für Ihr Unternehmen bedeutet das: mehr Output pro Zeit und Budget, bei gleichbleibend hohem technischem Standard.
   </p>
+</div>
 </section>
 
-<section>
+<section class="split">
   <h2>2. Intelligente Automatisierung mit KI-Agenten und n8n</h2>
+  <div class="split-body">
   <p>
     Wiederkehrende Aufgaben kosten Zeit und Aufmerksamkeit, und genau dort setzt intelligente Automatisierung an. Statt einzelne KI-Funktionen einzeln in ein Produkt einzubetten, entwickle ich für Ihr Unternehmen durchgängige Systeme, die wiederholbare Prozesse von Anfang bis Ende selbstständig übernehmen: von der ersten Idee über die Umsetzung bis zum produktiven Betrieb.
   </p>
@@ -216,10 +208,12 @@
   <p>
     <a href="https://ki-automatisierer-koeln.de" rel="me" title="KI-Automatisierung in Köln">Mehr zu KI-Automatisierung &rarr;</a>
   </p>
+</div>
 </section>
 
-<section>
+<section class="split">
   <h2>3. Agentic Coding in Ihrem Team einführen oder verbessern</h2>
+  <div class="split-body">
   <p>
     Agentic Coding ist kein Einzelsport. Wenn Ihr Team die gleichen Methoden einsetzt, multipliziert sich der Effekt. Ich unterstütze Sie dabei nicht nur als Berater von außen, sondern als Entwickler, der im Alltag mitarbeitet. Dazu gehören praxisnahe Schulungen und Coaching für Entwicklerteams: am konkreten Beispiel, mit eigenem Stack, nicht mit Foliensätzen.
   </p>
@@ -229,6 +223,7 @@
   <p>
     Inhalte: Aufbau einer Agentic-Coding-Pipeline, Konfiguration von AGENTS.md für Ihr Projekt, Integration in bestehende Git-Workflows, Umgang mit Multi-Agent-Systemen. Nach der Schulung kann Ihr Team direkt produktiv arbeiten.
   </p>
+</div>
 </section>
 
 <section class="cta">
@@ -249,16 +244,14 @@
 
   <a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Kostenloses Erstgespräch buchen">Kostenloses Erstgespräch buchen</a>
 </section>
+				</div>
+			</main>
 
-						</div>
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
+			<!-- Footer -->
+					<footer id="footer" data-rings="still">
 						<div class="inner">
 							<section>
-								<a name="kontakt"></a>
-								<h2>Kontakt</h2>
+								<h2 id="kontakt">Kontakt</h2>
 								<p>
 									<span class="fn">Oliver Kie&szlig;ler</span><br />
 									<span class="adr">
@@ -281,26 +274,26 @@
 										</span>
 									</span>
 									<br/>
-									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Kostenloses Erstgespräch buchen">Kostenloses Erstgespräch buchen</a>
+									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Kostenloses Erstgespräch buchen" class="button">Kostenloses Erstgespräch buchen</a>
 								</p>
 							</section>
 							<section>
 								<h2>Social Media</h2>
 
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" class="icon style2 fa-brands fa-linkedin" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://x.com/okiess" class="icon style2 fa-brands fa-x-twitter" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
-									<li><a href="https://github.com/okiess" class="icon style2 fa-brands fa-github" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
-									<li><a href="https://instagram.com/okiessler" class="icon style2 fa-brands fa-instagram" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
+								<ul class="footer-links">
+									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://x.com/okiess" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
+									<li><a href="https://github.com/okiess" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
+									<li><a href="https://instagram.com/okiessler" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
 								</ul>
 
-								<br/>
-
+								</section>
+							<section>
 								<h2>Lebenslauf</h2>
 
-								<ul class="icons">
-									<li><a href="/cv/cv_okiess_de.pdf" class="icon style2 fa-regular fa-file-pdf" target="_blank" title="PDF CV Download (Deutsch)" rel="me"><span class="label">PDF Lebenslauf (de)</span></a></li>
-									<li><a href="/cv/cv_okiess_de.docx" class="icon style2 fa-regular fa-file-word" target="_blank" title="Word CV Download (Deutsch)" rel="me"><span class="label">Word Lebenslauf (de)</span></a></li>
+								<ul class="footer-links">
+									<li><a href="/cv/cv_okiess_de.pdf" target="_blank" title="PDF CV Download (Deutsch)" rel="me"><span class="label">PDF Lebenslauf (de)</span></a></li>
+									<li><a href="/cv/cv_okiess_de.docx" target="_blank" title="Word CV Download (Deutsch)" rel="me"><span class="label">Word Lebenslauf (de)</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
@@ -312,8 +305,5 @@
 						</div>
 					</footer>
 			</div>
-
-			<!-- Scripts -->
-			<script src="/assets/js/combined.min.js"></script>
 	</body>
 </html>

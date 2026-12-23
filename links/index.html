@@ -10,7 +10,9 @@
   <meta charset="utf-8" />
   <link rel="canonical" href="https://oliver-kiessler.de/links/index.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/assets/css/font-awesome.min.css" />
   <link rel="stylesheet" href="/assets/css/main.css" />
+  <script src="/assets/js/site.js" defer></script>
   <meta name="robots" content="all" />
   <meta name="language" content="en" />
   <meta name="author" content="Oliver Kiessler" />
@@ -19,97 +21,16 @@
   <meta property="og:url" content="https://oliver-kiessler.de/links/index.html" />
   <meta property="og:image" content="https://oliver-kiessler.de/images/logo-oliver-kiessler.jpg" />
   <meta name="twitter:card" content="summary" />
-  <meta name="theme-color" content="#f8f5f0" />
+  <meta name="theme-color" content="#21bd69" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/android-icon-192x192.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-  <style>
-    body {
-      background-color: var(--color-bg);
-      display: flex;
-      justify-content: center;
-      min-height: 100vh;
-      padding: 40px 20px;
-    }
-    .links-card {
-      width: 100%;
-      max-width: 480px;
-      text-align: center;
-    }
-    .links-avatar {
-      width: 120px;
-      height: 120px;
-      border-radius: 50%;
-      object-fit: cover;
-      margin: 0 auto 20px auto;
-      display: block;
-      border: 1px solid var(--color-border);
-    }
-    .links-name {
-      font-family: var(--font-display);
-      font-size: 1.5rem;
-      font-weight: 500;
-      letter-spacing: 0;
-      margin-bottom: 8px;
-      color: var(--color-ink);
-    }
-    .links-handle {
-      font-family: var(--font-mono);
-      font-size: 1rem;
-      color: var(--color-muted);
-      margin-bottom: 14px;
-    }
-    .links-bio {
-      font-size: 1em;
-      color: var(--color-ink-soft);
-      line-height: 1.5;
-      margin-bottom: 32px;
-    }
-    .links-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-    .links-list li {
-      margin-bottom: 14px;
-    }
-    .links-list a {
-      display: block;
-      width: 100%;
-      padding: 16px 20px;
-      background: var(--color-surface);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg);
-      color: var(--color-ink);
-      text-decoration: none;
-      font-family: var(--font-display);
-      font-weight: 500;
-      font-size: 1.0625rem;
-      transition: border-color 0.2s ease;
-    }
-    .links-list a:hover {
-      border-color: var(--color-accent-strong);
-      color: var(--color-ink) !important;
-    }
-    .links-list a .icon {
-      margin-right: 10px;
-    }
-    .links-footer {
-      margin-top: 40px;
-      font-family: var(--font-mono);
-      font-size: 0.875rem;
-      color: var(--color-muted);
-    }
-    .links-footer a {
-      color: var(--color-muted);
-      text-decoration: none;
-    }
-  </style>
 </head>
 <body>
-  <main class="links-card">
+  <main class="masthead links-page" data-rings="live">
+  <div class="links-card">
     <img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" class="links-avatar" width="128" height="128" />
     <h1 class="links-name">Oliver Kiessler</h1>
     <p class="links-handle">@okiessler</p>
@@ -128,6 +49,7 @@
     <footer class="links-footer">
       <p>&copy; 2017-2026 Oliver Kiessler. All rights reserved</p>
     </footer>
+  </div>
   </main>
 </body>
 </html>

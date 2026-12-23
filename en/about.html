@@ -15,7 +15,9 @@
 		<link rel="alternate" href="https://oliver-kiessler.de/en/about.html" hreflang="en" />
 		<link rel="alternate" href="https://oliver-kiessler.de/de/ueber_mich.html" hreflang="x-default" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href="/assets/fonts/monasans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/assets/css/main.css" />
+		<script src="/assets/js/site.js" defer></script>
 		<meta name="robots" content="all" />
 		<meta name="language" content="en" />
 		<meta name="author" content="Oliver Kiessler" />
@@ -46,9 +48,9 @@
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="manifest" href="/manifest.json" />
 		<link rel="author" href="humans.txt" />
-		<meta name="msapplication-TileColor" content="#f8f5f0" />
+		<meta name="msapplication-TileColor" content="#21bd69" />
 		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-		<meta name="theme-color" content="#f8f5f0" />
+		<meta name="theme-color" content="#21bd69" />
 		<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -79,62 +81,53 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="inner">
+				<header id="header">
+					<div class="inner">
+						<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home"><span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" width="128" height="128" /></span><span class="title">Oliver Kiessler</span></a>
+						<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+						<nav id="menu" aria-labelledby="menu-title">
+							<h2 id="menu-title">Pages</h2>
+							<ul class="pages">
+								<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
+								<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
+								<li><a href="/en/about.html" aria-current="page" title="About me">About me</a></li>
+								<li><a href="/en/projects.html" title="Projects &amp; references">Projects</a></li>
+								<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
+							</ul>
+							<ul class="lang">
+								<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
 
-							<!-- Logo -->
-								<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home">
-									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><span class="title">Oliver Kiessler</span>
-								</a>
+			<!-- Main -->
+					<main id="main">
+				<header class="masthead" data-rings="live">
+					<div class="inner">
+      <h1>About me</h1>
+					</div>
+				</header>
 
-							<!-- Nav -->
-								<nav>
-									<ul>
-										<li><a href="#menu">Menu</a></li>
-									</ul>
-								</nav>
+				<div class="inner">
 
-						</div>
-					</header>
 
-				<!-- Menu -->
-					<nav id="menu">
-						<h2>Pages</h2>
-						<ul>
-							<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
-							<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
-							<li><a href="/en/about.html" title="About me">About me</a></li>
-							<li><a href="/en/projects.html" title="Projects &amp; references">Projects</a></li>
-							<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
-						</ul>
-
-						<br/>
-
-						<ul>
-							<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-              <header>
-  <h1>About me</h1>
-</header>
-
-<div class="row uniform">
-  <div class="12u 12u$(medium)">
-    <section>
-      <h2>Senior Fullstack Developer &amp; AI Product Engineer (Freelance)<br/>Agentic Coding with TypeScript, Node.js, Angular and AWS</h2>
+    
+      <section class="split">
+  <h2>Senior Fullstack Developer &amp; AI Product Engineer (Freelance)<br/>Agentic Coding with TypeScript, Node.js, Angular and AWS</h2>
+  <div class="split-body">
       <p>
       I've been building software for businesses for 30 years. I started out in 1997 as a freelance web developer, founded my own agency during the dot-com boom, and went on to lead teams and projects as head of software development and CTO. In 2006 I returned to freelancing, working first with Java Enterprise and Ruby on Rails, then with native iOS and Android apps, and today with TypeScript, Node.js, Angular and AWS.
       </p>
       <p>
       I've worked through every one of those technology shifts hands-on, in real client projects. Agentic coding is the latest: AI agents handle the detailed planning, implementation and review, while I design and run the system they work in and set the architecture, business logic and quality standards. I take on projects on my own or as part of your team, mostly remotely, with clear communication and smooth collaboration from start to finish.
       </p>
-    </section>
+  </div>
+</section>
 
-    <h2>What You Can Expect</h2>
+<section class="split">
+  <h2>What You Can Expect</h2>
+  <div class="split-body">
     <ul>
       <li><strong>Clear Communication:</strong> I work proactively, clarify uncertainties early, and keep you consistently informed about progress, open topics, and next steps.</li>
       <li><strong>Transparency:</strong> You have full visibility into code, progress, and workload at all times.</li>
@@ -154,12 +147,14 @@
 </div>
 
 <br/><br/>
+  </div>
+</section>
 
-<div class="row uniform">
-  <div class="12u 12u$(medium)">
-    <h2>
+<section class="split">
+  <h2>
       Entrepreneur
     </h2>
+  <div class="split-body">
 
     <p>
       <strong>Companies I was involved with</strong>
@@ -174,13 +169,12 @@
       <i>fairytown</i> was an internet platform where users can make wishes what they are looking for from the local businesses around them. In turn the local businesses can respond to that and create coupons for them. <i>(shareholder)</i>
     </p>
   </div>
-</div>
+</section>
+				</div>
+			</main>
 
-						</div>
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
+			<!-- Footer -->
+					<footer id="footer" data-rings="still">
 						<div class="inner">
 							<section>
 								<h2>Contact</h2>
@@ -206,27 +200,27 @@
 										</span>
 									</span>
 									<br/>
-									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call">Book a free intro call</a>
+									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call" class="button">Book a free intro call</a>
 								</p>
 								<p>
 							</section>
 							<section>
 								<h2>Social Media</h2>
 
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" class="icon style2 fa-brands fa-linkedin" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://x.com/okiess" class="icon style2 fa-brands fa-x-twitter" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
-									<li><a href="https://github.com/okiess" class="icon style2 fa-brands fa-github" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
-									<li><a href="https://instagram.com/okiessler" class="icon style2 fa-brands fa-instagram" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
+								<ul class="footer-links">
+									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://x.com/okiess" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
+									<li><a href="https://github.com/okiess" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
+									<li><a href="https://instagram.com/okiessler" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
 								</ul>
 
-								<br/>
-
+								</section>
+							<section>
 								<h2>CV Download</h2>
 
-								<ul class="icons">
-                  <li><a href="/cv/cv_okiess_en.pdf" class="icon style2 fa-regular fa-file-pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
-									<li><a href="/cv/cv_okiess_en.docx" class="icon style2 fa-regular fa-file-word" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
+								<ul class="footer-links">
+                  <li><a href="/cv/cv_okiess_en.pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
+									<li><a href="/cv/cv_okiess_en.docx" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
@@ -237,8 +231,5 @@
 						</div>
 					</footer>
 			</div>
-
-			<!-- Scripts -->
-			<script src="/assets/js/combined.min.js"></script>
 	</body>
 </html>

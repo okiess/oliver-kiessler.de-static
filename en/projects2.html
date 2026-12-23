@@ -15,7 +15,9 @@
 		<link rel="alternate" href="https://oliver-kiessler.de/en/projects2.html" hreflang="en" />
 		<link rel="alternate" href="https://oliver-kiessler.de/de/projekte2.html" hreflang="x-default" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href="/assets/fonts/monasans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/assets/css/main.css" />
+		<script src="/assets/js/site.js" defer></script>
 		<meta name="robots" content="all" />
 		<meta name="language" content="en" />
 		<meta name="author" content="Oliver Kiessler" />
@@ -46,9 +48,9 @@
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="manifest" href="/manifest.json" />
 		<link rel="author" href="humans.txt" />
-		<meta name="msapplication-TileColor" content="#f8f5f0" />
+		<meta name="msapplication-TileColor" content="#21bd69" />
 		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-		<meta name="theme-color" content="#f8f5f0" />
+		<meta name="theme-color" content="#21bd69" />
 		<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -85,60 +87,46 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="inner">
+				<header id="header">
+					<div class="inner">
+						<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home"><span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" width="128" height="128" /></span><span class="title">Oliver Kiessler</span></a>
+						<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+						<nav id="menu" aria-labelledby="menu-title">
+							<h2 id="menu-title">Pages</h2>
+							<ul class="pages">
+								<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
+								<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
+								<li><a href="/en/about.html" title="About me">About me</a></li>
+								<li><a href="/en/projects.html" aria-current="page" title="Projects &amp; references">Projects</a></li>
+								<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
+							</ul>
+							<ul class="lang">
+								<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
 
-							<!-- Logo -->
-								<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home">
-									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><span class="title">Oliver Kiessler</span>
-								</a>
+			<!-- Main -->
+					<main id="main">
+				<header class="masthead" data-rings="live">
+					<div class="inner">
+      <h1>Client projects (2)</h1>
+					</div>
+				</header>
 
-							<!-- Nav -->
-								<nav>
-									<ul>
-										<li><a href="#menu">Menu</a></li>
-									</ul>
-								</nav>
-
-						</div>
-					</header>
-
-				<!-- Menu -->
-					<nav id="menu">
-						<h2>Pages</h2>
-						<ul>
-							<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
-							<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
-							<li><a href="/en/about.html" title="About me">About me</a></li>
-							<li><a href="/en/projects.html" title="Projects &amp; references">Projects</a></li>
-							<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
-						</ul>
-
-						<br/>
-
-						<ul>
-							<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-              <header>
-  <h1>Client projects (2)</h1>
-</header>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+				<div class="inner">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/enigmax.png" alt="EnigmaX Sichere Webanwendung Passwortverwaltung Ende zu Ende Inhaltsverschlüsselung" title="EnigmaX Sichere Webanwendung Passwortverwaltung Ende zu Ende Inhaltsverschlüsselung" width="279" height="191" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>EnigmaX</h2>
 
-    <p>
+    <p class="client">
       <b>Netempire Software GmbH, Cologne/Germany</b>
     </p>
 
@@ -146,34 +134,23 @@
       Web- and desktop app for company wide password management (using hybrid encryption).
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Angular 5.2, Typescript, PGP, Electron (MacOS, Windows, Linux), REST, JSON, Ruby 2.5, Ruby on Rails 5.2, MongoDB 3.6
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Angular 5.2, Typescript, PGP, Electron (MacOS, Windows, Linux), REST, JSON, Ruby 2.5, Ruby on Rails 5.2, MongoDB 3.6</span></p>
   </div>
 </div>
 
-<hr/>
-
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <a name="9"></a>
-    <div class="screenshot-box">
+<div class="project" id="9">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/rheinlandmobil.png" alt="Secure Mobile Payment Platform" title="Secure Mobile Payment Platform" width="279" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>Secure Mobile Payment Platform (2016 - 2017)</h2>
+  <div class="project-body">
+    <h2>Secure Mobile Payment Platform <span class="years">(2016 - 2017)</span></h2>
 
-    <p>
+    <p class="client">
       <b>rheinlandmobil GmbH, ein Unternehmen der Sparkassen-Finanzgruppe, Cologne/Germany</b>
     </p>
 
@@ -185,31 +162,23 @@
       Development of native apps (iOS/Android), mobile SDK's and an API Backend (Ruby).
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      iOS 10 (Swift 3), Android 7 (Java), Strong encryption, Ruby 2.2 / JRuby, Ruby on Rails 4.2, MySQL 5.7
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>iOS 10 (Swift 3), Android 7 (Java), Strong encryption, Ruby 2.2 / JRuby, Ruby on Rails 4.2, MySQL 5.7</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/radiomonster.png" alt="React Native App Entwicklung" title="React Native App Entwicklung" width="279" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>RadioMonster.FM</h2>
 
-    <p>
+    <p class="client">
       <b>Streampanel, Hannover/Germany</b>
     </p>
 
@@ -217,31 +186,23 @@
       Internetradio app with backgroand audio streaming.
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      React, React Native, Javascript, iOS, Android
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>React, React Native, Javascript, iOS, Android</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/studitemps-logo.png" alt="Studitemps Ionic" title="Studitemps Ionic" width="279" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Studitemps Mobile App</h2>
 
-    <p>
+    <p class="client">
       <b>Studitemps GmbH, Cologne/Germany</b>
     </p>
 
@@ -249,31 +210,23 @@
       Consulting and participation in the development of a hybrid mobile app (until 2018).
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Ionic 3.9, Typescript, Jasmine, Karma, REST, JSON, Node 6, iOS, Android
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Ionic 3.9, Typescript, Jasmine, Karma, REST, JSON, Node 6, iOS, Android</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/skoposconnect.png" alt="SKOPOS CONNECT Backend" title="SKOPOS CONNECT Backend" width="279" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>SKOPOS CONNECT Backends</h2>
 
-    <p>
+    <p class="client">
       <b>SKOPOS CONNECT GmbH, Hürth &amp; Aachen/Germany</b><br/>
       <a href="https://www.skopos-connect.de" target="_blank">www.skopos-connect.de</a>
     </p>
@@ -284,32 +237,24 @@
 
     <p>Participation in the development of a backend API for community participant management and a data hub, both with an Angular based HTML5 frontend.</p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development, Cloud/DevOps
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development, Cloud/DevOps</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      NodeJS 4, ExpressJS, mySQL 5.5, Sequelize, Javascript, HTML5, AngularJS 1.4, Grunt, Mocha/Karma, PhantomJS<br/>
-      NodeJS 6, ExpressJS, MongoDB 3.4, Mongoose, Babel/ES6, AngularJS 1.6, Gulp, Docker
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>NodeJS 4, ExpressJS, mySQL 5.5, Sequelize, Javascript, HTML5, AngularJS 1.4, Grunt, Mocha/Karma, PhantomJS<br/>
+      NodeJS 6, ExpressJS, MongoDB 3.4, Mongoose, Babel/ES6, AngularJS 1.6, Gulp, Docker</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/mymedia2.png" alt="I love MyMedia iOS/Android App (Relaunch)" title="I love MyMedia iOS/Android App (Relaunch)" width="279" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>I love MyMedia iOS/Android App (Relaunch)</h2>
 
-    <p>
+    <p class="client">
       <b>IP Deutschland GmbH / GapFish GmbH / Smartclick Solutions, Cologne/Germany</b><br/>
       <a href="https://www.ilovemymedia.de" target="_blank">www.ilovemymedia.de</a>
     </p>
@@ -320,33 +265,24 @@
       <a href="https://play.google.com/store/apps/details?id=de.ipdeutschland.ilovemymedia&hl=de" target="_blank">Android Google Play Store</a>
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      iOS Universal App: iOS 8, Swift 1.2, XCode 6.3, CocoaPods, JSON API, OAuth 2, CircleCI<br/>
-      Android: Android 5.0, Java 7, Android Studio, JSON API, OAuth 2, CircleCI
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>iOS Universal App: iOS 8, Swift 1.2, XCode 6.3, CocoaPods, JSON API, OAuth 2, CircleCI<br/>
+      Android: Android 5.0, Java 7, Android Studio, JSON API, OAuth 2, CircleCI</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <a name="5"></a>
-    <div class="screenshot-box">
+<div class="project" id="5">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/sayway.png" alt="SayWay App &amp; Online Reporting" title="SayWay App &amp; Online Reporting" width="279" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
-    <h2>SayWay App &amp; Online Reporting (2012 - 2015)</h2>
+  <div class="project-body">
+    <h2>SayWay App &amp; Online Reporting <span class="years">(2012 - 2015)</span></h2>
 
-    <p>
+    <p class="client">
       <b>SayWay GmbH, Cologne/Germany</b><br/>
       <a href="http://www.sayway.de" target="_blank">www.sayway.de</a>
     </p>
@@ -355,31 +291,23 @@
       SayWay delivers customer feedback systems for everyone: Tablet PC's with the SayWay survey app are used in a mobile or stationary setting. The survey data is being sent back to the server in order to be used in an online-reporting analysis tool for the customer (benchmark and branch comparison included).
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development (Backend &amp; App), Cloud/DevOps
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development (Backend &amp; App), Cloud/DevOps</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Android 2.3, 3.2 &amp; 4.2, Java, Javascript, jQuery, Ajax, REST Webservices (JSON), Ruby 1.9.3, Ruby on Rails 3.2, MongoDB 2.4, Amazon EC2 &amp; S3
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Android 2.3, 3.2 &amp; 4.2, Java, Javascript, jQuery, Ajax, REST Webservices (JSON), Ruby 1.9.3, Ruby on Rails 3.2, MongoDB 2.4, Amazon EC2 &amp; S3</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/mingle.png" alt="mingle Android App" title="mingle Android App" width="279" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>mingle Android App</h2>
 
-    <p>
+    <p class="client">
       <b>respondi AG / Smartclick Solutions, Cologne/Germany</b><br/>
       <a href="https://mingle.respondi.com" target="_blank">mingle.respondi.com</a>
     </p>
@@ -392,31 +320,23 @@
       <a href="https://play.google.com/store/apps/details?id=de.respondi.app" target="_blank">Android Google Play Store</a>
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Java, Android 4.x, Eclipse, XML, SOAP
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Java, Android 4.x, Eclipse, XML, SOAP</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/tevidi.png" alt="teVidi Remote iOS App" title="teVidi Remote iOS App" width="260" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>teVidi Remote</h2>
 
-    <p>
+    <p class="client">
       <b>teVidi GmbH, Bochum/Germany</b><br/>
       <a href="http://www.tevidi.com" target="_blank">www.tevidi.com</a>
     </p>
@@ -433,31 +353,23 @@
       <a href="http://itunes.apple.com/de/app/id618354626?mt=8" target="_blank">iOS App Store</a>
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      iOS 7.1 (Universal App / iPhone &amp; iPad), Objective-C, XCode 5.2
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>iOS 7.1 (Universal App / iPhone &amp; iPad), Objective-C, XCode 5.2</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/mynewspanel.png" alt="MyNewsPanel iOS/Android App" title="MyNewsPanel iOS/Android App" width="240" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>MyNewsPanel iOS/Android App</h2>
 
-    <p>
+    <p class="client">
       <b>IP Deutschland GmbH / Smartclick Solutions, Cologne/Germany</b>
     </p>
 
@@ -466,32 +378,24 @@
       <a href="https://play.google.com/store/apps/details?id=de.ntv.mynewspanel&hl=de">Android Google Play Store</a>
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Android: Java, Android 2.2, Eclipse, XML, SOAP<br/>
-      iPhone: iOS 6.1, Objective-C, XCode 4.6, XML, SOAP
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Android: Java, Android 2.2, Eclipse, XML, SOAP<br/>
+      iPhone: iOS 6.1, Objective-C, XCode 4.6, XML, SOAP</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/b4fun.png" alt="B4Fun iOS App" title="B4Fun iOS App" width="285" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>B4Fun iOS App</h2>
 
-    <p>
+    <p class="client">
       <b>triAGENS GmbH / Lucreo GmbH &amp; Co. KG, Cologne/Germany</b><br/>
       www.b4fun-app.com
     </p>
@@ -508,29 +412,20 @@
       iOS App Store (not available anymore)
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      iPhone: iOS 6.1, Objective-C, XCode 4.6, XML, SOAP
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>iPhone: iOS 6.1, Objective-C, XCode 4.6, XML, SOAP</span></p>
   </div>
 </div>
-
-<br/>
 
 <p class="pagination">
   <a href="/en/projects.html" class="button small"> 1 </a> <a href="/en/projects2.html" class="button small special"> 2 </a> <a href="/en/projects3.html" class="button small"> 3 </a> <a href="/en/projects4.html" class="button small"> 4 </a> <a href="/en/projects5.html" class="button small"> 5 </a> <a href="/en/projects6.html" class="button small"> 6 </a>
 </p>
+				</div>
+			</main>
 
-						</div>
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
+			<!-- Footer -->
+					<footer id="footer" data-rings="still">
 						<div class="inner">
 							<section>
 								<h2>Contact</h2>
@@ -556,27 +451,27 @@
 										</span>
 									</span>
 									<br/>
-									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call">Book a free intro call</a>
+									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call" class="button">Book a free intro call</a>
 								</p>
 								<p>
 							</section>
 							<section>
 								<h2>Social Media</h2>
 
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" class="icon style2 fa-brands fa-linkedin" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://x.com/okiess" class="icon style2 fa-brands fa-x-twitter" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
-									<li><a href="https://github.com/okiess" class="icon style2 fa-brands fa-github" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
-									<li><a href="https://instagram.com/okiessler" class="icon style2 fa-brands fa-instagram" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
+								<ul class="footer-links">
+									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://x.com/okiess" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
+									<li><a href="https://github.com/okiess" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
+									<li><a href="https://instagram.com/okiessler" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
 								</ul>
 
-								<br/>
-
+								</section>
+							<section>
 								<h2>CV Download</h2>
 
-								<ul class="icons">
-                  <li><a href="/cv/cv_okiess_en.pdf" class="icon style2 fa-regular fa-file-pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
-									<li><a href="/cv/cv_okiess_en.docx" class="icon style2 fa-regular fa-file-word" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
+								<ul class="footer-links">
+                  <li><a href="/cv/cv_okiess_en.pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
+									<li><a href="/cv/cv_okiess_en.docx" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
@@ -587,8 +482,5 @@
 						</div>
 					</footer>
 			</div>
-
-			<!-- Scripts -->
-			<script src="/assets/js/combined.min.js"></script>
 	</body>
 </html>

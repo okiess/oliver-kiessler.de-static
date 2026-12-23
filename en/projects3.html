@@ -15,7 +15,9 @@
 		<link rel="alternate" href="https://oliver-kiessler.de/en/projects3.html" hreflang="en" />
 		<link rel="alternate" href="https://oliver-kiessler.de/de/projekte3.html" hreflang="x-default" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preload" href="/assets/fonts/monasans-latin.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/assets/css/main.css" />
+		<script src="/assets/js/site.js" defer></script>
 		<meta name="robots" content="all" />
 		<meta name="language" content="en" />
 		<meta name="author" content="Oliver Kiessler" />
@@ -46,9 +48,9 @@
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="manifest" href="/manifest.json" />
 		<link rel="author" href="humans.txt" />
-		<meta name="msapplication-TileColor" content="#f8f5f0" />
+		<meta name="msapplication-TileColor" content="#21bd69" />
 		<meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
-		<meta name="theme-color" content="#f8f5f0" />
+		<meta name="theme-color" content="#21bd69" />
 		<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -85,60 +87,46 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="inner">
+				<header id="header">
+					<div class="inner">
+						<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home"><span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" width="128" height="128" /></span><span class="title">Oliver Kiessler</span></a>
+						<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+						<nav id="menu" aria-labelledby="menu-title">
+							<h2 id="menu-title">Pages</h2>
+							<ul class="pages">
+								<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
+								<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
+								<li><a href="/en/about.html" title="About me">About me</a></li>
+								<li><a href="/en/projects.html" aria-current="page" title="Projects &amp; references">Projects</a></li>
+								<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
+							</ul>
+							<ul class="lang">
+								<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
 
-							<!-- Logo -->
-								<a href="/en/index.html" class="logo" title="Oliver Kiessler – Senior Fullstack Developer &amp; AI Product Engineer, Agentic Coding" rel="home">
-									<span class="symbol"><img src="/images/logo-oliver-kiessler.jpg" alt="Oliver Kiessler" style="border-radius: 50%; -moz-border-radius: 50%; -webkit-border-radius: 50%;" width="128" height="128" /></span><span class="title">Oliver Kiessler</span>
-								</a>
+			<!-- Main -->
+					<main id="main">
+				<header class="masthead" data-rings="live">
+					<div class="inner">
+      <h1>Client projects (3)</h1>
+					</div>
+				</header>
 
-							<!-- Nav -->
-								<nav>
-									<ul>
-										<li><a href="#menu">Menu</a></li>
-									</ul>
-								</nav>
-
-						</div>
-					</header>
-
-				<!-- Menu -->
-					<nav id="menu">
-						<h2>Pages</h2>
-						<ul>
-							<li><a href="/en/index.html" title="Home – Senior Fullstack Developer &amp; AI Product Engineer">Home</a></li>
-							<li><a href="/en/my-services.html" title="My services – Software with Agentic Coding">My services</a></li>
-							<li><a href="/en/about.html" title="About me">About me</a></li>
-							<li><a href="/en/projects.html" title="Projects &amp; references">Projects</a></li>
-							<li><a href="/en/cv.html" title="CV of Oliver Kiessler">CV</a></li>
-						</ul>
-
-						<br/>
-
-						<ul>
-							<li><a href="/de/index.html" title="Deutsche Version">Deutsch</a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
-              <header>
-  <h1>Client projects (3)</h1>
-</header>
-
-<div class="row uniform projects-row">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+				<div class="inner">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/b4fun.png" alt="B4Fun iOS App" title="B4Fun iOS App" width="285" height="190" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>B4Fun iOS App</h2>
 
-    <p>
+    <p class="client">
       <b>triAGENS GmbH / Lucreo GmbH &amp; Co. KG, Cologne/Germany</b><br/>
       www.b4fun-app.com
     </p>
@@ -155,33 +143,23 @@
       iOS App Store (not available anymore)
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      iPhone: iOS 6.1, Objective-C, XCode 4.6, XML, SOAP
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>iPhone: iOS 6.1, Objective-C, XCode 4.6, XML, SOAP</span></p>
   </div>
 </div>
 
-<hr/>
-
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/ilovemymedia.png" alt="I love MyMedia iOS/Android App" title="I love MyMedia iOS/Android App" width="240" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>I love MyMedia iOS/Android App</h2>
 
-    <p>
+    <p class="client">
       <b>IP Deutschland GmbH / Smartclick Solutions, Cologne/Germany</b>
     </p>
 
@@ -190,32 +168,24 @@
       <a href="https://play.google.com/store/apps/details?id=de.ipdeutschland.ilovemymedia&hl=de" target="_blank">Android Google Play Store</a>
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Android: Java, Android 2.2, Eclipse, XML, SOAP<br/>
-      iPhone: iOS 5, Objective-C, XCode 4.3, XML, SOAP
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Android: Java, Android 2.2, Eclipse, XML, SOAP<br/>
+      iPhone: iOS 5, Objective-C, XCode 4.3, XML, SOAP</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/boostervoc.png" alt="BoosterVOC® QueryBuilder" title="BoosterVOC® QueryBuilder" width="240" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>BoosterVOC® QueryBuilder</h2>
 
-    <p>
+    <p class="client">
       <b>triAGENS GmbH, Cologne/Germany</b>
     </p>
 
@@ -227,31 +197,23 @@
       <a href="http://www.worldofvoc.com/products/boostervoc/summary/" target="_blank">BoosterVOC® Website</a>
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Javascript, jQuery, Underscore.js, Ajax, REST Webservices (JSON), NoSQL
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Javascript, jQuery, Underscore.js, Ajax, REST Webservices (JSON), NoSQL</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/gponsite.png" alt="GP OnSite for Android" title="GP OnSite for Android" width="226" height="196" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>GP OnSite for Android</h2>
 
-    <p>
+    <p class="client">
       <b>Globalpark Inc. (a QuestBack company) / Smartclick Solutions, Cologne/Germany, New York/USA</b>
     </p>
 
@@ -262,32 +224,24 @@
       Android Google Play Store (not available anymore)
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Java, Android 2.3, Eclipse, XML, SOAP
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Java, Android 2.3, Eclipse, XML, SOAP</span></p>
   </div>
 </div>
 
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/kidskarton.png" alt="KidsKarton" title="KidsKarton" width="240" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>KidsKarton</h2>
 
-    <p>
+    <p class="client">
       <b>Andreas Schwab &amp; Pascal Auber GbR, Markgröningen/Germany</b>
     </p>
 
@@ -299,32 +253,24 @@
       Migration to Amazon EC2
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development, Cloud/DevOps
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development, Cloud/DevOps</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Ruby 1.8.7, Rails 3.0.5, mySQL5, Amazon EC2 &amp; S3
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Ruby 1.8.7, Rails 3.0.5, mySQL5, Amazon EC2 &amp; S3</span></p>
   </div>
 </div>
 
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/sessionvoc.png" alt="SessionVOC® Session Store" title="SessionVOC® Session Store" width="240" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>SessionVOC® Session Store</h2>
 
-    <p>
+    <p class="client">
       <b>triAGENS GmbH, Cologne/Germany</b>
     </p>
 
@@ -336,31 +282,23 @@
       Github Repository (not available anymore)
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Ruby 1.8.7, Ruby on Rails 3.0, SessionVOC® Open 1.7.3, NoSQL, REST Webservices (JSON)
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Ruby 1.8.7, Ruby on Rails 3.0, SessionVOC® Open 1.7.3, NoSQL, REST Webservices (JSON)</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/simplevoc.png" alt="SimpleVOC® Open Ruby API" title="SimpleVOC® Open Ruby API" width="240" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>SimpleVOC® Open Ruby API</h2>
 
-    <p>
+    <p class="client">
       <b>triAGENS GmbH, Cologne/Germany</b>
     </p>
 
@@ -368,31 +306,23 @@
       Implementation of an Open Source Ruby library for the SimpleVOC® Open by triAGENS. SimpleVOC® is a pure in-memory key/value store with a REST Interface.
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Ruby 1.8.7, SimpleVOC® Open 1.8, NoSQL, REST Webservices (JSON)
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Ruby 1.8.7, SimpleVOC® Open 1.8, NoSQL, REST Webservices (JSON)</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/bigsky.png" alt="BigSky iOS App" title="BigSky iOS App" width="127" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>BigSky iOS App</h2>
 
-    <p>
+    <p class="client">
       <b>Globalpark AG / Smartclick Solutions &amp; Globalpark AG, Hürth/Germany</b>
     </p>
 
@@ -404,31 +334,23 @@
       Development of a serverside Apple Push Gateway (APNS) integration.
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development, System architecture
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development, System architecture</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      XCode, Objective-C, iPhone SDK 4.x, XML, SOAP, Push notifications
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>XCode, Objective-C, iPhone SDK 4.x, XML, SOAP, Push notifications</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/Surfonaut1.png" alt="SURFONAUT.com" title="SURFONAUT.com" width="240" height="191" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>SURFONAUT.com</h2>
 
-    <p>
+    <p class="client">
       <b>SURFONAUT.COM E.K., Dortmund/Germany</b>
     </p>
 
@@ -442,31 +364,23 @@
       Migration to Amazon EC2
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development, Cloud/DevOps
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development, Cloud/DevOps</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Ruby 1.8.7, Rails 2.3.5, mySQL5, Amazon EC2 &amp; S3
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Ruby 1.8.7, Rails 2.3.5, mySQL5, Amazon EC2 &amp; S3</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/IMG_0256.PNG" alt="Hitmeister iPhone App" title="Hitmeister iPhone App" width="127" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Hitmeister iPhone App</h2>
 
-    <p>
+    <p class="client">
       <b>Hitflip Media Trading GmbH, Cologne/Germany</b>
     </p>
 
@@ -477,31 +391,23 @@
       iOS App Store (not available anymore)
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      XCode, Objective-C, iPhone SDK 3.0, Redlaser SDK
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>XCode, Objective-C, iPhone SDK 3.0, Redlaser SDK</span></p>
   </div>
 </div>
 
-<hr/>
-
-<div class="row uniform">
-  <div class="4u 12u$(medium)">
-    <div class="screenshot-box">
+<div class="project">
+  <div class="project-media">
+    <div class="plate">
       <img src="/images/screenshots/beko1.png" alt="Beko BBL Analyzer Integration" title="Beko BBL Analyzer Integration" width="233" height="190" loading="lazy" />
     </div>
   </div>
 
-  <div class="8u$ 12u$(medium)">
+  <div class="project-body">
     <h2>Beko BBL Analyzer Integration</h2>
 
-    <p>
+    <p class="client">
       <b>BallSide GmbH, Cologne/Germany</b>
     </p>
 
@@ -509,27 +415,20 @@
       Ballside Stats API for the german professional basketball leagues
     </p>
 
-    <p>
-      <b>Scope of work:</b><br/>
-      Consulting, Software development, Cloud/DevOps
-    </p>
+    <p class="fact"><b>Scope of work:</b> <span>Consulting, Software development, Cloud/DevOps</span></p>
 
-    <p>
-      <b>Technologies used:</b><br/>
-      Ruby 1.8.7, Rails 2.3.5, mySQL5, Ajax, Rest XML Webservices, Amazon EC2 &amp; S3
-    </p>
+    <p class="fact"><b>Technologies used:</b> <span>Ruby 1.8.7, Rails 2.3.5, mySQL5, Ajax, Rest XML Webservices, Amazon EC2 &amp; S3</span></p>
   </div>
 </div>
 
 <p class="pagination">
   <a href="/en/projects.html" class="button small"> 1 </a> <a href="/en/projects2.html" class="button small"> 2 </a> <a href="/en/projects3.html" class="button small special"> 3 </a> <a href="/en/projects4.html" class="button small"> 4 </a> <a href="/en/projects5.html" class="button small"> 5 </a> <a href="/en/projects6.html" class="button small"> 6 </a>
 </p>
+				</div>
+			</main>
 
-						</div>
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
+			<!-- Footer -->
+					<footer id="footer" data-rings="still">
 						<div class="inner">
 							<section>
 								<h2>Contact</h2>
@@ -555,27 +454,27 @@
 										</span>
 									</span>
 									<br/>
-									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call">Book a free intro call</a>
+									<a href="https://tidycal.com/oliver-kiessler/30-minute-meeting" target="_blank" title="Book a free intro call" class="button">Book a free intro call</a>
 								</p>
 								<p>
 							</section>
 							<section>
 								<h2>Social Media</h2>
 
-								<ul class="icons">
-									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" class="icon style2 fa-brands fa-linkedin" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://x.com/okiess" class="icon style2 fa-brands fa-x-twitter" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
-									<li><a href="https://github.com/okiess" class="icon style2 fa-brands fa-github" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
-									<li><a href="https://instagram.com/okiessler" class="icon style2 fa-brands fa-instagram" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
+								<ul class="footer-links">
+									<li><a href="https://www.linkedin.com/in/oliver-kiessler-agentic-coding-cologne-germany/" target="_blank" title="Linkedin" rel="me"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://x.com/okiess" target="_blank" title="X / Twitter" rel="me"><span class="label">X / Twitter</span></a></li>
+									<li><a href="https://github.com/okiess" target="_blank" title="Github" rel="me"><span class="label">GitHub</span></a></li>
+									<li><a href="https://instagram.com/okiessler" target="_blank" title="Instagram" rel="me"><span class="label">Instagram</span></a></li>
 								</ul>
 
-								<br/>
-
+								</section>
+							<section>
 								<h2>CV Download</h2>
 
-								<ul class="icons">
-                  <li><a href="/cv/cv_okiess_en.pdf" class="icon style2 fa-regular fa-file-pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
-									<li><a href="/cv/cv_okiess_en.docx" class="icon style2 fa-regular fa-file-word" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
+								<ul class="footer-links">
+                  <li><a href="/cv/cv_okiess_en.pdf" target="_blank" title="PDF CV Download (English)" rel="me"><span class="label">PDF CV (en)</span></a></li>
+									<li><a href="/cv/cv_okiess_en.docx" target="_blank" title="Word CV Download (English)" rel="me"><span class="label">Word CV (en)</span></a></li>
 								</ul>
 							</section>
 							<ul class="copyright">
@@ -586,8 +485,5 @@
 						</div>
 					</footer>
 			</div>
-
-			<!-- Scripts -->
-			<script src="/assets/js/combined.min.js"></script>
 	</body>
 </html>
