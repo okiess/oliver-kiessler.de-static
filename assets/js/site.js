@@ -58,7 +58,9 @@
 	var STEPS = 200;
 	var TAU = Math.PI * 2;
 	var TRAIL_STEPS = 26;
-	var SINGLE_RUN = 1500; // ms the agents run before they fade out in mode 'once'
+	var RUN_HOME = 4000; // ms the agents run once the tree has grown, then they fade out
+	var RUN_SUBPAGE = 1500;
+	var RUN_POINTER = 2500; // ms they keep running after the last pointer movement
 	var FADE_OUT = 900; // ms, matches the opacity transition of .rings
 
 	// Small seeded generator, so every page keeps its own, stable cross section.
@@ -109,9 +111,11 @@
 
 	function Rings(host) {
 		this.host = host;
-		// live: keeps running and reacts to the pointer, once: plays a single time, still: no motion
-		this.loop = host.dataset.rings === 'live';
-		this.live = this.loop || host.dataset.rings === 'once';
+		// live: plays once and wakes up again on pointer movement, once: plays a single time, still: no motion
+		this.interactive = host.dataset.rings === 'live';
+		this.live = this.interactive || host.dataset.rings === 'once';
+		this.activeUntil = 0;
+		this.asleep = false;
 		this.random = createRandom(location.pathname.replace(/index\.html$/, '') + host.dataset.rings);
 		this.rings = growTree(this.random);
 		this.pointer = { x: 0, y: 0, force: 0, target: 0 };
@@ -161,7 +165,7 @@
 	};
 
 	Rings.prototype.createAgents = function () {
-		var count = this.loop ? Math.round(Math.min(14, Math.max(6, this.w / 100))) : 4;
+		var count = this.interactive ? Math.round(Math.min(14, Math.max(6, this.w / 100))) : 4;
 		this.agents = [];
 		for (var i = 0; i < count; i++) {
 			var ring = 5 + Math.floor((i + this.random()) / count * (RING_COUNT - 6));
@@ -269,19 +273,27 @@
 		}).observe(this.host);
 		reducedMotion.addEventListener('change', function () { self.run(); });
 
-		if (!this.loop || !window.matchMedia('(hover: hover)').matches) return;
+		if (!this.interactive || !window.matchMedia('(hover: hover)').matches) return;
 		this.host.addEventListener('pointermove', function (event) {
 			var box = self.host.getBoundingClientRect();
 			p.x = event.clientX - box.left;
 			p.y = event.clientY - box.top;
 			p.target = 1;
+			self.activeUntil = Math.max(self.activeUntil, performance.now() + RUN_POINTER);
+			self.wake();
 		});
 		this.host.addEventListener('pointerleave', function () { p.target = 0; });
 	};
 
+	Rings.prototype.wake = function () {
+		if (!this.asleep) return;
+		this.asleep = false;
+		this.run();
+	};
+
 	Rings.prototype.run = function () {
 		cancelAnimationFrame(this.frame);
-		if (this.done) return;
+		if (this.asleep) return;
 		if (this.visible && !reducedMotion.matches) {
 			this.last = 0;
 			this.frame = requestAnimationFrame(this.tick);
@@ -304,16 +316,17 @@
 			var t = Math.min(1, (now - this.start) / duration);
 			this.drawWood(RING_COUNT * (1 - Math.pow(1 - t, 3)));
 			this.grown = t === 1;
-			this.grownAt = now;
+			if (this.grown) this.activeUntil = Math.max(this.activeUntil, now + (this.interactive ? RUN_HOME : RUN_SUBPAGE));
 		} else if (pointerActive) {
 			this.drawWood(RING_COUNT);
 		}
 		if (this.grown) {
-			var running = now - this.grownAt;
-			this.light.canvas.classList.toggle('is-on', this.loop || running < SINGLE_RUN);
+			var active = now < this.activeUntil;
+			if (!active) p.target = 0;
+			this.light.canvas.classList.toggle('is-on', active);
 			this.drawAgents(dt);
-			if (!this.loop && running > SINGLE_RUN + FADE_OUT) {
-				this.done = true;
+			if (now > this.activeUntil + FADE_OUT && p.force <= 0.004) {
+				this.asleep = true; // no frames are requested until the pointer moves again
 				return;
 			}
 		}
