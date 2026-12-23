@@ -16,12 +16,10 @@
 		if (!header || !toggle || !menu) return;
 
 		var root = document.documentElement;
-		var lastY = window.scrollY;
 
 		function setOpen(open) {
 			root.classList.toggle('menu-open', open);
 			toggle.setAttribute('aria-expanded', String(open));
-			if (open) header.classList.remove('is-hidden');
 		}
 
 		toggle.addEventListener('click', function () {
@@ -46,16 +44,9 @@
 
 		window.matchMedia('(min-width: 1100px)').addEventListener('change', function () { setOpen(false); });
 
-		// The bar steps aside while reading down and returns when scrolling up.
-		header.addEventListener('focusin', function () { header.classList.remove('is-hidden'); });
-
+		// The bar is transparent on top of the rings and turns solid once the page slides under it.
 		function onScroll() {
-			var y = window.scrollY;
-			header.classList.toggle('is-stuck', y > 8);
-			if (Math.abs(y - lastY) > 6 || y < 200) {
-				header.classList.toggle('is-hidden', y > lastY && y > 200 && !root.classList.contains('menu-open'));
-				lastY = y;
-			}
+			header.classList.toggle('is-stuck', window.scrollY > 8);
 		}
 		window.addEventListener('scroll', onScroll, { passive: true });
 		onScroll();
