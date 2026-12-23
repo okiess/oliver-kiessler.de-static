@@ -42,7 +42,7 @@
 			if (event.relatedTarget && !header.contains(event.relatedTarget)) setOpen(false);
 		});
 
-		window.matchMedia('(min-width: 1100px)').addEventListener('change', function () { setOpen(false); });
+		window.matchMedia('(min-width: 1200px)').addEventListener('change', function () { setOpen(false); });
 
 		// The bar is transparent on top of the rings and turns solid once the page slides under it.
 		function onScroll() {

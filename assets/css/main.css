@@ -119,6 +119,14 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 #menu h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 #menu ul { list-style: none; }
 #menu a { color: inherit; text-decoration: none; }
+#menu .lang a { display: inline-flex; align-items: center; gap: 0.5rem; }
+#menu .lang a::before {
+	content: '';
+	width: 1.1em;
+	height: 1.1em;
+	background: currentColor;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cellipse cx='12' cy='12' rx='4.2' ry='10'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E") center / contain no-repeat;
+}
 
 .menu-toggle, .lang-short {
 	display: inline-flex;
@@ -150,17 +158,19 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 .menu-open .menu-toggle::after { transform: rotate(-45deg); }
 #header .menu-toggle { padding-right: 2.6rem; }
 
-@media (min-width: 1100px) {
+@media (min-width: 1200px) {
 	.menu-toggle, .lang-short { display: none; }
 	#menu, #menu ul { display: flex; align-items: center; }
 	#menu ul { gap: 0.25rem; }
-	#menu a { display: block; padding: 0.55rem 0.85rem; border-radius: 99px; font-size: 1rem; font-weight: 550; line-height: 1.3; white-space: nowrap; transition: background-color 0.2s, color 0.2s; }
+	#menu .pages a { display: block; }
+	#menu a { padding: 0.55rem 0.85rem; border-radius: 99px; font-size: 1rem; font-weight: 550; line-height: 1.3; white-space: nowrap; transition: background-color 0.2s, color 0.2s; }
 	#menu a:hover { background: var(--paper); color: var(--ink); }
 	#menu a[aria-current] { box-shadow: inset 0 0 0 1.5px currentColor; }
-	#menu .lang { margin-left: 0.75rem; }
+	/* The language switch is not a page: set apart by a hairline and a globe */
+	#menu .lang { margin-left: 0.75rem; padding-left: 0.75rem; border-left: 1px solid rgb(255 255 255 / 0.45); }
 }
 
-@media (max-width: 1099px) {
+@media (max-width: 1199px) {
 	#menu {
 		position: fixed;
 		inset: 0;
@@ -501,6 +511,9 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 }
 
 /* ---------- Small screens ---------- */
+
+/* No room next to the name, the menu has the language switch as well */
+@media (max-width: 385px) { .lang-short { display: none; } }
 
 @media (max-width: 760px) {
 	.masthead { --rings-x: 0.85; --rings-y: 0.35; --rings-size: 0.75; }
