@@ -259,6 +259,7 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 
 .plate { display: grid; place-items: center; overflow: hidden; background: var(--tint); }
 .plate img { mix-blend-mode: multiply; }
+.plate .logo-image { mix-blend-mode: normal; }
 
 .tiles { display: grid; gap: clamp(1rem, 1.8vw, 1.75rem); margin-top: clamp(1.75rem, 4vw, 3.5rem); }
 .tiles article { position: relative; display: flex; flex-direction: column; background: var(--tint); }
@@ -367,6 +368,7 @@ a:hover { color: var(--ink); text-decoration-thickness: 2px; }
 #main > .inner > .project:first-child { margin-top: 0; }
 .project .plate { min-height: 17rem; padding: 1.75rem; }
 .project .plate img { max-height: 15rem; width: auto; }
+.project .plate .logo-image { width: min(100%, 20rem); min-width: 0; }
 .project h2 { overflow-wrap: anywhere; font-size: clamp(1.75rem, 3.5vw, 3.25rem); font-weight: 750; font-stretch: 108%; line-height: 1.04; letter-spacing: -0.03em; }
 .project .years { display: inline-block; font-weight: 400; font-stretch: 80%; letter-spacing: -0.015em; white-space: nowrap; }
 .project-body > p { max-width: 64ch; margin-top: 1rem; }
